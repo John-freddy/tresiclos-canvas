@@ -23,7 +23,7 @@ Iniciativa proactiva mínima funcionando (hoy se construye desde el backend, no 
 
 ## 4. Alguien que no eres tú paga por ello
 
-Un segundo tenant, fuera del ecosistema Vecina/Royal, que paga precio real (no cortesía) y llega a su primer ciclo de valor sin que el fundador haga consultoría manual intensiva. Esto valida que el valor es del producto, no de John acompañando en persona.
+Un segundo tenant, fuera de Vecina Inmobiliaria (Royal), que paga precio real (no cortesía) y llega a su primer ciclo de valor sin que el fundador haga consultoría manual intensiva. Esto valida que el valor es del producto, no de John acompañando en persona.
 
 **Prueba:** contrato firmado + onboarding ≤4 semanas + renovación al mes 3.
 

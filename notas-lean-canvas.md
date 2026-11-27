@@ -125,6 +125,8 @@ Análisis condicionado: asume el claim cumplido **con evidencia** (mejora medida
 
 **Marcos de emprendimiento recibidos (2026-11-15):** Klement (se contrata un progreso: coincide con el JTBD del canvas); Blank (las ideas son hipótesis hasta validarlas con clientes: señala la brecha de validación); Maurya (validar primero los riesgos que matan: tabla en `condiciones-para-ser-empresa.md`); Ries (categoría: ver §2). Aportan método de validación, no capacidades nuevas.
 
+**Fundamentos estratégicos recibidos (2026-11-27):** Golden Circle, identidad, principios, propuesta "Waze", tres tipos de cliente, ACME y pantalla de cristal. Se tomaron como definiciones del fundador y se convirtieron en [`fundamentos.md`](./fundamentos.md), [`clientes-y-segmentos.md`](./clientes-y-segmentos.md), [`propuesta-de-valor-y-mensajes.md`](./propuesta-de-valor-y-mensajes.md) y [`plan-comercial.md`](./plan-comercial.md). Aclarado: **Royal = Vecina Inmobiliaria**. El segmento de entrada queda con dos hipótesis en competencia (medianas con complejidad vs. pymes por intensidad) hasta tener entrevistas.
+
 ---
 
 ## 7. Retos de la pyme que el proyecto no considera (investigación 2026-11-15)

@@ -3,7 +3,7 @@
 > Documento narrativo: de dónde parte TRESICLOS, por dónde pasa y en qué se convierte si cumple su promesa.
 > Registrado el 2026-08-01. **Documento vivo:** se ajusta en cada hito según lo que la realidad confirme o niegue.
 >
-> Documentos hermanos: [canvas](./lean-canvas-tresiclos.md) (el qué) · [notas](./notas-lean-canvas.md) (la evidencia) · [condiciones](./condiciones-para-ser-empresa.md) (el validar) · [plan](./plan-para-cumplir-el-claim.md) (el construir) · [impacto](./impacto-de-tresiclos.md) (hecho vs. planeado)
+> Documentos hermanos: [canvas](./lean-canvas-tresiclos.md) (el qué) · [notas](./notas-lean-canvas.md) (la evidencia) · [condiciones](./condiciones-para-ser-empresa.md) (el validar) · [plan](./plan-para-cumplir-el-claim.md) (el construir) · [impacto](./impacto-de-tresiclos.md) (hecho vs. planeado) · [fundamentos](./fundamentos.md) · [clientes y segmentos](./clientes-y-segmentos.md) · [propuesta de valor](./propuesta-de-valor-y-mensajes.md) · [plan comercial](./plan-comercial.md)
 
 ---
 

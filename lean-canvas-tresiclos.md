@@ -2,7 +2,8 @@
 
 > Lienzo Lean para: TRESICLOS (Plantear Hipótesis, Iterar, Pivotar, Aprender, Escalar)
 > **v0.1 — borrador de hipótesis, framework tomado de Vecina Inmobiliaria**
-> Leyenda: 🔧 deriva del código/repo · 📌 decisión del fundador (sin validación de mercado) · ⚠️ hipótesis abierta
+> Leyenda: 🔧 deriva del código/repo · 📌 decisión del fundador (sin validación de mercado) · ⚠️ hipótesis abierta · ✅ validado con evidencia (ninguna todavía)
+> Documentos base para lo comercial: [fundamentos](./fundamentos.md) · [clientes y segmentos](./clientes-y-segmentos.md) · [propuesta de valor y mensajes](./propuesta-de-valor-y-mensajes.md) · [plan comercial](./plan-comercial.md)
 
 **Frase JTBD del cliente (hipótesis):**
 > "Quiero que mi negocio opere con criterio y trazabilidad aunque yo no esté encima de cada caso."
@@ -54,7 +55,7 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 
 ## 2. SEGMENTO MDO 📌 (decisión del fundador — tomada, pero sin validación de mercado aún)
 
-**Pymes en general** que enfrentan la tensión administrar-eficientemente vs. emprender-para-crecer y carecen de mindset, framework, tech o acompañamiento para resolverla. El vertical inmobiliario (Vecina Inmobiliaria / Royal Inmuebles) es la **puerta de entrada y piloto**, no el límite del mercado.
+**Pymes en general** que enfrentan la tensión administrar-eficientemente vs. emprender-para-crecer y carecen de mindset, framework, tech o acompañamiento para resolverla. El vertical inmobiliario (Vecina Inmobiliaria, también llamada Royal) es la **puerta de entrada y piloto**, no el límite del mercado.
 
 **Segmento inicial (primeros 10–20 clientes): por definir** (📌 decisión aplazada, 2026-11-15). ⚠️ Criterio candidato: segmentar por **intensidad** comercial, de servicio u operativa, no por tamaño ni sector (una empresa pequeña califica si tiene alguna intensidad alta); falta medirla en Vecina. Hipótesis de partida en la estrategia comercial: inmobiliarias y otros negocios de procesos relativamente sencillos — ver `notas-lean-canvas.md` §6.
 
