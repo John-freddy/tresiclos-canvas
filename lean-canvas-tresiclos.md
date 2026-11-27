@@ -149,21 +149,24 @@ La arquitectura es multi-tenant (`accountId`), lo que apunta a cobro por cuenta.
 
 ---
 
-## 8. MÉTRICAS CLAVE ⚠️ (mejor hipótesis disponible — pendiente validar contigo)
+## 8. MÉTRICAS CLAVE 📌 (v1, acordada 2026-11-27)
 
-> "Si las métricas no capturan la elección consciente de una persona, están mal."
+**Qué mide esta caja:** el negocio de TRESICLOS (cómo consigue, activa, retiene y cobra a sus clientes), no los resultados que el cliente logra con el producto. Marco: Customer Factory / AARRR de Maurya (métricas accionables: ligan acciones repetibles con resultados; "métricas son personas"), con la lógica de Lean Analytics de una métrica que importa según la etapa. Fuentes leídas: charla de Maurya sobre métricas accionables, entrevista de InfoQ (2017) y resúmenes de Lean Analytics; no se pudo leer el texto de *Running Lean*.
 
-Atadas a los objetos reales del sistema (caso, actividad, outcome):
-- **Calificación y opinión del cliente al cierre de cada caso** — al cerrarse un proceso, el sistema pide retroalimentación inmediata (califica + opina). Es la métrica que mejor cumple la regla de arriba: captura la elección consciente de una persona. Complementa la medición de SLA (el SLA mide si se cumplió el tiempo; el feedback mide si valió la pena). **Estado verificado (2026-11-04):** spec canónica aprobada (D-135, `backend/.../case-evaluation.md`, 2026-08-02) y trigger disponible (`case.completed.v1`); implementación (tabla, canal, API, UI) en Backlog, sin código.
-- **% de outcomes de agente aceptados por el motor sin corrección humana** — mide autonomía real, no solo actividad
-- **Tiempo de ciclo por caso** — eficiencia operativa del Process Engine
-- **Cuentas (tenants) activas con al menos un caso en curso** — tracción comercial
-- ⚠️ **Contención por proceso** (candidata): % de casos de un proceso resueltos por el agente sin derivar a un humano — mide resultado del proceso, no calidad de una conversación
-- ⚠️ **Costo por caso resuelto** (candidata): costo LLM + infraestructura vs. costo humano equivalente; exige línea base
+**Texto del Sheet (AG24:AP43, combinado):** "Hoy: a medir, aún sin clientes ni producción · Validación: entrevistas con dolor priorizado y disposición de pago · Adquisición: prospectos calificados por fuente · Activación: tiempo hasta el primer resultado útil · Retención: cuentas con casos en curso cada semana · Ingresos: recurrente, CAC y costo de IA por cliente · Referencia: clientes que traen a otros".
 
-- ⚠️ **Métricas comerciales del tenant propio** (candidatas, desde que TRESICLOS opere como su propio tenant): demostraciones iniciadas/completadas y conversión a cliente · CAC · ingreso recurrente · consumo de IA por prospecto y por cliente adquirido · tiempo humano por venta e implementación · % de actividades comerciales ejecutadas por agentes · tiempo hasta el primer resultado útil del cliente
+| Paso | Métrica | Estado |
+|---|---|---|
+| Validación (etapa de empatía) | Entrevistas donde el dolor aparece como prioritario y hay disposición de pago | ⚠️ Es la métrica que importa **hoy**; sin entrevistas registradas |
+| Adquisición | Prospectos calificados por fuente; qué fuentes traen clientes rentables | ⚠️ Sin medir; Koda no genera demanda ([plan comercial](./plan-comercial.md) §5) |
+| Activación | Tiempo hasta el primer resultado útil (primer proceso con casos reales corriendo) | ⚠️ Sin medir |
+| Retención | Cuentas con casos en curso cada semana, por cohorte | ⚠️ Será la métrica principal al haber clientes (etapa de retención) |
+| Ingresos | Ingreso recurrente, CAC y costo de IA por cliente | ⚠️ Sin precio definido |
+| Referencia | Clientes que traen a otros (empieza por la red de Vecina) | ⚠️ Sin medir |
 
-Las candidatas de contención y costo vienen del nivel "valor empresarial" del marco de medición de Salesforce (eficacia · rendimiento · interacción · valor empresarial) — ver `notas-lean-canvas.md` §5. Se adoptan solo si el piloto confirma que se pueden medir.
+Casi todas coinciden con los indicadores de [`plan-comercial.md`](./plan-comercial.md) §6. **Estado real:** ninguna se mide hoy (no hay producción, clientes ni línea base).
+
+**Qué salió de la caja (versión previa y propuesta descartada):** los resultados del cliente (casos cerrados a tiempo, metas con indicador, ciclos de mejora cerrados con efecto medido), la calificación del cliente al cierre (D-135, Backlog, sin código), la autonomía de la IA (% de outcomes de agente aceptados sin corrección), el tiempo de ciclo, la contención por proceso y el costo por caso. No son métricas del negocio sino **evidencia de valor**: sirven para definir la activación y la retención, y alimentan Ventaja competitiva y la validación con Vecina. Los candidatos de contención y costo vienen del marco de Salesforce (ver [`notas-lean-canvas.md`](./notas-lean-canvas.md) §5) y se adoptan solo si el piloto confirma que se pueden medir. La calificación al cierre es además **insumo para los agentes** (cierra el loop de aprender).
 
 Este feedback no es solo métrica: es **insumo para los agentes** — la fuente con la que revisan qué está pasando en la operación (cierra el loop de "capacidad de aprender").
 

@@ -66,6 +66,12 @@ P1 Modelar y ejecutar procesos con casos, responsables y plazos · P2 Planificar
 
 Núcleo definido por el fundador (planificar, ejecutar, mejorar), una funcionalidad por problema. P2 está en construcción: existen estructura, roles, metas comerciales MVP, indicadores e iniciativas de mejora (MCA); faltan el modelo de estrategia, objetivos y plan, y el agente de planificación. Estado técnico (solo en desarrollo, verificado el 2026-11-04) y detalle por solución en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4. Punto de partida, no redacción final.
 
+## 10. Métricas clave
+
+Hoy: a medir, aún sin clientes ni producción · Validación: entrevistas con dolor priorizado y disposición de pago · Adquisición: prospectos calificados por fuente · Activación: tiempo hasta el primer resultado útil · Retención: cuentas con casos en curso cada semana · Ingresos: recurrente, CAC y costo de IA por cliente · Referencia: clientes que traen a otros.
+
+Miden el negocio de TRESICLOS (AARRR de Maurya), no los resultados del cliente. La métrica que importa hoy es la de validación; con clientes, la retención. Detalle en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §8.
+
 ---
 
 ## Referencias
@@ -81,6 +87,7 @@ Núcleo definido por el fundador (planificar, ejecutar, mejorar), una funcionali
 | 7. Problema | Problemas estructurales de [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §4 (fundamentos del 2026-11-27) más los operativos observados por el fundador; reformulados como JTBD y acordados el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1 |
 | 8. Alternativas existentes | Lista previa del canvas, reorganizada por problema el 2026-11-27; evidencia de ANIF y DANE en [`evidencia-de-mercado.md`](../evidencia-de-mercado.md); nombres de herramientas sin verificar | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md), sección Alternativas existentes |
 | 9. Solución | Capacidades de [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) (estado verificado el 2026-11-04) y secciones previas del canvas, reorganizadas por problema el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4 |
+| 10. Métricas clave | Marco de Maurya (métricas accionables, Customer Factory/AARRR) y Lean Analytics (una métrica según la etapa); indicadores del plan comercial §6; acordado el 2026-11-27 (primero se propuso mal con métricas de resultado del cliente y se corrigió) | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §8 |
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 
