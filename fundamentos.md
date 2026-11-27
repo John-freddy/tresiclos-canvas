@@ -27,7 +27,7 @@ Mantener una relación coherente entre: razón de ser, identidad, propuesta de v
 
 ## 4. Identidad 📌
 
-TRESICLOS es una empresa tecnológica especializada en conectar la dirección estratégica con la operación cotidiana de las organizaciones a través de la gestión de procesos, fortaleciendo su capacidad de mejorar continuamente, prosperar y perdurar. La identidad debe trascender las tecnologías de un momento dado: la IA y la automatización son recursos fundamentales, no la razón de ser.
+TRESICLOS es una empresa tecnológica especializada en conectar la dirección estratégica con la operación cotidiana de las organizaciones a través de la gestión de procesos, fortaleciendo su capacidad de mejorar continuamente, prosperar y perdurar.
 
 ## 5. Principios (formulación definitiva pendiente) 📌
 

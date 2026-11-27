@@ -32,23 +32,11 @@ Contribuimos a construir organizaciones capaces de mantener la coherencia entre 
 
 TRESICLOS es una empresa tecnológica especializada en conectar la dirección estratégica con la operación cotidiana de las organizaciones a través de la gestión de procesos, fortaleciendo su capacidad de mejorar continuamente, prosperar y perdurar en el tiempo.
 
-La identidad empresarial debe conservar un nivel de abstracción que trascienda las tecnologías utilizadas en un momento determinado. La inteligencia artificial y la automatización son recursos fundamentales de nuestra solución, pero no constituyen por sí mismas nuestra razón de ser.
-
 ### 2b. Como producto
 
-TRESICLOS es una plataforma SaaS multi-tenant, no un CRM ni un BPM, que combina:
+TRESICLOS es una plataforma tecnológica de gestión empresarial que permite conectar la estrategia con la operación, gestionar procesos y desarrollar capacidades de mejora continua.
 
-- un modelo de datos empresarial compartido;
-- gestión comercial y atención al cliente;
-- un motor de procesos configurables, humanos, automatizados o mixtos;
-- agentes de IA que colaboran con las personas;
-- integraciones con sistemas externos;
-- indicadores, seguimiento y mejora continua;
-- Koda, un agente que facilita la configuración y administración.
-
-Los procesos evolucionan de forma progresiva hacia una mayor participación de la IA.
-
-*Estado: en desarrollo, sin producción ni clientes. "Ejecutan actividades" por agente sigue parcial (`ai_task` Blocked, verificado el 2026-11-04; reverificar antes de usar en ventas).*
+*Estado: en desarrollo, sin producción ni clientes. De qué está hecha la plataforma (componentes, agentes, Koda) vive en la Solución del canvas, no en la definición.*
 
 ## 3. Propuesta de valor
 
@@ -132,7 +120,7 @@ Hipótesis: la primera fila viene de lo que el fundador observa; las emociones d
 |---|---|---|
 | 1. Golden Circle (WHY, HOW, WHAT) | Definiciones del fundador: texto "TRESICLOS — Fundamentos estratégicos y modelo de negocio", §3.1–3.3 (entregado el 2026-11-27; no existe como archivo en el repo) | [`fundamentos.md`](../fundamentos.md) §3 |
 | 2a. TRESICLOS como empresa | Mismo texto, §4 "Identidad empresarial" | [`fundamentos.md`](../fundamentos.md) §4 |
-| 2b. TRESICLOS como producto | Resumen pegado por el fundador ("¿Qué es realmente TRESICLOS?") y resumen ejecutivo (plataforma SaaS multi-tenant); acordado el 2026-11-27 con dos ajustes: "colaboran con" en vez de "ejecutan" y se mantiene "SaaS multi-tenant"; estado técnico de [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) | [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) |
+| 2b. TRESICLOS como producto | Definición del fundador (2026-11-27). Reemplazó una versión propuesta a partir de un resumen técnico-comercial, que listaba componentes y se descartó por ser inventario y no definición | [`fundamentos.md`](../fundamentos.md) §4 y §5 (coherente con identidad, principios y PUV) |
 | 3. Propuesta de valor | Definición del fundador (texto de fundamentos, §6.1), reformulada el 2026-11-27 por acuerdo en la conversación de trabajo (v3: abre con la ampliación de la capacidad del equipo empresarial y se redujo al mensaje core: estrategia↔operación, control, ejecución por personas y agentes, aprendizaje) | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
 | 4. High Level Concept | Propuesto por el fundador como "el Waze para la dirección empresarial" (texto de fundamentos, §6.3); reformulado y acordado el 2026-11-27 como "copiloto empresarial". Waze queda como analogía de apoyo | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 y §2 |
 | 5. Palabras clave | Derivadas el 2026-11-27 de la PUV, el HLC y los fundamentos (WHY, HOW, principios); acordadas con el fundador | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
@@ -148,6 +136,6 @@ Hipótesis: la primera fila viene de lo que el fundador observa; las emociones d
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 
-**Puntos abiertos que afectan a este documento:** cuál de los tres problemas es el *prioritario* (se decide con entrevistas, [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §6); la redacción integral del WHAT y si la identidad es "empresa tecnológica" o algo más amplio ([`fundamentos.md`](../fundamentos.md) §7, puntos 1 y 3).
+**Puntos abiertos que afectan a este documento:** "gestión empresarial" como etiqueta de producto puede leerse como ERP (Siigo, World Office, SAP): probar en entrevistas qué entiende el comprador al oírla (hipótesis); cuál de los tres problemas es el *prioritario* (se decide con entrevistas, [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §6); la redacción integral del WHAT y si la identidad es "empresa tecnológica" o algo más amplio ([`fundamentos.md`](../fundamentos.md) §7, puntos 1 y 3).
 
 **Última actualización:** 2026-11-27
