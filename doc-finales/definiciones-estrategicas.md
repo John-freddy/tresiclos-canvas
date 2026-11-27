@@ -62,9 +62,9 @@ Texto del Sheet (resumen): Control: Excel, WhatsApp, coordinador, CRM · Estrate
 
 ## 9. Solución
 
-P1 Casos con responsable, plazo e historial · P2 Metas e indicadores por responsable · P3 Hallazgos de mejora con acta confirmada.
+P1 Modelar y ejecutar procesos con casos, responsables y plazos · P2 Planificar la organización con acompañamiento de IA · P3 IA que acompaña la mejora: hallazgos, acciones y actas confirmadas.
 
-Una funcionalidad por problema, como hipótesis a probar (punto de partida, no redacción final). El estado técnico (solo en desarrollo, verificado el 2026-11-04) y el detalle por solución están en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4.
+Núcleo definido por el fundador (planificar, ejecutar, mejorar), una funcionalidad por problema. P2 está en construcción. Estado técnico (solo en desarrollo, verificado el 2026-11-04) y detalle por solución en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4. Punto de partida, no redacción final.
 
 ---
 
