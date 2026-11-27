@@ -74,6 +74,12 @@ Hoy: a medir, aún sin clientes ni producción · Validación: entrevistas con d
 
 Miden el negocio de TRESICLOS (AARRR de Maurya), no los resultados del cliente. La métrica que importa hoy es la de validación; con clientes, la retención. Detalle en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §8.
 
+## 11. Ventaja competitiva
+
+Hoy: ninguna demostrada · A construir: costo de cambio por el aprendizaje y los procesos acumulados de cada cliente · Acceso a una operación real (Vecina) y a TRESICLOS como su propio tenant · Hipótesis: mejora continua con agentes frente a consultoría por horas.
+
+Marco de Maurya (prueba de Cohen y 7 Powers de Helmer). Lo construido (motor, permisos, trazabilidad) no cuenta porque se puede copiar. Detalle en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §9.
+
 ---
 
 ## Referencias
@@ -90,6 +96,7 @@ Miden el negocio de TRESICLOS (AARRR de Maurya), no los resultados del cliente. 
 | 8. Alternativas existentes | Lista previa del canvas, reorganizada por problema el 2026-11-27; evidencia de ANIF y DANE en [`evidencia-de-mercado.md`](../evidencia-de-mercado.md); nombres de herramientas sin verificar | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md), sección Alternativas existentes |
 | 9. Solución | Capacidades de [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) (estado verificado el 2026-11-04) y secciones previas del canvas, reorganizadas por problema el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4 |
 | 10. Métricas clave | Marco de Maurya (métricas accionables, Customer Factory/AARRR) y Lean Analytics (una métrica según la etapa); indicadores del plan comercial §6; acordado el 2026-11-27 (primero se propuso mal con métricas de resultado del cliente y se corrigió) | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §8 |
+| 11. Ventaja competitiva | Marco de Maurya (prueba de Jason Cohen y 7 Powers de Hamilton Helmer); evaluación de poderes y recorte de lo construido acordados el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §9 |
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 

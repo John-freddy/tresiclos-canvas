@@ -172,17 +172,23 @@ Este feedback no es solo métrica: es **insumo para los agentes** — la fuente 
 
 ---
 
-## 9. VENTAJA COMPETITIVA ⚠️ (hoy: lo técnico está construido en dev; nada demostrado en producción)
+## 9. VENTAJA COMPETITIVA 📌 (v1, acordada 2026-11-27)
 
-**Construido 🔧:** el agente IA razona pero **no autoriza solo**: el motor de procesos valida outcomes y el backend es la fuente de verdad. Difícil de replicar con un chatbot suelto o un CRM + bot sin gobierno, porque combina motor de procesos propio + gobierno de agentes + multi-tenant real.
+**Marco:** Maurya usa la prueba de Jason Cohen (una ventaja injusta es la que no se puede copiar ni comprar) y las 7 Powers de Hamilton Helmer (escala, red, contraposicionamiento, costos de cambio, marca, recurso exclusivo, poder de proceso): revisar cuáles aplican, identificar los activos que las harían posibles y escribir una narrativa en el tiempo. Si nada es evidente, es mejor dejar la caja con lo que hay que con algo débil. Fuentes: páginas de LEANSPARK (la empresa de Maurya) y resúmenes de Helmer y Cohen; no se leyeron ni *7 Powers* ni el ensayo original de Cohen.
 
-**Apuesta ⚠️:** el motor de mejora continua ya existe en código (MCA V1), pero no está demostrado que cambie resultados reales — pasar de "otro SaaS" a "consultoría escalada por agentes" exige datos de clientes: no hay producción, el feedback del cliente no está construido y la proactividad del agente apenas empieza (Roy). La ventaja completa solo existe si el piloto demuestra que una pyme sobre TRESICLOS mejora métricas que la misma pyme con un stack genérico (CRM-WhatsApp tipo Kommo/HighLevel, suite tipo Monday/Zoho/Bitrix24, o CRM vertical inmobiliario tipo Wasi/Tokko) no puede mejorar.
+**Texto del Sheet (BA7:BI22, combinado):** "Hoy: ninguna demostrada · A construir: costo de cambio por el aprendizaje y los procesos acumulados de cada cliente · Acceso a una operación real (Vecina) y a TRESICLOS como su propio tenant · Hipótesis: mejora continua con agentes frente a consultoría por horas".
 
-**Evidencia por uso propio ⚠️:** si TRESICLOS vende con TRESICLOS, la ventaja deja de ser solo afirmación: el propio proceso comercial es la demostración. Límite: eso prueba que ejecuta trabajo comercial, no que mejore a *otras* empresas; la validación completa exige clientes distintos con procesos distintos.
+| Poder (Helmer) | Lectura | Estado |
+|---|---|---|
+| Costos de cambio | Procesos, roles, historial y aprendizaje acumulados por cliente | ⚠️ Candidata principal; solo existe con uso real (hoy no hay clientes) |
+| Recurso exclusivo | Vecina como operación real y el tenant propio como laboratorio | ⚠️ Parcial: un solo acceso; falta demostrar que importa al cliente |
+| Contraposicionamiento | La consultoría por horas y las suites no canibalizarían su modelo para ofrecer mejora continua con agentes | ⚠️ Hipótesis; se prueba en entrevistas |
+| Escala, red, marca | No aplican hoy | — |
+| Autoridad personal (lista de Cohen) | Marca y contenido del fundador ([plan comercial](./plan-comercial.md) §5) | ⚠️ Fuera de la caja por ahora para no inflarla; se puede sumar |
 
-En un gestor de tareas genérico (Asana/ClickUp/Notion), una tarea vinculada a un proceso sigue siendo una tarjeta aislada. En TRESICLOS conserva el caso, el proceso que la originó, responsables, SLA e historial auditable — el contexto no se pierde al pasar de "proceso formal" a "trabajo del día a día".
+**Qué salió de la caja:** lo construido (motor de procesos, permisos acotados, trazabilidad, agente que razona pero no autoriza solo, multi-tenant, la combinación con el marco de Kaplan y Norton). Por la prueba de Cohen son funcionalidades y código que otro puede copiar; siguen en Solución y como base de la validación con Vecina. Tampoco cuentan por sí solos el motor de mejora continua (MCA V1) ni el resultado de vender TRESICLOS con TRESICLOS: lo primero no está demostrado que cambie resultados y lo segundo prueba que ejecuta trabajo comercial, no que mejore a otras empresas ([plan comercial](./plan-comercial.md) §8).
 
-Ningún competidor genérico (Notion, Asana/ClickUp, Zapier/Make, un CRM suelto) resuelve las 4 barreras a la vez — son solo tech. TRESICLOS combina tech + framework de gestión probado (Kaplan & Norton) + acompañamiento activo de agentes: no ordena tareas, construye la capacidad de la empresa de aprender.
+**Condición para que la ventaja exista:** que el piloto muestre que una pyme sobre TRESICLOS mejora métricas que con un stack genérico (CRM-WhatsApp, suite pyme o CRM vertical) no mejora, y que dejar el sistema le cueste algo real.
 
 ---
 
