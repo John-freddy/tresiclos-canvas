@@ -24,8 +24,6 @@ En su componente tecnológico:
 
 Contribuimos a construir organizaciones capaces de mantener la coherencia entre sus aspiraciones estratégicas y su operación cotidiana mediante soluciones tecnológicas.
 
-*La redacción integral del WHAT deberá consolidarse posteriormente, preservando estos tres componentes.*
-
 ## 2. ¿Qué es TRESICLOS?
 
 ### 2a. Como empresa
@@ -114,6 +112,42 @@ Hipótesis: la primera fila viene de lo que el fundador observa; las emociones d
 
 ---
 
+## 15. Tesis y capacidad de fondo
+
+Toda pyme vive dos desafíos en tensión: administrar eficientemente lo que existe y emprender para crecer hacia lo que todavía no existe. No resuelve bien ninguno por cuatro barreras observadas: mindset, framework, tecnología y acompañamiento. La capacidad de fondo que TRESICLOS construye es la capacidad de la empresa de aprender; normalizar la operación es el medio, no el fin.
+
+**Alcance (acordado el 2026-11-27):** hoy TRESICLOS aborda "administrar eficientemente". "Emprender para crecer" queda como **visión futura**: no tiene problema, solución ni métrica en el canvas (capacidades 13 a 15 parciales o planeadas; el CRM para crecer está fuera de alcance).
+
+| Barrera | Dónde se atiende hoy (lectura) |
+|---|---|
+| Tecnología | Problema 1 (control de casos): motor de procesos, casos, SLA, trazabilidad |
+| Framework | Problema 2 (estrategia → resultados) y lentes metodológicas del agente de mejora (BSC, 4DX); parcial |
+| Mindset y acompañamiento | HOW (acceso a conocimientos, metodologías y recursos); acompañamiento bajo demanda (Koda); son las barreras más débiles |
+| Capacidad de aprender | Problema 3 y principios 4 y 5 |
+
+---
+
+## 16. Principios
+
+*Formulación definitiva pendiente (fundador).*
+
+1. **Coherencia estratégica:** la operación cotidiana contribuye conscientemente a las aspiraciones estratégicas.
+2. **Gestión por procesos:** los procesos articulan estrategia, personas, recursos, información y tecnología.
+3. **Accesibilidad:** las capacidades avanzadas de gestión no deben quedar reservadas a quien tiene más recursos o estructuras especializadas. ⚠️ **Abierto (2026-11-27):** choca con el segmento de entrada (medianas con capacidad de pago); no se resuelve todavía.
+4. **Aprendizaje organizacional:** no solo identificar problemas; comprenderlos, hallar alternativas, movilizar recursos y transformar el funcionamiento.
+5. **Mejora continua:** el aprendizaje se convierte en mejoras reales y sostenibles.
+6. **Ampliación de capacidades humanas:** la tecnología y la IA amplían al equipo sin sustituir su responsabilidad de dirección.
+
+| Principio | Dónde se refleja hoy (lectura) |
+|---|---|
+| 1 | WHY y PUV (conectar estrategia y operación) |
+| 2 | HOW y motor de procesos |
+| 3 | Sin reflejo: tensión con el segmento de entrada |
+| 4 y 5 | Problema 3, promesa "aprende", agente de mejora continua |
+| 6 | Control en la PUV: permisos acotados, validación del motor, supervisión humana |
+
+---
+
 ## Referencias
 
 | Sección de este documento | Origen | Documento de trabajo |
@@ -133,9 +167,11 @@ Hipótesis: la primera fila viene de lo que el fundador observa; las emociones d
 | 12. Segmento de mercado y early adopter | Texto de fundamentos del fundador (§7: tres categorías de cliente, segmento de entrada, criterio de complejidad) cruzado con Steve Blank (earlyvangelists) y Maurya (segmento y early adopter); acordado el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §2 · [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §3 |
 | 13. Eventos disparadores emocionales | Jobs-to-be-Done (Moesta) aplicado a los tres problemas, las observaciones del fundador y el segmento de entrada; acordado el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1 |
 | 14. Componente emocional | Mensajes por interlocutor de [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §4 y el primer problema JTBD; emociones por rol como hipótesis; acordado el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1 |
+| 15. Tesis y capacidad de fondo | Tesis del fundador (2026-08-01, observación empírica); "emprender para crecer" pasa a visión futura por decisión del 2026-11-27 | [`camino-de-tresiclos.md`](../camino-de-tresiclos.md) (La tesis) · [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1 y §4 · [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) |
+| 16. Principios | Fundamentos del fundador (§5), llevados tal cual; tabla de reflejo y tensión del principio 3 acordadas el 2026-11-27 | [`fundamentos.md`](../fundamentos.md) §5 y §7 |
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 
-**Puntos abiertos que afectan a este documento:** "gestión empresarial" como etiqueta de producto puede leerse como ERP (Siigo, World Office, SAP): probar en entrevistas qué entiende el comprador al oírla (hipótesis); cuál de los tres problemas es el *prioritario* (se decide con entrevistas, [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §6); la redacción integral del WHAT y si la identidad es "empresa tecnológica" o algo más amplio ([`fundamentos.md`](../fundamentos.md) §7, puntos 1 y 3).
+**Puntos abiertos que afectan a este documento:** accesibilidad (principio 3) frente al segmento de entrada de medianas con capacidad de pago; "gestión empresarial" como etiqueta de producto puede leerse como ERP (Siigo, World Office, SAP): probar en entrevistas qué entiende el comprador al oírla (hipótesis); cuál de los tres problemas es el *prioritario* (se decide con entrevistas, [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §6).
 
 **Última actualización:** 2026-11-27

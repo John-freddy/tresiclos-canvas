@@ -23,7 +23,7 @@ Mantener una relación coherente entre: razón de ser, identidad, propuesta de v
 
 **HOW — cómo.** Conectamos la dirección estratégica con la operación cotidiana mediante la gestión de procesos, facilitando el acceso a conocimientos, metodologías y recursos que permiten convertir el aprendizaje en mejoras reales y sostenibles.
 
-**WHAT — qué hacemos.** Tres componentes: (1) desarrollo y divulgación de conocimiento; (2) construcción de entornos de experimentación y demostración empresarial; (3) desarrollo de soluciones tecnológicas. En lo tecnológico: soluciones que mantienen la coherencia entre aspiraciones estratégicas y operación. *La redacción integral del WHAT está pendiente; debe preservar los tres componentes.*
+**WHAT — qué hacemos.** Tres componentes: (1) desarrollo y divulgación de conocimiento; (2) construcción de entornos de experimentación y demostración empresarial; (3) desarrollo de soluciones tecnológicas. En lo tecnológico: soluciones que mantienen la coherencia entre aspiraciones estratégicas y operación.
 
 ## 4. Identidad 📌
 
@@ -49,10 +49,8 @@ TRESICLOS es una empresa tecnológica especializada en conectar la dirección es
 
 ## 7. Puntos abiertos (donde choca o falta cerrar)
 
-1. **¿Empresa tecnológica o más?** La identidad dice "empresa tecnológica", pero el WHAT incluye conocimiento y entornos de demostración. Decidir si conocimiento y demostración son parte de la identidad o medios comerciales.
-2. **Accesibilidad vs. segmento.** El principio 3 apunta a quienes tienen menos recursos; el segmento de entrada del documento original es mediano y con capacidad de pago. Ver [clientes y segmentos](./clientes-y-segmentos.md) §3.
-3. **WHAT por consolidar** en una redacción única.
-4. **Nivel de abstracción.** El WHY es de propósito; no es un mensaje de venta. Lo que dicen los clientes hoy (ver [segmentos](./clientes-y-segmentos.md) §5) es más operativo; el puente está en [propuesta de valor](./propuesta-de-valor-y-mensajes.md).
+1. **Accesibilidad vs. segmento.** El principio 3 apunta a quienes tienen menos recursos; el segmento de entrada del documento original es mediano y con capacidad de pago. Ver [clientes y segmentos](./clientes-y-segmentos.md) §3.
+2. **Nivel de abstracción.** El WHY es de propósito; no es un mensaje de venta. Lo que dicen los clientes hoy (ver [segmentos](./clientes-y-segmentos.md) §5) es más operativo; el puente está en [propuesta de valor](./propuesta-de-valor-y-mensajes.md).
 
 ## 8. Reglas de trabajo
 
