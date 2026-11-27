@@ -68,7 +68,7 @@ Demostrar que TRESICLOS vende con TRESICLOS prueba que ejecuta trabajo comercial
 
 ## 9. Decisiones pendientes
 
-1. Segmento de entrada (A o B) — tras entrevistas.
+1. Segmento de entrada: A (medianas en crecimiento) acordada como hipótesis el 2026-11-27, B como alternativa — se decide tras entrevistas.
 2. Posición de ACME y pantalla de cristal; relación con los tenants de demo.
 3. Qué puede hacer Koda sola (ofertas, pagos) y bajo qué condiciones.
 4. Duración y costo de la demo.

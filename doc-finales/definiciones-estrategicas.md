@@ -80,6 +80,14 @@ Hoy: ninguna demostrada · A construir: costo de cambio por el aprendizaje y los
 
 Marco de Maurya (prueba de Cohen y 7 Powers de Helmer). Lo construido (motor, permisos, trazabilidad) no cuenta porque se puede copiar. Detalle en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §9.
 
+## 12. Segmento de mercado y early adopter
+
+Entrada (por validar): empresas medianas en crecimiento (51 a 200 trabajadores) cuya complejidad operativa crece más rápido que su capacidad de gestión, con procesos interdependientes y operación distribuida · Cliente: el equipo directivo, que decide y paga · Usuarios: equipos comercial, de servicio y operativo · Validación: Vecina (Royal). Prueba que funciona, no que el mercado paga.
+
+Early adopter: reconocen el problema y buscan una solución · ya probaron algo (Excel, CRM, consultoría) · tienen presupuesto y pagan por acceso temprano · acceso directo al decisor.
+
+Detalle y alternativa (hipótesis B) en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §2 y [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §3.
+
 ---
 
 ## Referencias
@@ -97,6 +105,7 @@ Marco de Maurya (prueba de Cohen y 7 Powers de Helmer). Lo construido (motor, pe
 | 9. Solución | Capacidades de [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) (estado verificado el 2026-11-04) y secciones previas del canvas, reorganizadas por problema el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4 |
 | 10. Métricas clave | Marco de Maurya (métricas accionables, Customer Factory/AARRR) y Lean Analytics (una métrica según la etapa); indicadores del plan comercial §6; acordado el 2026-11-27 (primero se propuso mal con métricas de resultado del cliente y se corrigió) | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §8 |
 | 11. Ventaja competitiva | Marco de Maurya (prueba de Jason Cohen y 7 Powers de Hamilton Helmer); evaluación de poderes y recorte de lo construido acordados el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §9 |
+| 12. Segmento de mercado y early adopter | Texto de fundamentos del fundador (§7: tres categorías de cliente, segmento de entrada, criterio de complejidad) cruzado con Steve Blank (earlyvangelists) y Maurya (segmento y early adopter); acordado el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §2 · [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §3 |
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 

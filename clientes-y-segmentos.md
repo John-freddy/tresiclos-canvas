@@ -1,6 +1,6 @@
 # Clientes y segmentos — a quién, con qué dolor y cómo se valida
 
-> Reúne la segmentación del trabajo de fundamentos (2026-11-27) con lo ya registrado en el canvas. **El segmento de entrada tiene dos hipótesis en competencia** (§3); se decide con entrevistas, no antes.
+> Reúne la segmentación del trabajo de fundamentos (2026-11-27) con lo ya registrado en el canvas. **Segmento de entrada:** hipótesis A (medianas en crecimiento, texto de fundamentos) acordada el 2026-11-27 para la caja del canvas; B queda como alternativa (§3). Se decide con entrevistas, no antes.
 > Leyenda: 📌 decisión del fundador · ⚠️ hipótesis · ✅ validado (ninguna todavía).
 > Evidencia externa (Colombia y mundo): [evidencia de mercado](./evidencia-de-mercado.md).
 > Documentos hermanos: [fundamentos](./fundamentos.md) · [canvas](./lean-canvas-tresiclos.md) · [propuesta de valor](./propuesta-de-valor-y-mensajes.md) · [plan comercial](./plan-comercial.md)
@@ -21,7 +21,7 @@ La **complejidad / intensidad** pesa más que el tamaño o el sector. Dos formul
 - *Complejidad:* organizaciones cuya complejidad operativa crece más rápido que su capacidad de gestión (hipótesis especialmente interesante del fundador).
 - *Intensidad:* comercial (oportunidades, vendedores, clientes), de servicio (casos recurrentes) u operativa (procesos internos, responsabilidades).
 
-## 3. Segmento de entrada — dos hipótesis en competencia ⚠️
+## 3. Segmento de entrada — A acordada, B alternativa ⚠️
 
 | | **A. Medianas en crecimiento con complejidad** (fundamentos) | **B. Pymes con intensidad, empezando por inmobiliarias** (canvas) |
 |---|---|---|
@@ -32,7 +32,9 @@ La **complejidad / intensidad** pesa más que el tamaño o el sector. Dos formul
 | Tensión | Principio de accesibilidad (fundamentos §5.3) | Distancia al segmento estratégico |
 | Qué evidencia lo decide | ¿Quién siente el dolor *prioritario* y paga? ¿Cuánto tarda en decidir? ¿Qué intensidad/complejidad mide cada entrevistado? | Lo mismo |
 
-**Características deseables del earlyvangelist** (ambas hipótesis): problema reconocido y urgente; acceso al decisor; disposición a adoptar algo nuevo; capacidad y voluntad de pago; complejidad suficiente para demostrar la propuesta. Empresas concretas: por identificar.
+**Características deseables del earlyvangelist** (ambas hipótesis): problema reconocido y urgente; acceso al decisor; disposición a adoptar algo nuevo; capacidad y voluntad de pago; complejidad suficiente para demostrar la propuesta. **Añadidas con Blank (2026-11-27):** busca activamente una solución y ya probó algo (parche propio); si no paga por acceso temprano, no es earlyvangelist. Se verifican en entrevistas. Empresas concretas: por identificar.
+
+**Vecina (Royal) es cliente de validación, no early adopter ni segmento de entrada** (fundamentos §7.1): prueba que la solución funciona, no que el mercado paga. En Colombia, mediana = 51 a 200 trabajadores (~27.000 empresas); ver [evidencia de mercado](./evidencia-de-mercado.md) §2. Texto de la caja en [`lean-canvas-tresiclos.md`](./lean-canvas-tresiclos.md) §2.
 
 **Segmento estratégico (preliminar):** empresas medianas y grandes, operaciones distribuidas, varias áreas, procesos interdependientes, volumen alto, necesidad de alinear estrategia y operación, capacidad de invertir.
 

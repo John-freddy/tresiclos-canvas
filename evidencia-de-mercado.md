@@ -78,7 +78,7 @@
 
 - **Hipótesis A (medianas en crecimiento):** coincide con donde la evidencia de gestión es más fuerte. Mercado pequeño (~27.000 medianas formales), ciclo de venta largo.
 - **Hipótesis B (pymes con intensidad, inmobiliarias):** hay más empresas (~106.000 pequeñas), pero la evidencia de gestión es más débil y la base de formalización y de adopción digital es menor.
-- **Conclusión provisional:** la evidencia no decide entre A y B. Sí advierte de que "pymes" en Colombia, sin distinguir tamaño, mezcla un mercado donde el 91,8 % son microempresas. El criterio de intensidad debería acompañarse de un piso de tamaño (por ejemplo, desde 11 trabajadores) para no apuntar a micronegocios.
+- **Conclusión provisional:** la evidencia no decide entre A y B. Sí advierte de que "pymes" en Colombia, sin distinguir tamaño, mezcla un mercado donde el 91,8 % son microempresas. El criterio de intensidad debería acompañarse de un piso de tamaño para no apuntar a micronegocios. *Actualización 2026-11-27:* se acordó la hipótesis A (medianas, 51 a 200 trabajadores en Colombia) como segmento de entrada de la caja; B queda como alternativa.
 
 ## 7b. Qué hay que preguntar en las entrevistas
 

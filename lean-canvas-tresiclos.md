@@ -54,13 +54,21 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 
 ---
 
-## 2. SEGMENTO MDO 📌 (decisión del fundador — tomada, pero sin validación de mercado aún)
+## 2. SEGMENTO MDO 📌 (v1, acordada 2026-11-27; por validar con entrevistas)
 
-**Pymes en general** que enfrentan la tensión administrar-eficientemente vs. emprender-para-crecer y carecen de mindset, framework, tech o acompañamiento para resolverla. El vertical inmobiliario (Vecina Inmobiliaria, también llamada Royal) es la **puerta de entrada y piloto**, no el límite del mercado.
+**Marco:** Maurya (el segmento de clientes es el mercado total y el early adopter un subconjunto estrecho; se separa quien paga de quien usa) y Steve Blank (earlyvangelists; Royal como cliente de validación, no como prueba de que el mercado paga). Se cruzó con el texto de fundamentos del fundador (§7).
 
-**Segmento inicial (primeros 10–20 clientes): por definir** (📌 decisión aplazada, 2026-11-15). ⚠️ Criterio candidato: segmentar por **intensidad** comercial, de servicio u operativa, no por tamaño ni sector (una empresa pequeña califica si tiene alguna intensidad alta); falta medirla en Vecina. Hipótesis de partida en la estrategia comercial: inmobiliarias y otros negocios de procesos relativamente sencillos — ver `notas-lean-canvas.md` §6.
+**Texto del Sheet, caja Segmento (BJ7:BS29):** "Entrada (por validar): empresas medianas en crecimiento (51 a 200 trabajadores) cuya complejidad operativa crece más rápido que su capacidad de gestión, con procesos interdependientes y operación distribuida · Cliente: el equipo directivo, que decide y paga · Usuarios: equipos comercial, de servicio y operativo · Validación: Vecina (Royal). Prueba que funciona, no que el mercado paga".
 
-**Early adopter:** redes/franquicias de agentes independientes con modelo de confianza territorial ya validado (ej. Vecina Inmobiliaria), que ya sienten el dolor (casos perdidos, dependencia de una sola persona) y tienen presupuesto para resolverlo.
+**Texto del Sheet, caja Early Adopter (BJ31:BS43):** "Reconocen el problema y buscan una solución · Ya probaron algo (Excel, CRM, consultoría) · Tienen presupuesto y pagan por acceso temprano · Acceso directo al decisor".
+
+**Criterios y decisiones:**
+- **Segmento de entrada = medianas en crecimiento** (fundamentos §7.2). En Colombia la mediana es de 51 a 200 trabajadores o activos de 5.001 a 30.000 SMMLV (~27.000 empresas; La República, citando Confecámaras; ver [evidencia de mercado](./evidencia-de-mercado.md) §2). La complejidad pesa más que el tamaño (§7.4), pero se explicita el rango para no apuntar a micronegocios (91,8 % de las empresas).
+- **Vecina (Royal) es el cliente de validación**, no el segmento de entrada ni el early adopter. Una versión anterior de este bloque la trataba como early adopter; se corrigió.
+- **Hipótesis B (alternativa, fuera de la caja):** pymes con intensidad comercial, de servicio u operativa, empezando por inmobiliarias y redes con modelo territorial (estrategia del 2026-11-15). Más empresas (~106.000 pequeñas), pero la evidencia de gestión es más débil y la formalización menor. Se decide con entrevistas.
+- **Early adopter (Blank):** reconoce el problema, lo busca resolver con plazo, ya armó una solución provisional y tiene presupuesto; si no paga por acceso temprano, no lo es. Dos rasgos (busca activamente y ya probó algo) no estaban en la lista del fundador y se verifican en entrevistas. La parte "ya probó algo" solo la confirma un resumen no inglés del libro.
+- **Segmento estratégico** (medianas y grandes, multi-área, operación distribuida): sin cambios, en [`clientes-y-segmentos.md`](./clientes-y-segmentos.md) §3.
+- **Tipo de mercado (Blank: existente, nuevo o resegmentado):** sin definir. Los roles de cliente de Blank (quien decide, quien paga, el saboteador) no se verificaron y quedan fuera.
 
 ---
 
