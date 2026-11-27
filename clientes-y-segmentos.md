@@ -2,6 +2,7 @@
 
 > Reúne la segmentación del trabajo de fundamentos (2026-11-27) con lo ya registrado en el canvas. **El segmento de entrada tiene dos hipótesis en competencia** (§3); se decide con entrevistas, no antes.
 > Leyenda: 📌 decisión del fundador · ⚠️ hipótesis · ✅ validado (ninguna todavía).
+> Evidencia externa (Colombia y mundo): [evidencia de mercado](./evidencia-de-mercado.md).
 > Documentos hermanos: [fundamentos](./fundamentos.md) · [canvas](./lean-canvas-tresiclos.md) · [propuesta de valor](./propuesta-de-valor-y-mensajes.md) · [plan comercial](./plan-comercial.md)
 
 ## 1. Tres tipos de cliente 📌

@@ -48,6 +48,14 @@ Dirección, Estrategia, Procesos, Visibilidad, Control, Trazabilidad, Ejecución
 
 Con TRESICLOS, el equipo empresarial gestiona con más precisión sus procesos, los alinea con la estrategia y fortalece su contribución a crear valor.
 
+## 7. Problema (3 principales)
+
+| Contexto (Cuando...) | JOB (Quiero...) | Outcome (Para...) |
+|---|---|---|
+| La operación depende de personas dispersas, WhatsApp y memoria del equipo, y un caso se cae sin que me entere | Ver y controlar cada caso en curso, con responsables, plazos e historial | Enterarme a tiempo y confiar en lo que se hizo y por qué |
+| La dirección define metas y planes, pero el día a día los diluye y no sé qué parte de la operación los está moviendo | Que cada proceso esté alineado con las metas e indicadores que persigo | Que la estrategia se convierta en resultados sin perseguir a cada persona |
+| Busco mejorar, pero no sé qué cambiar primero ni si lo que cambié funcionó | Que la organización aprenda de cada caso y me lleguen mejoras concretas, con evidencia | Mejorar de forma continua sin soltar la operación ni contratar una consultora |
+
 ---
 
 ## Referencias
@@ -60,9 +68,10 @@ Con TRESICLOS, el equipo empresarial gestiona con más precisión sus procesos, 
 | 4. High Level Concept | Propuesto por el fundador como "el Waze para la dirección empresarial" (texto de fundamentos, §6.3); reformulado y acordado el 2026-11-27 como "copiloto empresarial". Waze queda como analogía de apoyo | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 y §2 |
 | 5. Palabras clave | Derivadas el 2026-11-27 de la PUV, el HLC y los fundamentos (WHY, HOW, principios); acordadas con el fundador | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
 | 6. Cómo cambia la vida del cliente | Definición del fundador (trabajo de fundamentos del 2026-11-27), tal cual; confirmada el 2026-11-27 como contenido del campo del canvas | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
+| 7. Problema | Problemas estructurales de [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §4 (fundamentos del 2026-11-27) más los operativos observados por el fundador; reformulados como JTBD y acordados el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1 |
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 
-**Puntos abiertos que afectan a este documento:** la redacción integral del WHAT y si la identidad es "empresa tecnológica" o algo más amplio ([`fundamentos.md`](../fundamentos.md) §7, puntos 1 y 3).
+**Puntos abiertos que afectan a este documento:** cuál de los tres problemas es el *prioritario* (se decide con entrevistas, [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §6); la redacción integral del WHAT y si la identidad es "empresa tecnológica" o algo más amplio ([`fundamentos.md`](../fundamentos.md) §7, puntos 1 y 3).
 
 **Última actualización:** 2026-11-27

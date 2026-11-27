@@ -25,10 +25,11 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 
 | Contexto (Cuando...) | JOB (Quiero...) | Outcome (Para...) |
 |---|---|---|
-| El negocio crece y los procesos (ventas, atención, seguimiento) dependen de personas dispersas, WhatsApp manual y memoria del equipo | Estandarizar y automatizar la operación sin perder trazabilidad ni criterio humano | Escalar sin que la calidad dependa de que "alguien se acuerde" o esté disponible |
-| Un caso se cae (cliente sin respuesta, proceso atado a una sola persona) | Tener visibilidad y control real de cada caso en curso | No enterarse del problema cuando ya es tarde |
-| Ya probó CRM + bots sueltos sin gobierno | Que el agente IA actúe con límites claros, no como caja negra | Confiar en lo que el agente hizo y por qué |
-| Quiere crecer pero el día a día se lo come; no sabe qué mejorar primero ni si lo que cambió funcionó | Que alguien revise lo que está pasando y me traiga la mejora concreta, con evidencia | Emprender para crecer sin soltar la operación ni contratar una consultora |
+| La operación depende de personas dispersas, WhatsApp y memoria del equipo, y un caso se cae sin que me entere | Ver y controlar cada caso en curso, con responsables, plazos e historial | Enterarme a tiempo y confiar en lo que se hizo y por qué |
+| La dirección define metas y planes, pero el día a día los diluye y no sé qué parte de la operación los está moviendo | Que cada proceso esté alineado con las metas e indicadores que persigo | Que la estrategia se convierta en resultados sin perseguir a cada persona |
+| Busco mejorar, pero no sé qué cambiar primero ni si lo que cambié funcionó | Que la organización aprenda de cada caso y me lleguen mejoras concretas, con evidencia | Mejorar de forma continua sin soltar la operación ni contratar una consultora |
+
+**Problemas acordados 📌 (2026-11-27, v3):** tres, en voz del cliente, uno por pieza de la PUV (control de la operación, estrategia↔operación, aprendizaje). Corresponden a los problemas estructurales de [`clientes-y-segmentos.md`](./clientes-y-segmentos.md) §4. **Orden = prioridad hipotética:** se abre con el 2 porque es el que más probablemente se siente y se paga (lo que cuentan las empresas hoy); el 1 sostiene la PUV, pero es el más estratégico. ⚠️ Se decide con entrevistas. Los JOB no nombran la solución (ni la IA): eso vive en la PUV y en el bloque Solución. **Evidencia externa (2026-11-27):** [`evidencia-de-mercado.md`](./evidencia-de-mercado.md): los tres son estructurales plausibles, pero las pymes colombianas nombran obstáculos externos y no hay dato directo de ninguno. La fila anterior "ya probó CRM + bots sueltos sin gobierno / agente como caja negra" no era un problema sino una alternativa existente: vive en ALTERNATIVAS EXISTENTES.
 
 **Dos niveles del problema (2026-11-15):**
 - *Plataforma:* las pymes no tienen un modo gobernado de convertir intención, conversaciones y procesos en una operación repetible.
