@@ -10,7 +10,7 @@
 | Nivel | Texto | Para qué sirve |
 |---|---|---|
 | **Promesa corta** 📌 | **Ejecuta y aprende.** | Lo que se recuerda y se verifica |
-| **Propuesta de valor** 📌 | Ampliar la capacidad del empresario para dirigir y transformar su organización, haciendo de los procesos una realidad observable y alineada con la estrategia, y de la IA un recurso de acompañamiento permanente. | Definición interna; 4 dimensiones: capacidad de dirección, observabilidad, alineación estratégica, acompañamiento con IA |
+| **Propuesta de valor** 📌 (versión acordada el 2026-11-27) | Ampliar la capacidad del empresario para dirigir y transformar su organización, haciendo de los procesos una realidad observable y alineada con la estrategia, y de la inteligencia artificial un recurso que, junto al equipo, ejecuta, acompaña y aprende de cada caso de forma permanente. | Definición interna. Dimensiones: dirección y transformación, observabilidad, alineación estratégica, acompañamiento permanente con IA, y —añadidas el 2026-11-27— ejecución y aprendizaje, para ser coherente con la promesa. "Ejecuta" es hoy parcial en el producto (ver §3) |
 | **Transformación del cliente** 📌 | Con TRESICLOS, el equipo empresarial gestiona con más precisión sus procesos, los alinea con la estrategia y fortalece su contribución a crear valor. | Qué cambia en el cliente, sin depender de la tecnología |
 | **Concepto de alto nivel** 📌 | **El Waze para la dirección empresarial** (§2) | Explicar rápido; no necesariamente eslogan |
 | **Claim largo** | "El único sistema que no solo ordena la operación de tu pyme, sino que aprende de cada caso que cierras — con la voz de tus clientes incluida — y viene a buscarte con la mejora antes de que tú la pidas." | Visión a ~12 meses; no se promete de entrada |

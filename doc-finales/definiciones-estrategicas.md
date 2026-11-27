@@ -30,6 +30,12 @@ TRESICLOS es una empresa tecnológica especializada en conectar la dirección es
 
 La identidad empresarial debe conservar un nivel de abstracción que trascienda las tecnologías utilizadas en un momento determinado. La inteligencia artificial y la automatización son recursos fundamentales de nuestra solución, pero no constituyen por sí mismas nuestra razón de ser.
 
+## 3. Propuesta de valor
+
+**PUV conceptual**
+
+Ampliar la capacidad del empresario para dirigir y transformar su organización, haciendo de los procesos una realidad observable y alineada con la estrategia, y de la inteligencia artificial un recurso que, junto al equipo, ejecuta, acompaña y aprende de cada caso de forma permanente.
+
 ---
 
 ## Referencias
@@ -38,6 +44,7 @@ La identidad empresarial debe conservar un nivel de abstracción que trascienda 
 |---|---|---|
 | 1. Golden Circle (WHY, HOW, WHAT) | Definiciones del fundador: texto "TRESICLOS — Fundamentos estratégicos y modelo de negocio", §3.1–3.3 (entregado el 2026-11-27; no existe como archivo en el repo) | [`fundamentos.md`](../fundamentos.md) §3 |
 | 2. ¿Qué es TRESICLOS? | Mismo texto, §4 "Identidad empresarial" | [`fundamentos.md`](../fundamentos.md) §4 |
+| 3. Propuesta de valor | Definición del fundador (texto de fundamentos, §6.1), ampliada con "ejecuta" y "aprende" el 2026-11-27 por acuerdo en la conversación de trabajo | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 
