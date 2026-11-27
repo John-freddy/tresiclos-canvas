@@ -1,6 +1,6 @@
 # Definiciones estratégicas de TRESICLOS
 
-> Hoja "Definiciones Estrategicas" del Google Sheet del canvas: lleva solo lo que **no** está en la hoja "Lean Canvas" (secciones 1 y 2: Golden Circle e identidad; columnas sección, definición, estado/origen). Las secciones 3 a 10 viven en el canvas; aquí se conservan como documento final con referencias. Si cambia una definición de 1 o 2, se actualiza también en la hoja.
+> Hoja "Definiciones Estrategicas" del Google Sheet del canvas: lleva solo lo que **no** está en la hoja "Lean Canvas" (secciones 1 y 2: Golden Circle e identidad como empresa y como producto; columnas sección, definición, estado/origen). Las secciones 3 a 10 viven en el canvas; aquí se conservan como documento final con referencias. Si cambia una definición de 1 o 2, se actualiza también en la hoja.
 
 ## 1. Golden Circle
 
@@ -28,9 +28,27 @@ Contribuimos a construir organizaciones capaces de mantener la coherencia entre 
 
 ## 2. ¿Qué es TRESICLOS?
 
+### 2a. Como empresa
+
 TRESICLOS es una empresa tecnológica especializada en conectar la dirección estratégica con la operación cotidiana de las organizaciones a través de la gestión de procesos, fortaleciendo su capacidad de mejorar continuamente, prosperar y perdurar en el tiempo.
 
 La identidad empresarial debe conservar un nivel de abstracción que trascienda las tecnologías utilizadas en un momento determinado. La inteligencia artificial y la automatización son recursos fundamentales de nuestra solución, pero no constituyen por sí mismas nuestra razón de ser.
+
+### 2b. Como producto
+
+TRESICLOS es una plataforma SaaS multi-tenant, no un CRM ni un BPM, que combina:
+
+- un modelo de datos empresarial compartido;
+- gestión comercial y atención al cliente;
+- un motor de procesos configurables, humanos, automatizados o mixtos;
+- agentes de IA que colaboran con las personas;
+- integraciones con sistemas externos;
+- indicadores, seguimiento y mejora continua;
+- Koda, un agente que facilita la configuración y administración.
+
+Los procesos evolucionan de forma progresiva hacia una mayor participación de la IA.
+
+*Estado: en desarrollo, sin producción ni clientes. "Ejecutan actividades" por agente sigue parcial (`ai_task` Blocked, verificado el 2026-11-04; reverificar antes de usar en ventas).*
 
 ## 3. Propuesta de valor
 
@@ -113,7 +131,8 @@ Hipótesis: la primera fila viene de lo que el fundador observa; las emociones d
 | Sección de este documento | Origen | Documento de trabajo |
 |---|---|---|
 | 1. Golden Circle (WHY, HOW, WHAT) | Definiciones del fundador: texto "TRESICLOS — Fundamentos estratégicos y modelo de negocio", §3.1–3.3 (entregado el 2026-11-27; no existe como archivo en el repo) | [`fundamentos.md`](../fundamentos.md) §3 |
-| 2. ¿Qué es TRESICLOS? | Mismo texto, §4 "Identidad empresarial" | [`fundamentos.md`](../fundamentos.md) §4 |
+| 2a. TRESICLOS como empresa | Mismo texto, §4 "Identidad empresarial" | [`fundamentos.md`](../fundamentos.md) §4 |
+| 2b. TRESICLOS como producto | Resumen pegado por el fundador ("¿Qué es realmente TRESICLOS?") y resumen ejecutivo (plataforma SaaS multi-tenant); acordado el 2026-11-27 con dos ajustes: "colaboran con" en vez de "ejecutan" y se mantiene "SaaS multi-tenant"; estado técnico de [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) | [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) |
 | 3. Propuesta de valor | Definición del fundador (texto de fundamentos, §6.1), reformulada el 2026-11-27 por acuerdo en la conversación de trabajo (v3: abre con la ampliación de la capacidad del equipo empresarial y se redujo al mensaje core: estrategia↔operación, control, ejecución por personas y agentes, aprendizaje) | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
 | 4. High Level Concept | Propuesto por el fundador como "el Waze para la dirección empresarial" (texto de fundamentos, §6.3); reformulado y acordado el 2026-11-27 como "copiloto empresarial". Waze queda como analogía de apoyo | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 y §2 |
 | 5. Palabras clave | Derivadas el 2026-11-27 de la PUV, el HLC y los fundamentos (WHY, HOW, principios); acordadas con el fundador | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
