@@ -1,5 +1,7 @@
 # Definiciones estratégicas de TRESICLOS
 
+> Hoja "Definiciones Estrategicas" del Google Sheet del canvas: lleva solo lo que **no** está en la hoja "Lean Canvas" (secciones 1 y 2: Golden Circle e identidad; columnas sección, definición, estado/origen). Las secciones 3 a 10 viven en el canvas; aquí se conservan como documento final con referencias. Si cambia una definición de 1 o 2, se actualiza también en la hoja.
+
 ## 1. Golden Circle
 
 ### WHY — Por qué existimos
