@@ -96,7 +96,7 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 
 El canvas se usa para ajustar y evidenciar en la propia empresa lo que se va a ofrecer: el estado de cada fila es el real, no el deseado. Estado verificado el 2026-11-04 contra el repo (⚠️ reverificar), **solo en desarrollo**.
 
-| Problema ([§1](#1-problema--jtbd-🔧-firme-con-hipótesis-a-validar)) | Solución | Estado |
+| Problema (§1) | Solución | Estado |
 |---|---|---|
 | 1. Control de casos | Procesos con caso, responsable, plazo e historial; personas y agentes en un solo lugar | **Hecho en dev** |
 | 2. Estrategia → resultados | Metas e indicadores con responsables y seguimiento | **Parcial:** metas comerciales e indicadores; modelo estratégico tipo Kaplan y Norton sin verificar |
