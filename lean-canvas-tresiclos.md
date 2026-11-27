@@ -65,7 +65,7 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 
 ## 3. PROPUESTA DE VALOR — PUV
 
-**PUV conceptual 📌 (acordada 2026-11-27):** Quien dirige una organización deja de perseguir su operación y vuelve a dirigirla: sus procesos, ejecutados por personas y agentes de IA —con una participación creciente de la IA—, son visibles, están alineados con la estrategia y avanzan bajo reglas, permisos y trazabilidad. Además, la organización aprende de cada caso: la IA la acompaña de forma permanente y le propone qué mejorar.
+**PUV conceptual 📌 (v3, acordada 2026-11-27):** Ampliamos la capacidad del equipo empresarial para conectar la estrategia con la operación: procesos visibles y controlados, ejecutados por personas y agentes de IA, que aprenden de cada caso.
 
 **Cómo se garantiza el control:** el agente razona bajo permisos acotados (`allowed_tools`/`allowed_resources`), el motor de procesos valida el resultado y una persona supervisa. Hoy "ejecuta" es parcial: los agentes operan casos por tools conversacionales; que el motor ejecute actividades por agente (`ai_task`) sigue Blocked.
 

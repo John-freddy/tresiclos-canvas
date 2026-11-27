@@ -34,7 +34,7 @@ La identidad empresarial debe conservar un nivel de abstracción que trascienda 
 
 **PUV conceptual**
 
-Quien dirige una organización deja de perseguir su operación y vuelve a dirigirla: sus procesos, ejecutados por personas y agentes de IA —con una participación creciente de la IA—, son visibles, están alineados con la estrategia y avanzan bajo reglas, permisos y trazabilidad. Además, la organización aprende de cada caso: la IA la acompaña de forma permanente y le propone qué mejorar.
+Ampliamos la capacidad del equipo empresarial para conectar la estrategia con la operación: procesos visibles y controlados, ejecutados por personas y agentes de IA, que aprenden de cada caso.
 
 ## 4. High Level Concept
 
@@ -56,7 +56,7 @@ Con TRESICLOS, el equipo empresarial gestiona con más precisión sus procesos, 
 |---|---|---|
 | 1. Golden Circle (WHY, HOW, WHAT) | Definiciones del fundador: texto "TRESICLOS — Fundamentos estratégicos y modelo de negocio", §3.1–3.3 (entregado el 2026-11-27; no existe como archivo en el repo) | [`fundamentos.md`](../fundamentos.md) §3 |
 | 2. ¿Qué es TRESICLOS? | Mismo texto, §4 "Identidad empresarial" | [`fundamentos.md`](../fundamentos.md) §4 |
-| 3. Propuesta de valor | Definición del fundador (texto de fundamentos, §6.1), reformulada el 2026-11-27 por acuerdo en la conversación de trabajo para incluir ejecución, aprendizaje y control, y expresada en lenguaje de resultado | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
+| 3. Propuesta de valor | Definición del fundador (texto de fundamentos, §6.1), reformulada el 2026-11-27 por acuerdo en la conversación de trabajo (v3: abre con la ampliación de la capacidad del equipo empresarial y se redujo al mensaje core: estrategia↔operación, control, ejecución por personas y agentes, aprendizaje) | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
 | 4. High Level Concept | Propuesto por el fundador como "el Waze para la dirección empresarial" (texto de fundamentos, §6.3); reformulado y acordado el 2026-11-27 como "copiloto empresarial". Waze queda como analogía de apoyo | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 y §2 |
 | 5. Palabras clave | Derivadas el 2026-11-27 de la PUV, el HLC y los fundamentos (WHY, HOW, principios); acordadas con el fundador | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
 | 6. Cómo cambia la vida del cliente | Definición del fundador (trabajo de fundamentos del 2026-11-27), tal cual; confirmada el 2026-11-27 como contenido del campo del canvas | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
