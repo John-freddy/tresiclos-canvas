@@ -121,7 +121,7 @@ Análisis condicionado: asume el claim cumplido **con evidencia** (mejora medida
 - Matices: procesos humanos, automatizados o mixtos que evolucionan hacia más IA (coherente con `ai_task`); personas y agentes sobre un modelo de datos compartido; "disponibilidad 24/7" como beneficio (sin medir).
 - Lo que ese resumen no cubre y ya tenemos: voz del cliente, capacidad de aprender, dato acumulado como defensa y línea base.
 
-**PUV acordada (2026-11-27):** se tomó la definición del fundador y se amplió con "ejecuta" y "aprende" para alinearla con la promesa; texto en [`propuesta-de-valor-y-mensajes.md`](./propuesta-de-valor-y-mensajes.md) §1. Salvedad: "ejecuta" es parcial hoy (`ai_task` Blocked).
+**PUV acordada (2026-11-27):** se partió de la definición del fundador y se reformuló (dos versiones el mismo día) para alinearla con la promesa "ejecuta y aprende", añadir control/trazabilidad y usar lenguaje de resultado; se dejó fuera la proactividad por no estar construida; texto en [`propuesta-de-valor-y-mensajes.md`](./propuesta-de-valor-y-mensajes.md) §1. Salvedad: "ejecuta" es parcial hoy (`ai_task` Blocked).
 
 **Por decidir:** segmento inicial (¿criterio de intensidad?); qué actividades comerciales puede ejecutar el agente sin humano; condiciones comerciales que Koda podría ofrecer sola; duración y costo de la demo.
 

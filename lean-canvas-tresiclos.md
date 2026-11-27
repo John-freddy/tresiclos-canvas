@@ -65,9 +65,9 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 
 ## 3. PROPUESTA DE VALOR — PUV
 
-**PUV conceptual 📌 (acordada 2026-11-27):** Ampliar la capacidad del empresario para dirigir y transformar su organización, haciendo de los procesos una realidad observable y alineada con la estrategia, y de la inteligencia artificial un recurso que, junto al equipo, ejecuta, acompaña y aprende de cada caso de forma permanente.
+**PUV conceptual 📌 (acordada 2026-11-27):** Quien dirige una organización deja de perseguir su operación y vuelve a dirigirla: sus procesos, ejecutados por personas y agentes de IA —con una participación creciente de la IA—, son visibles, están alineados con la estrategia y avanzan bajo reglas, permisos y trazabilidad. Además, la organización aprende de cada caso: la IA la acompaña de forma permanente y le propone qué mejorar.
 
-**Control:** el agente razona bajo permisos acotados (`allowed_tools`/`allowed_resources`), el motor de procesos valida el resultado y una persona supervisa. Hoy "ejecuta" es parcial: los agentes operan casos por tools conversacionales; que el motor ejecute actividades por agente (`ai_task`) sigue Blocked.
+**Cómo se garantiza el control:** el agente razona bajo permisos acotados (`allowed_tools`/`allowed_resources`), el motor de procesos valida el resultado y una persona supervisa. Hoy "ejecuta" es parcial: los agentes operan casos por tools conversacionales; que el motor ejecute actividades por agente (`ai_task`) sigue Blocked.
 
 **Promesa central 📌 (2026-11-15): "Ejecuta y aprende".** Personas y agentes de IA ejecutan los procesos de la empresa con control y trazabilidad, y la empresa aprende de cada caso que cierra. Es la versión corta y verificable del claim de abajo: *ejecuta* es lo que se puede mostrar primero; *aprende* es lo que ningún stack genérico cierra. Estado honesto de "ejecuta": los agentes operan casos por tools en modo conversacional (Natalia); que el motor ejecute actividades por agente (`ai_task`) sigue Blocked.
 
