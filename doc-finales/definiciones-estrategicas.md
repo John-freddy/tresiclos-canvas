@@ -40,6 +40,14 @@ Quien dirige una organización deja de perseguir su operación y vuelve a dirigi
 
 El copiloto empresarial: tú diriges, la IA ejecuta y aprende contigo.
 
+## 5. Palabras clave
+
+Dirección, Estrategia, Procesos, Visibilidad, Control, Trazabilidad, Ejecución, Aprendizaje, Acompañamiento, Copiloto
+
+## 6. Cómo cambia la vida del cliente
+
+Con TRESICLOS, el equipo empresarial gestiona con más precisión sus procesos, los alinea con la estrategia y fortalece su contribución a crear valor.
+
 ---
 
 ## Referencias
@@ -50,6 +58,8 @@ El copiloto empresarial: tú diriges, la IA ejecuta y aprende contigo.
 | 2. ¿Qué es TRESICLOS? | Mismo texto, §4 "Identidad empresarial" | [`fundamentos.md`](../fundamentos.md) §4 |
 | 3. Propuesta de valor | Definición del fundador (texto de fundamentos, §6.1), reformulada el 2026-11-27 por acuerdo en la conversación de trabajo para incluir ejecución, aprendizaje y control, y expresada en lenguaje de resultado | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
 | 4. High Level Concept | Propuesto por el fundador como "el Waze para la dirección empresarial" (texto de fundamentos, §6.3); reformulado y acordado el 2026-11-27 como "copiloto empresarial". Waze queda como analogía de apoyo | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 y §2 |
+| 5. Palabras clave | Derivadas el 2026-11-27 de la PUV, el HLC y los fundamentos (WHY, HOW, principios); acordadas con el fundador | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
+| 6. Cómo cambia la vida del cliente | Definición del fundador (trabajo de fundamentos del 2026-11-27), tal cual; confirmada el 2026-11-27 como contenido del campo del canvas | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 

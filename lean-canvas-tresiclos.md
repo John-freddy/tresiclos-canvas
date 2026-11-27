@@ -75,7 +75,7 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 
 **Claim largo:** "El único sistema que no solo ordena la operación de tu pyme, sino que aprende de cada caso que cierras — con la voz de tus clientes incluida — y viene a buscarte con la mejora antes de que tú la pidas."
 
-**Palabras clave:** Normalización operativa · Capacidad de aprender · Multi-tenant · Proceso · Agente operativo · Trazabilidad · Contexto operacional completo · Canal (WhatsApp) · CRM · Supervisión humana
+**Palabras clave 📌 (acordadas 2026-11-27):** Dirección, Estrategia, Procesos, Visibilidad, Control, Trazabilidad, Ejecución, Aprendizaje, Acompañamiento, Copiloto
 
 **Un mismo valor, tres lenguajes ⚠️** (a validar con compradores reales):
 
@@ -85,7 +85,9 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 | Director comercial | Mejor atención, seguimiento y ejecución comercial |
 | Responsable de operaciones | Procesos que avanzan, menos tareas repetitivas, más trazabilidad |
 
-**Cómo cambia la vida del cliente:** pasa de administrar el caos a supervisar un sistema que ejecuta con criterio — y cada tarea que ve conserva el proceso que la originó, el caso completo, responsables, SLA e historial, no es una tarjeta aislada como en un gestor de tareas genérico.
+**Cómo cambia la vida del cliente 📌:** Con TRESICLOS, el equipo empresarial gestiona con más precisión sus procesos, los alinea con la estrategia y fortalece su contribución a crear valor.
+
+*Lectura operativa ⚠️ (borrador previo, sirve para la emoción y el día a día):* pasa de administrar el caos a supervisar un sistema que ejecuta con criterio — y cada tarea que ve conserva el proceso que la originó, el caso completo, responsables, SLA e historial, no es una tarjeta aislada como en un gestor de tareas genérico.
 
 ---
 

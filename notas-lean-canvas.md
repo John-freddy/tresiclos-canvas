@@ -125,6 +125,8 @@ Análisis condicionado: asume el claim cumplido **con evidencia** (mejora medida
 
 **HLC acordado (2026-11-27):** "El copiloto empresarial: tú diriges, la IA ejecuta y aprende contigo." Se eligió "copiloto" por cercanía a lo que TRESICLOS es para el empresario; Waze queda como analogía de apoyo. Pendiente: verificar que el término no esté ocupado en el mercado (Copilot de Microsoft/GitHub) y decidir si "el copiloto" es la plataforma o la cara que Koda le pone al empresario.
 
+**Palabras clave acordadas (2026-11-27):** Dirección, Estrategia, Procesos, Visibilidad, Control, Trazabilidad, Ejecución, Aprendizaje, Acompañamiento, Copiloto. Se dejaron fuera IA/agentes (medio, no razón de ser), mejora continua (cubierta por aprendizaje), operación cotidiana y personas.
+
 **Por decidir:** segmento inicial (¿criterio de intensidad?); qué actividades comerciales puede ejecutar el agente sin humano; condiciones comerciales que Koda podría ofrecer sola; duración y costo de la demo.
 
 **Marcos de emprendimiento recibidos (2026-11-15):** Klement (se contrata un progreso: coincide con el JTBD del canvas); Blank (las ideas son hipótesis hasta validarlas con clientes: señala la brecha de validación); Maurya (validar primero los riesgos que matan: tabla en `condiciones-para-ser-empresa.md`); Ries (categoría: ver §2). Aportan método de validación, no capacidades nuevas.
