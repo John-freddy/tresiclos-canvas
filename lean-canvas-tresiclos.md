@@ -92,7 +92,20 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 
 ---
 
-## 4. SOLUCIÓN — mapeada a las 4 barreras (tesis del fundador)
+## 4. SOLUCIÓN 📌 (acordada 2026-11-27, por problema)
+
+El canvas se usa para ajustar y evidenciar en la propia empresa lo que se va a ofrecer: el estado de cada fila es el real, no el deseado. Estado verificado el 2026-11-04 contra el repo (⚠️ reverificar), **solo en desarrollo**.
+
+| Problema ([§1](#1-problema--jtbd-🔧-firme-con-hipótesis-a-validar)) | Solución | Estado |
+|---|---|---|
+| 1. Control de casos | Procesos con caso, responsable, plazo e historial; personas y agentes en un solo lugar | **Hecho en dev** |
+| 2. Estrategia → resultados | Metas e indicadores con responsables y seguimiento | **Parcial:** metas comerciales e indicadores; modelo estratégico tipo Kaplan y Norton sin verificar |
+| 3. Mejorar y aprender | Agente que detecta qué mejorar y propone acciones; una persona confirma (acta) | **Hecho en V1**, indicadores cargados a mano; la voz del cliente al cierre (D-135) es solo spec |
+| Transversal | Permisos acotados por agente, supervisión humana y trazabilidad | Hecho; supervisar a los propios agentes con evidencia, parcial |
+
+**Texto del Sheet:** las tres soluciones numeradas, "Siempre con permisos acotados y trazabilidad" y "Hoy solo en desarrollo". Quedan fuera del Sheet los nombres técnicos y todo lo Blocked, Won't do o en Backlog (`ai_task`, proactividad, voz del cliente). ⚠️ "Agente" no implica que el motor ejecute actividades: hoy opera casos por conversación. ⚠️ La solución al problema 2 es la más delgada y su problema es el menos respaldado ([`evidencia-de-mercado.md`](./evidencia-de-mercado.md)): es lo primero que conviene probar en la propia empresa.
+
+### Marco de las 4 barreras (tesis del fundador) — detalle técnico
 
 - **Tech** 🔧 firme: Process Engine (casos + actividades end-to-end), CRM + Entity Explorer, Channel Manager (WhatsApp/inbox), Frontend de supervisión humana. Cada actividad conserva su caso, proceso, responsables, SLA e historial inmutable (`Event Occurrence`) — no una tarjeta aislada como en un task manager genérico. Los agentes ya operan casos hoy mediante tools en modo conversacional (ej. Natalia avanza y deriva oportunidades); la ejecución de actividades por el propio motor (`ai_task`) aún no.
 - **Framework** — agentes especializados en el modelo de Kaplan & Norton (Balanced Scorecard) para acompañar planeación y ejecución de estrategia. **Implementado en V1** (`agente_mejora_continua`, D-008/D-015: BSC, 4DX, PDCA, Kaizen y Six Sigma como "lentes metodológicas"): lee datos, propone hallazgos y deja actas confirmadas por una persona (MCA V1 cerrado 2026-09-19). Sin verificar: que la lente BSC opere como contenido — ver `impacto-de-tresiclos.md`.
@@ -170,13 +183,18 @@ Ningún competidor genérico (Notion, Asana/ClickUp, Zapier/Make, un CRM suelto)
 
 ---
 
-## ALTERNATIVAS EXISTENTES
+## ALTERNATIVAS EXISTENTES 📌 (acordadas 2026-11-27, por problema)
 
-No compite contra "otro CRM" o "otro chatbot" sueltos, ni contra suites genéricas de trabajo (Notion como wiki, Asana/ClickUp como gestor de tareas, Zapier/Make como automatización con cientos de conectores) — foco deliberado en el dominio de negocio, no en cobertura genérica. Compite contra:
-- Hojas de cálculo + WhatsApp manual
-- Contratar más personas para "acordarse" del proceso
-- Herramientas sueltas (CRM + Zapier + chatbot) sin gobierno ni trazabilidad
-- Seguir aguantando el caos operativo
+No compite contra "otro CRM" o "otro chatbot" sueltos, ni contra suites genéricas de trabajo (Notion como wiki, Asana/ClickUp como gestor de tareas, Zapier/Make como automatización con cientos de conectores) — foco deliberado en el dominio de negocio, no en cobertura genérica. Cómo se resuelve hoy cada problema ([`lean-canvas-tresiclos.md`](./lean-canvas-tresiclos.md) §1):
+
+| Problema | Alternativas hoy |
+|---|---|
+| 1. Control de casos | Excel + WhatsApp, memoria del equipo, contratar a alguien que "se acuerde"; CRM con tareas; gestores de tareas (Trello, Asana) |
+| 2. Estrategia → resultados | Reuniones de seguimiento + Excel; OKR o tableros en hojas de cálculo; tableros de BI; consultoría de estrategia; el gerente persiguiendo |
+| 3. Mejorar y aprender | Capacitación, certificaciones de calidad, consultores o coaching, la intuición del dueño |
+| Transversal | Suites pyme (Zoho, Bitrix24, Odoo), CRM con WhatsApp (Kommo, HighLevel), **asistentes de IA genéricos** (ChatGPT, Copilot; nueva, por probar si ya los usan), seguir aguantando el caos |
+
+**Evidencia** ([`evidencia-de-mercado.md`](./evidencia-de-mercado.md)): ~65 % de las pymes emprende acciones de mejora, sobre todo capacitación (39 %) y certificaciones (22 %) (ANIF) — la alternativa real del problema 3 es formación, no software; en micronegocios solo el 10,9 % usa computador o tableta — ahí la alternativa dominante es no usar herramienta. ⚠️ Los nombres de herramientas vienen de la memoria del modelo, sin verificar funciones ni precios. Los CRM inmobiliarios (Wasi, Tokko, EasyBroker) no se listan: se prevé coexistir más que competir ([`notas-lean-canvas.md`](./notas-lean-canvas.md) §4). El comparable real es una consultora o un COO fraccional (mismo §4).
 
 ---
 
