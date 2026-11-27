@@ -71,7 +71,9 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 
 **Promesa central 📌 (2026-11-15): "Ejecuta y aprende".** Personas y agentes de IA ejecutan los procesos de la empresa con control y trazabilidad, y la empresa aprende de cada caso que cierra. Es la versión corta y verificable del claim de abajo: *ejecuta* es lo que se puede mostrar primero; *aprende* es lo que ningún stack genérico cierra. Estado honesto de "ejecuta": los agentes operan casos por tools en modo conversacional (Natalia); que el motor ejecute actividades por agente (`ai_task`) sigue Blocked.
 
-**High Level Concept (claim largo):** "El único sistema que no solo ordena la operación de tu pyme, sino que aprende de cada caso que cierras — con la voz de tus clientes incluida — y viene a buscarte con la mejora antes de que tú la pidas."
+**High Level Concept 📌 (acordado 2026-11-27):** El copiloto empresarial: tú diriges, la IA ejecuta y aprende contigo. *(siempre junto a "ejecuta"; Waze queda como analogía de apoyo).*
+
+**Claim largo:** "El único sistema que no solo ordena la operación de tu pyme, sino que aprende de cada caso que cierras — con la voz de tus clientes incluida — y viene a buscarte con la mejora antes de que tú la pidas."
 
 **Palabras clave:** Normalización operativa · Capacidad de aprender · Multi-tenant · Proceso · Agente operativo · Trazabilidad · Contexto operacional completo · Canal (WhatsApp) · CRM · Supervisión humana
 

@@ -12,12 +12,12 @@
 | **Promesa corta** 📌 | **Ejecuta y aprende.** | Lo que se recuerda y se verifica |
 | **Propuesta de valor** 📌 (versión acordada el 2026-11-27) | Quien dirige una organización deja de perseguir su operación y vuelve a dirigirla: sus procesos, ejecutados por personas y agentes de IA —con una participación creciente de la IA—, son visibles, están alineados con la estrategia y avanzan bajo reglas, permisos y trazabilidad. Además, la organización aprende de cada caso: la IA la acompaña de forma permanente y le propone qué mejorar. | Definición interna, en forma de párrafo descriptivo (como el de la plantilla de Vecina); la frase corta vive en el High Level Concept. Dimensiones: dirección, visibilidad, alineación estratégica, ejecución, aprendizaje y acompañamiento permanente, con control (reglas, permisos, trazabilidad). "Ejecuta" es hoy parcial (por eso "participación creciente de la IA", ver §3). Se dejó fuera la proactividad ("viene a buscarte") por no estar construida; vive en el claim largo |
 | **Transformación del cliente** 📌 | Con TRESICLOS, el equipo empresarial gestiona con más precisión sus procesos, los alinea con la estrategia y fortalece su contribución a crear valor. | Qué cambia en el cliente, sin depender de la tecnología |
-| **Concepto de alto nivel** 📌 | **El Waze para la dirección empresarial** (§2) | Explicar rápido; no necesariamente eslogan |
+| **Concepto de alto nivel (HLC)** 📌 (acordado 2026-11-27) | **El copiloto empresarial: tú diriges, la IA ejecuta y aprende contigo.** | Es el campo High Level Concept del canvas. Usarlo siempre con "ejecuta": sin ese verbo "copiloto" se lee como asistente de chat. Waze queda como analogía de apoyo (§2) |
 | **Claim largo** | "El único sistema que no solo ordena la operación de tu pyme, sino que aprende de cada caso que cierras — con la voz de tus clientes incluida — y viene a buscarte con la mejora antes de que tú la pidas." | Visión a ~12 meses; no se promete de entrada |
 
-**Cómo conviven:** *Waze explica* (destino, ruta, alertas, recálculo), *"ejecuta y aprende" promete* (los agentes ejecutan procesos y la empresa aprende de cada caso). La analogía tiene un límite reconocido: Waze acompaña el viaje, TRESICLOS además puede ejecutar parte de él.
+**Cómo conviven:** *el copiloto* es el concepto corto, *Waze explica* (destino, ruta, alertas, recálculo), *"ejecuta y aprende" promete* (los agentes ejecutan procesos y la empresa aprende de cada caso). La analogía tiene un límite reconocido: Waze acompaña el viaje, TRESICLOS además puede ejecutar parte de él.
 
-## 2. Waze para la dirección empresarial 📌
+## 2. Analogía de apoyo: Waze para la dirección empresarial 📌
 
 | Waze | TRESICLOS |
 |---|---|
@@ -65,6 +65,6 @@ Sigue vigente la conclusión de auditoría: **primero tranquilidad y control** (
 
 ## 7. Pendiente
 
-Registrar el dolor por rol; probar Waze con compradores reales; reverificar el estado técnico; decidir categoría.
+Registrar el dolor por rol; probar el HLC (copiloto) y Waze con compradores reales; verificar que "copiloto empresarial" no esté ocupado en el mercado; reverificar el estado técnico; decidir categoría.
 
 **Última actualización:** 2026-11-27

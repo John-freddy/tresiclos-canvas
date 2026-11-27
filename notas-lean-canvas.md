@@ -123,6 +123,8 @@ Análisis condicionado: asume el claim cumplido **con evidencia** (mejora medida
 
 **PUV acordada (2026-11-27):** se partió de la definición del fundador y se reformuló (dos versiones el mismo día) para alinearla con la promesa "ejecuta y aprende", añadir control/trazabilidad y usar lenguaje de resultado; se dejó fuera la proactividad por no estar construida; texto en [`propuesta-de-valor-y-mensajes.md`](./propuesta-de-valor-y-mensajes.md) §1. Salvedad: "ejecuta" es parcial hoy (`ai_task` Blocked).
 
+**HLC acordado (2026-11-27):** "El copiloto empresarial: tú diriges, la IA ejecuta y aprende contigo." Se eligió "copiloto" por cercanía a lo que TRESICLOS es para el empresario; Waze queda como analogía de apoyo. Pendiente: verificar que el término no esté ocupado en el mercado (Copilot de Microsoft/GitHub) y decidir si "el copiloto" es la plataforma o la cara que Koda le pone al empresario.
+
 **Por decidir:** segmento inicial (¿criterio de intensidad?); qué actividades comerciales puede ejecutar el agente sin humano; condiciones comerciales que Koda podría ofrecer sola; duración y costo de la demo.
 
 **Marcos de emprendimiento recibidos (2026-11-15):** Klement (se contrata un progreso: coincide con el JTBD del canvas); Blank (las ideas son hipótesis hasta validarlas con clientes: señala la brecha de validación); Maurya (validar primero los riesgos que matan: tabla en `condiciones-para-ser-empresa.md`); Ries (categoría: ver §2). Aportan método de validación, no capacidades nuevas.

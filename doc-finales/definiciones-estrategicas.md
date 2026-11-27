@@ -36,6 +36,10 @@ La identidad empresarial debe conservar un nivel de abstracción que trascienda 
 
 Quien dirige una organización deja de perseguir su operación y vuelve a dirigirla: sus procesos, ejecutados por personas y agentes de IA —con una participación creciente de la IA—, son visibles, están alineados con la estrategia y avanzan bajo reglas, permisos y trazabilidad. Además, la organización aprende de cada caso: la IA la acompaña de forma permanente y le propone qué mejorar.
 
+## 4. High Level Concept
+
+El copiloto empresarial: tú diriges, la IA ejecuta y aprende contigo.
+
 ---
 
 ## Referencias
@@ -45,6 +49,7 @@ Quien dirige una organización deja de perseguir su operación y vuelve a dirigi
 | 1. Golden Circle (WHY, HOW, WHAT) | Definiciones del fundador: texto "TRESICLOS — Fundamentos estratégicos y modelo de negocio", §3.1–3.3 (entregado el 2026-11-27; no existe como archivo en el repo) | [`fundamentos.md`](../fundamentos.md) §3 |
 | 2. ¿Qué es TRESICLOS? | Mismo texto, §4 "Identidad empresarial" | [`fundamentos.md`](../fundamentos.md) §4 |
 | 3. Propuesta de valor | Definición del fundador (texto de fundamentos, §6.1), reformulada el 2026-11-27 por acuerdo en la conversación de trabajo para incluir ejecución, aprendizaje y control, y expresada en lenguaje de resultado | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
+| 4. High Level Concept | Propuesto por el fundador como "el Waze para la dirección empresarial" (texto de fundamentos, §6.3); reformulado y acordado el 2026-11-27 como "copiloto empresarial". Waze queda como analogía de apoyo | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 y §2 |
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 
