@@ -62,9 +62,9 @@ Texto del Sheet (resumen): Control: Excel, WhatsApp, coordinador, CRM · Estrate
 
 ## 9. Solución
 
-P1 Modelar y ejecutar procesos con casos, responsables y plazos · P2 Planificar la organización con acompañamiento de IA · P3 IA que acompaña la mejora: hallazgos, acciones y actas confirmadas.
+P1 Modelar y ejecutar procesos con casos, responsables y plazos · P2 Planificar la organización con acompañamiento de IA: estructura, roles, objetivos, metas, indicadores, procesos e iniciativas · P3 IA que acompaña la mejora: hallazgos, acciones y actas confirmadas.
 
-Núcleo definido por el fundador (planificar, ejecutar, mejorar), una funcionalidad por problema. P2 está en construcción. Estado técnico (solo en desarrollo, verificado el 2026-11-04) y detalle por solución en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4. Punto de partida, no redacción final.
+Núcleo definido por el fundador (planificar, ejecutar, mejorar), una funcionalidad por problema. P2 está en construcción: existen estructura, roles, metas comerciales MVP, indicadores e iniciativas de mejora (MCA); faltan el modelo de estrategia, objetivos y plan, y el agente de planificación. Estado técnico (solo en desarrollo, verificado el 2026-11-04) y detalle por solución en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4. Punto de partida, no redacción final.
 
 ---
 
