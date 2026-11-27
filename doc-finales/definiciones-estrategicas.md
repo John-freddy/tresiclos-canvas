@@ -62,11 +62,9 @@ Texto del Sheet (resumen): Control: Excel, WhatsApp, coordinador, CRM · Estrate
 
 ## 9. Solución
 
-1. Procesos con caso, responsable, plazo e historial; personas y agentes en un solo lugar.
-2. Metas e indicadores con responsables y seguimiento.
-3. Agente que detecta qué mejorar y propone acciones; una persona confirma.
+P1 Casos con responsable, plazo e historial · P2 Metas e indicadores por responsable · P3 Hallazgos de mejora con acta confirmada.
 
-Siempre con permisos acotados y trazabilidad. Hoy solo en desarrollo; estado por solución en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4.
+Una funcionalidad por problema, como hipótesis a probar (punto de partida, no redacción final). El estado técnico (solo en desarrollo, verificado el 2026-11-04) y el detalle por solución están en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4.
 
 ---
 
