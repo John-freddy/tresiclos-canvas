@@ -88,6 +88,24 @@ Early adopter: reconocen el problema y buscan una solución · ya probaron algo 
 
 Detalle y alternativa (hipótesis B) en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §2 y [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §3.
 
+## 13. Eventos disparadores emocionales
+
+Se cae un caso y el cliente reclama que nadie respondió · Falta o se va una persona clave y la operación se frena · La empresa crece (nueva sede, línea o equipo) y gestionar a pulso ya no alcanza · Se repite un error, o una mejora pagada no muestra resultados. Hipótesis: por confirmar en entrevistas.
+
+Los dos primeros los observó el fundador; los otros dos son hipótesis. Detalle en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1.
+
+---
+
+## 14. Componente emocional
+
+| Rol | Necesidad de alto nivel | Emoción |
+|---|---|---|
+| Dueño o gerente (decide y paga) | Saber que lo decidido se cumple sin perseguir a cada persona | Tranquilidad: bajar la ansiedad |
+| Director comercial | Que ninguna oportunidad se pierda por falta de seguimiento | Seguridad y control |
+| Responsable de operaciones | Que los procesos avancen sin depender de su memoria | Alivio: dejar de ser el cuello de botella |
+
+Hipótesis: la primera fila viene de lo que el fundador observa; las emociones de las otras dos no están observadas. Por confirmar en entrevistas (pregunta 4). Detalle en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1.
+
 ---
 
 ## Referencias
@@ -106,6 +124,8 @@ Detalle y alternativa (hipótesis B) en [`lean-canvas-tresiclos.md`](../lean-can
 | 10. Métricas clave | Marco de Maurya (métricas accionables, Customer Factory/AARRR) y Lean Analytics (una métrica según la etapa); indicadores del plan comercial §6; acordado el 2026-11-27 (primero se propuso mal con métricas de resultado del cliente y se corrigió) | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §8 |
 | 11. Ventaja competitiva | Marco de Maurya (prueba de Jason Cohen y 7 Powers de Hamilton Helmer); evaluación de poderes y recorte de lo construido acordados el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §9 |
 | 12. Segmento de mercado y early adopter | Texto de fundamentos del fundador (§7: tres categorías de cliente, segmento de entrada, criterio de complejidad) cruzado con Steve Blank (earlyvangelists) y Maurya (segmento y early adopter); acordado el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §2 · [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §3 |
+| 13. Eventos disparadores emocionales | Jobs-to-be-Done (Moesta) aplicado a los tres problemas, las observaciones del fundador y el segmento de entrada; acordado el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1 |
+| 14. Componente emocional | Mensajes por interlocutor de [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §4 y el primer problema JTBD; emociones por rol como hipótesis; acordado el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1 |
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 

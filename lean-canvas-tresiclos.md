@@ -43,14 +43,28 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 | Director comercial | *(por registrar)* | *(por registrar)* |
 | Responsable de operaciones | *(por registrar)* | *(por registrar)* |
 
-**Eventos disparadores emocionales:**
-"Algo se cayó y ya no puedo seguir operando a pulso." Caso perdido, cliente que se quejó de que "nadie respondió", proceso crítico que dependía de una sola persona.
+**Eventos disparadores emocionales 📌 (v1, acordada 2026-11-27; hipótesis por confirmar en entrevistas):** el hecho concreto que lleva al cliente a decir "hoy es el día" ("Algo pasó y ahora no puedo seguir igual"). Marco: Jobs-to-be-Done de Moesta (el cambio es un tira y afloja entre el empuje del problema y el atractivo de lo nuevo contra la ansiedad y el hábito; fuente: [jobstobedone.org](https://jobstobedone.org/learn/)). No se verificaron las etapas exactas de Moesta ni lo de Klement.
+
+**Texto del Sheet (B33:V37, bajo la frase de la plantilla, que es un dibujo flotante y se dejó):** "Se cae un caso y el cliente reclama que nadie respondió · Falta o se va una persona clave y la operación se frena · La empresa crece (nueva sede, línea o equipo) y gestionar a pulso ya no alcanza · Se repite un error, o una mejora pagada no muestra resultados · Hipótesis: por confirmar en entrevistas".
+
+| Evento | Problema | Origen |
+|---|---|---|
+| Se cae un caso y el cliente reclama que nadie respondió | 1 | Observado por el fundador (conversaciones informales, sin registro) |
+| Falta o se va una persona clave y la operación se frena | 1 | Observado por el fundador (ídem) |
+| La empresa crece (nueva sede, línea o equipo) y gestionar a pulso ya no alcanza | 1 y 2 | ⚠️ Hipótesis derivada del segmento (complejidad que crece más rápido que la capacidad de gestión) |
+| Se repite un error, o una mejora pagada no muestra resultados | 3 | ⚠️ Hipótesis |
+
+Se valida con la pregunta 2 del guion de entrevista ("¿cuándo fue la última vez que algo se cayó?"; [`clientes-y-segmentos.md`](./clientes-y-segmentos.md) §6).
 
 **Componente emocional**
 
 | ROLL | NECESIDAD alto nivel | EMOCIÓN |
 |---|---|---|
-| Dueño/responsable de operación de un negocio de servicio | Tener control y visibilidad sin estar encima de cada caso | Tranquilidad ("Bajar Ansiedad") |
+| Dueño o gerente (decide y paga) | Saber que lo decidido se cumple sin perseguir a cada persona | Tranquilidad: bajar la ansiedad |
+| Director comercial | Que ninguna oportunidad se pierda por falta de seguimiento | Seguridad y control |
+| Responsable de operaciones | Que los procesos avancen sin depender de su memoria | Alivio: dejar de ser el cuello de botella |
+
+⚠️ Hipótesis (acordada el 2026-11-27). Sale de los mensajes por interlocutor ([`propuesta-de-valor-y-mensajes.md`](./propuesta-de-valor-y-mensajes.md) §4) y del primer problema JTBD. La primera fila viene de lo que el fundador observa en Vecina; las emociones de las filas 2 y 3 no están observadas. El dolor por rol sigue sin registrar ([`clientes-y-segmentos.md`](./clientes-y-segmentos.md) §5). Se confirma con la pregunta 4 del guion ("¿quién se entera primero y cómo?").
 
 ---
 
