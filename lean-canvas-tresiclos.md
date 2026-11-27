@@ -1,12 +1,9 @@
 # Lean Canvas — TRESICLOS
 
 > Lienzo Lean para: TRESICLOS (Plantear Hipótesis, Iterar, Pivotar, Aprender, Escalar)
-> **v0.1 — borrador de hipótesis, framework tomado de Vecina Inmobiliaria**
+> **v0.2 — bloques acordados el 2026-11-27; Canales, Ingresos y Costos siguen en borrador. Framework tomado de Vecina Inmobiliaria**
 > Leyenda: 🔧 deriva del código/repo · 📌 decisión del fundador (sin validación de mercado) · ⚠️ hipótesis abierta · ✅ validado con evidencia (ninguna todavía)
 > Documentos base para lo comercial: [fundamentos](./fundamentos.md) · [clientes y segmentos](./clientes-y-segmentos.md) · [propuesta de valor y mensajes](./propuesta-de-valor-y-mensajes.md) · [plan comercial](./plan-comercial.md)
-
-**Frase JTBD del cliente (hipótesis):**
-> "Quiero que mi negocio opere con criterio y trazabilidad aunque yo no esté encima de cada caso."
 
 ---
 
@@ -35,13 +32,7 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 - *Plataforma:* las pymes no tienen un modo gobernado de convertir intención, conversaciones y procesos en una operación repetible.
 - *Primera vertical (inmobiliarias):* pierden control y continuidad comercial porque su operación depende de personas clave y herramientas desconectadas.
 
-**El dolor cambia según el rol ⚠️** (observado por el fundador en conversaciones con inmobiliarias y otras empresas; sin registro formal). Tabla por completar:
-
-| Rol | Dolor observado | ¿Decide / paga? |
-|---|---|---|
-| Propietario o gerente | *(por registrar)* | *(por confirmar; en Vecina, ¿gerente y dueño son la misma persona?)* |
-| Director comercial | *(por registrar)* | *(por registrar)* |
-| Responsable de operaciones | *(por registrar)* | *(por registrar)* |
+**El dolor cambia según el rol ⚠️** (observado por el fundador en conversaciones con inmobiliarias y otras empresas; sin registro formal). La tabla por completar vive en [`clientes-y-segmentos.md`](./clientes-y-segmentos.md) §5.
 
 **Eventos disparadores emocionales 📌 (v1, acordada 2026-11-27; hipótesis por confirmar en entrevistas):** el hecho concreto que lleva al cliente a decir "hoy es el día" ("Algo pasó y ahora no puedo seguir igual"). Marco: Jobs-to-be-Done de Moesta (el cambio es un tira y afloja entre el empuje del problema y el atractivo de lo nuevo contra la ansiedad y el hábito; fuente: [jobstobedone.org](https://jobstobedone.org/learn/)). No se verificaron las etapas exactas de Moesta ni lo de Klement.
 
@@ -90,7 +81,7 @@ Se valida con la pregunta 2 del guion de entrevista ("¿cuándo fue la última v
 
 **PUV conceptual 📌 (v3, acordada 2026-11-27):** Ampliamos la capacidad del equipo empresarial para conectar la estrategia con la operación: procesos visibles y controlados, ejecutados por personas y agentes de IA, que aprenden de cada caso.
 
-**Cómo se garantiza el control:** el agente razona bajo permisos acotados (`allowed_tools`/`allowed_resources`), el motor de procesos valida el resultado y una persona supervisa. Hoy "ejecuta" es parcial: los agentes operan casos por tools conversacionales; que el motor ejecute actividades por agente (`ai_task`) sigue Blocked.
+**Cómo se garantiza el control:** el agente razona bajo permisos acotados (`allowed_tools`/`allowed_resources`), el motor de procesos valida el resultado y una persona supervisa.
 
 **Promesa central 📌 (2026-11-15): "Ejecuta y aprende".** Personas y agentes de IA ejecutan los procesos de la empresa con control y trazabilidad, y la empresa aprende de cada caso que cierra. Es la versión corta y verificable del claim de abajo: *ejecuta* es lo que se puede mostrar primero; *aprende* es lo que ningún stack genérico cierra. Estado honesto de "ejecuta": los agentes operan casos por tools en modo conversacional (Natalia); que el motor ejecute actividades por agente (`ai_task`) sigue Blocked.
 
@@ -190,8 +181,6 @@ Casi todas coinciden con los indicadores de [`plan-comercial.md`](./plan-comerci
 
 **Qué salió de la caja (versión previa y propuesta descartada):** los resultados del cliente (casos cerrados a tiempo, metas con indicador, ciclos de mejora cerrados con efecto medido), la calificación del cliente al cierre (D-135, Backlog, sin código), la autonomía de la IA (% de outcomes de agente aceptados sin corrección), el tiempo de ciclo, la contención por proceso y el costo por caso. No son métricas del negocio sino **evidencia de valor**: sirven para definir la activación y la retención, y alimentan Ventaja competitiva y la validación con Vecina. Los candidatos de contención y costo vienen del marco de Salesforce (ver [`notas-lean-canvas.md`](./notas-lean-canvas.md) §5) y se adoptan solo si el piloto confirma que se pueden medir. La calificación al cierre es además **insumo para los agentes** (cierra el loop de aprender).
 
-Este feedback no es solo métrica: es **insumo para los agentes** — la fuente con la que revisan qué está pasando en la operación (cierra el loop de "capacidad de aprender").
-
 ---
 
 ## 9. VENTAJA COMPETITIVA 📌 (v1, acordada 2026-11-27)
@@ -226,7 +215,3 @@ No compite contra "otro CRM" o "otro chatbot" sueltos, ni contra suites genéric
 | Transversal | Suites pyme (Zoho, Bitrix24, Odoo), CRM con WhatsApp (Kommo, HighLevel), **asistentes de IA genéricos** (ChatGPT, Copilot; nueva, por probar si ya los usan), seguir aguantando el caos |
 
 **Evidencia** ([`evidencia-de-mercado.md`](./evidencia-de-mercado.md)): ~65 % de las pymes emprende acciones de mejora, sobre todo capacitación (39 %) y certificaciones (22 %) (ANIF) — la alternativa real del problema 3 es formación, no software; en micronegocios solo el 10,9 % usa computador o tableta — ahí la alternativa dominante es no usar herramienta. ⚠️ Los nombres de herramientas vienen de la memoria del modelo, sin verificar funciones ni precios. Los CRM inmobiliarios (Wasi, Tokko, EasyBroker) no se listan: se prevé coexistir más que competir ([`notas-lean-canvas.md`](./notas-lean-canvas.md) §4). El comparable real es una consultora o un COO fraccional (mismo §4).
-
----
-
-**Modelo (hipótesis central):** Sistema operativo con agentes de responsabilidad delimitada — no chatbots sueltos.
