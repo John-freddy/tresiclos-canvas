@@ -49,7 +49,7 @@ Se valida con la pregunta 2 del guion de entrevista ("¿cuándo fue la última v
 
 **Componente emocional**
 
-| ROLL | NECESIDAD alto nivel | EMOCIÓN |
+| ROL | NECESIDAD alto nivel | EMOCIÓN |
 |---|---|---|
 | Dirección (dueño o gerente; decide y paga) | Saber que lo decidido se cumple sin perseguir a cada persona | Tranquilidad: bajar la ansiedad |
 | Director comercial | Que ninguna oportunidad se pierda por falta de seguimiento | Seguridad y control |
