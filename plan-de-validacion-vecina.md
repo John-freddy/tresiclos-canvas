@@ -43,7 +43,7 @@
 
 | # | Qué probar | Criterio de éxito | Estado |
 |---|---|---|---|
-| 14 | **Línea base de Vecina antes de TRESICLOS:** casos caídos, tiempos, reprocesos, horas de coordinación | Números del "antes" registrados | **Por hacer primero** (no existe) |
+| 14 | **Línea base de Vecina antes de TRESICLOS:** tiempo de ciclo por caso (métrica principal), casos caídos, tiempo de primera respuesta y horas de coordinación | Números del "antes" registrados | **Por hacer primero** (no existe) |
 | 15 | Costo y esfuerzo de armar lo mismo con CRM, n8n o Zapier y agentes; incluir Camunda, Pega, ServiceNow y Zoho Creator, que el informe no examinó | Tabla comparada con fuente (verificado / del fundador) | Por hacer |
 | 16 | Vecina cambia cómo opera y depende del sistema | Costo de cambio real al dejarlo | Por probar |
 | 17 | Costo de IA por caso y por usuario | Margen cubierto en el rango de US$10–20 por usuario | Por medir |
@@ -61,10 +61,12 @@
 
 | Métrica | Quién la registra | Cada cuánto | Desde |
 |---|---|---|---|
-| [ ] Casos caídos o sin respuesta | [ ] | [ ] | [ ] |
-| [ ] Tiempo de respuesta o de cierre | [ ] | [ ] | [ ] |
-| [ ] Reprocesos | [ ] | [ ] | [ ] |
-| [ ] Horas de coordinación | [ ] | [ ] | [ ] |
+| **Tiempo de ciclo por caso** (apertura a cierre; principal) | [ ] | [ ] | [ ] |
+| Casos caídos: % sin acción en N días (N = [ ]) | [ ] | [ ] | [ ] |
+| Tiempo de primera respuesta | [ ] | [ ] | [ ] |
+| Horas de coordinación (registro de dos semanas) | [ ] | [ ] | [ ] |
+
+Sin sistema previo, el "antes" se reconstruye de los últimos 30–50 casos de un proceso (WhatsApp, Excel, correos) y se marca como *estimado*. "Caído" y "cierre" deben significar lo mismo antes y después. Proceso de Vecina a medir primero: [ ].
 
 ## Cómo se atribuye el efecto (#9)
 
