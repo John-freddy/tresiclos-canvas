@@ -1,7 +1,7 @@
 # Propuesta de valor y mensajes
 
 > Une la propuesta del trabajo de fundamentos (2026-11-27) con la promesa "ejecuta y aprende" (2026-11-15) y deja claro **qué se dice a quién y qué todavía no se puede prometer**.
-> Estado técnico tomado de [`capacidades-de-tresiclos.md`](./capacidades-de-tresiclos.md) (verificado el 2026-11-04, **hay que reverificarlo** antes de usarlo en una venta).
+> Estado técnico tomado de [`capacidades-de-tresiclos.md`](./capacidades-de-tresiclos.md) (verificado el 2026-11-04 y revisado el 2026-11-28 por commits y código, sin arranque ni pruebas; **hay que probarlo en vivo** antes de usarlo en una venta).
 > Leyenda: 📌 definición del fundador · ⚠️ hipótesis · 🔧 repo · ✅ validado (ninguna todavía).
 > Hermanos: [fundamentos](./fundamentos.md) · [clientes y segmentos](./clientes-y-segmentos.md) · [canvas](./lean-canvas-tresiclos.md) · [plan comercial](./plan-comercial.md)
 
@@ -35,7 +35,7 @@ TRESICLOS no fija el destino: amplía la capacidad del equipo para llegar. ⚠�
 
 ## 3. Trazabilidad: problema → solución → propuesta → transformación
 
-Estado = según verificación del 2026-11-04, en desarrollo; **nada en producción**.
+Estado = según verificación del 2026-11-04 (revisada el 2026-11-28), en desarrollo; **nada en producción**.
 
 | Problema (hipótesis) | Cómo lo resuelve TRESICLOS | Capacidades (ver doc) | Estado | Transformación |
 |---|---|---|---|---|

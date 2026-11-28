@@ -1,12 +1,12 @@
 # Definiciones estratégicas de TRESICLOS
 
-> Hoja "Definiciones Estrategicas" del Google Sheet del canvas: lleva solo lo que **no** está en la hoja "Lean Canvas" (secciones 0, 1, 2, 15 y 16: espíritu, Golden Circle, identidad como empresa y como producto, tesis y principios; columnas sección, definición, estado/origen). Las secciones 3 a 10 viven en el canvas; aquí se conservan como documento final con referencias. Si cambia una definición de 1 o 2, se actualiza también en la hoja.
+> Hoja "Definiciones Estrategicas" del Google Sheet del canvas: lleva solo lo que **no** está en la hoja "Lean Canvas" (secciones 0, 1, 2, 15 y 16: espíritu, Golden Circle, identidad como empresa y como producto, tesis y principios; columnas sección, definición, estado/origen). Las secciones 3 a 14 viven en el canvas; aquí se conservan como documento final con referencias. Si cambia una definición de 1 o 2, se actualiza también en la hoja.
 
 ## 0. Espíritu de TRESICLOS
 
 TRESICLOS existe para que una empresa pueda ser **atendida por inteligencia artificial y asistida por personas**. La empresa modela sus procesos; sobre ellos se ponen agentes de IA hasta donde se pueda, de modo que solo los casos especiales lleguen a una persona. Antes de la operación, la IA ayuda a la dirección a construir sus planes estratégicos, que derivan en procesos y metas; después acompaña la ejecución y la revisión en tiempo real: le responde a la dirección y apoya a las personas de la operación. No se logra de la noche a la mañana: requiere trabajo con cada empresa.
 
-*Estado: es la dirección de la plataforma, no la promesa de hoy. Existen el motor de procesos, los casos, los agentes por conversación y el traspaso a personas; faltan la ejecución por agente dentro del motor (`ai_task`, Blocked) y la planificación (P2, en construcción). Estado técnico verificado el 2026-11-04.*
+*Estado: es la dirección de la plataforma, no la promesa de hoy. Existen el motor de procesos, los casos, los agentes por conversación y el traspaso a personas; faltan la ejecución por agente dentro del motor (`ai_task`, Blocked) y la planificación (P2, en construcción). Estado técnico verificado el 2026-11-04 y revisado el 2026-11-28 (commits y código del servidor dev, sin arranque ni pruebas; sin cambios en `ai_task` ni en planificación).*
 
 ⚠️ **Hipótesis (por verificar):** reunir en un solo sistema, para pymes, estrategia → procesos → agentes → revisión en tiempo real no se consigue fácilmente. La búsqueda del 2026-11-28 ([`evidencia-de-mercado.md`](../evidencia-de-mercado.md) §9) halló las piezas por separado, no la combinación; fue una búsqueda corta. "La IA atiende y las personas ven las excepciones" ya es un patrón común: la diferencia, si existe, está en la conexión con la estrategia.
 
@@ -80,7 +80,7 @@ Texto del Sheet (resumen): Control: Excel, WhatsApp, coordinador, CRM · Estrate
 
 P1 Modelar y ejecutar procesos con casos, responsables y plazos · P2 Planificar la organización con acompañamiento de IA: estructura, roles, objetivos, metas, indicadores, procesos e iniciativas · P3 IA que acompaña la mejora: hallazgos, acciones y actas confirmadas.
 
-Núcleo definido por el fundador (planificar, ejecutar, mejorar), una funcionalidad por problema. P2 está en construcción: existen estructura, roles, metas comerciales MVP, indicadores e iniciativas de mejora (MCA); faltan el modelo de estrategia, objetivos y plan, y el agente de planificación. Estado técnico (solo en desarrollo, verificado el 2026-11-04) y detalle por solución en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4. Punto de partida, no redacción final.
+Núcleo definido por el fundador (planificar, ejecutar, mejorar), una funcionalidad por problema. P2 está en construcción: existen estructura, roles, metas comerciales MVP, indicadores e iniciativas de mejora (MCA); faltan el modelo de estrategia, objetivos y plan, y el agente de planificación. Estado técnico (solo en desarrollo; verificado el 2026-11-04 y revisado el 2026-11-28) y detalle por solución en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4. Punto de partida, no redacción final.
 
 ## 10. Métricas clave
 
@@ -126,7 +126,7 @@ Hipótesis: la primera fila viene de lo que el fundador observa; las emociones d
 
 Toda pyme vive dos desafíos en tensión: administrar eficientemente lo que existe y emprender para crecer hacia lo que todavía no existe. No resuelve bien ninguno por cuatro barreras observadas: mindset, framework, tecnología y acompañamiento. La capacidad de fondo que TRESICLOS construye es la capacidad de la empresa de aprender; normalizar la operación es el medio, no el fin.
 
-**Alcance (acordado el 2026-11-27):** hoy TRESICLOS aborda "administrar eficientemente". "Emprender para crecer" queda como **visión futura**: no tiene problema, solución ni métrica en el canvas (capacidades 13 a 15 parciales o planeadas; el CRM para crecer está fuera de alcance).
+**Alcance (acordado el 2026-11-27):** hoy TRESICLOS aborda "administrar eficientemente". "Emprender para crecer" queda como **visión futura**: no tiene problema, solución ni métrica en el canvas (capacidades 14 y 15 parciales o planeadas; el CRM para crecer está fuera de alcance). **Precisión (2026-11-28):** la capacidad 13 (estrategia → metas con responsables) no es visión futura: es P2 y el Problema 2, parte del alcance actual, aunque en [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) se listó bajo el Reto 3.
 
 | Barrera | Dónde se atiende hoy (lectura) |
 |---|---|
@@ -172,7 +172,7 @@ Toda pyme vive dos desafíos en tensión: administrar eficientemente lo que exis
 | 6. Cómo cambia la vida del cliente | Definición del fundador (trabajo de fundamentos del 2026-11-27), tal cual; confirmada el 2026-11-27 como contenido del campo del canvas | [`propuesta-de-valor-y-mensajes.md`](../propuesta-de-valor-y-mensajes.md) §1 |
 | 7. Problema | Problemas estructurales de [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §4 (fundamentos del 2026-11-27) más los operativos observados por el fundador; reformulados como JTBD y acordados el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §1 |
 | 8. Alternativas existentes | Lista previa del canvas, reorganizada por problema el 2026-11-27; evidencia de ANIF y DANE en [`evidencia-de-mercado.md`](../evidencia-de-mercado.md); nombres de herramientas sin verificar | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md), sección Alternativas existentes |
-| 9. Solución | Capacidades de [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) (estado verificado el 2026-11-04) y secciones previas del canvas, reorganizadas por problema el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4 |
+| 9. Solución | Capacidades de [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) (estado verificado el 2026-11-04, revisado el 2026-11-28) y secciones previas del canvas, reorganizadas por problema el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4 |
 | 10. Métricas clave | Marco de Maurya (métricas accionables, Customer Factory/AARRR) y Lean Analytics (una métrica según la etapa); indicadores del plan comercial §6; acordado el 2026-11-27 (primero se propuso mal con métricas de resultado del cliente y se corrigió) | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §8 |
 | 11. Ventaja competitiva | Marco de Maurya (prueba de Jason Cohen y 7 Powers de Hamilton Helmer); evaluación de poderes y recorte de lo construido acordados el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §9 |
 | 12. Segmento de mercado y early adopter | Texto de fundamentos del fundador (§7: tres categorías de cliente, segmento de entrada, criterio de complejidad) cruzado con Steve Blank (earlyvangelists) y Maurya (segmento y early adopter); acordado el 2026-11-27 | [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §2 · [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §3 |

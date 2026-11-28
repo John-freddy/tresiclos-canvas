@@ -107,7 +107,7 @@ Se valida con la pregunta 2 del guion de entrevista ("¿cuándo fue la última v
 
 ## 4. SOLUCIÓN 📌 (acordada 2026-11-27, por problema)
 
-El canvas se usa para ajustar y evidenciar en la propia empresa lo que se va a ofrecer: el estado de cada fila es el real, no el deseado. Estado verificado el 2026-11-04 contra el repo (⚠️ reverificar), **solo en desarrollo**.
+El canvas se usa para ajustar y evidenciar en la propia empresa lo que se va a ofrecer: el estado de cada fila es el real, no el deseado. Estado verificado el 2026-11-04 contra el repo y revisado el 2026-11-28 por commits y código del servidor dev (sin arranque ni pruebas; `ai_task` y la planificación siguen igual), **solo en desarrollo**.
 
 | Problema (§1) | Solución | Estado |
 |---|---|---|

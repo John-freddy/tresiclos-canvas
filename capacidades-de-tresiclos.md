@@ -1,7 +1,7 @@
 # Capacidades de TRESICLOS — lo que se hace por una empresa
 
 > **Borrador v0.1 (2026-11-04).** Una capacidad es lo que TRESICLOS hace *por* la empresa, no una funcionalidad. Se agrupan por los retos que enfrenta una pyme.
-> Estado verificado contra los `STATUS.md` del repo, **en dev**: ninguna empresa lo usa todavía en producción. Las funcionalidades que sostienen cada capacidad están en el anexo [`impacto-de-tresiclos.md`](./impacto-de-tresiclos.md) §1.
+> Estado verificado contra los `STATUS.md` del repo, **en dev**: ninguna empresa lo usa todavía en producción. **Revisión 2026-11-28** (commits y código del servidor dev; sin arranque ni pruebas): no cambia ningún estado de la tabla; `ai_task` sigue sin ejecutar y no hay modelo de estrategia, objetivos ni plan. Desde el 2026-11-04 se sumó operación de tareas y proyectos, auto-followups con horario por canal y más trabajo de Roy e inbox, sin capacidad nueva de fondo. Las funcionalidades que sostienen cada capacidad están en el anexo [`impacto-de-tresiclos.md`](./impacto-de-tresiclos.md) §1.
 >
 > **Lente de las 4 barreras** (columna "Barrera"): **T** tecnología · **F** framework · **M** mindset · **A** acompañamiento.
 > **Estado:** Hecho · Parcial · Planeado.
@@ -33,7 +33,7 @@
 | 12 | Recuerda lo aprendido: cada ciclo cerrado queda como memoria de la empresa | F | Parcial: se guardan actas; el uso del historial para decidir, sin verificar |
 
 ## Reto 3 — Emprender para crecer
-*Que la empresa pase de administrar lo que tiene a construir lo que todavía no existe.*
+*Que la empresa pase de administrar lo que tiene a construir lo que todavía no existe.* **Alcance (2026-11-28):** la capacidad 13 es P2 (planificar) y el Problema 2: pertenece al alcance actual y se lista aquí por su origen en la tesis. "Emprender para crecer" como visión futura se refiere a 14 y 15 y a lo que todavía no está en el canvas.
 
 | # | TRESICLOS hace por la empresa | Barrera | Estado |
 |---|---|---|---|
@@ -53,6 +53,6 @@ Cuánto ayuda TRESICLOS a crecer a través del CRM (captar más clientes, vender
 
 - **Reto 1** está casi completo en dev; es lo que ya se puede mostrar funcionando.
 - **Reto 2** tiene la máquina construida pero le faltan las entradas: la voz del cliente (9) y los indicadores automáticos.
-- **Reto 3** es el menos avanzado, y justo ahí está la promesa más distintiva (15).
+- **Reto 3** es el menos avanzado, y justo ahí está la promesa más distintiva (15). La 13 es la excepción: es P2, alcance actual y en construcción.
 - Por barrera: **T** está cubierta; **F** tiene base construida; **M** y **A** son las más débiles.
 - Sigue sin existir una línea base de Vecina; sin ella ninguna de estas capacidades se puede traducir en impacto medido.
