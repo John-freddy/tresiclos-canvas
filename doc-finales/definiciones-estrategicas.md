@@ -8,7 +8,7 @@ TRESICLOS está hecho para que una empresa pueda ser **atendida por inteligencia
 
 *Estado: es la dirección de la plataforma, no la promesa de hoy. Existen el motor de procesos, los casos, los agentes por conversación y el traspaso a personas; faltan la ejecución por agente dentro del motor (`ai_task`, Blocked) y la planificación estratégica (P2, parcialmente cubierta). Estado técnico verificado el 2026-11-04 y revisado el 2026-11-28 (commits y código del servidor dev, sin arranque ni pruebas; sin cambios en `ai_task` ni en planificación).*
 
-⚠️ **Hipótesis (por verificar):** reunir en un solo sistema, para pymes, estrategia → procesos → agentes → revisión en tiempo real no se consigue fácilmente. La búsqueda del 2026-11-28 ([`evidencia-de-mercado.md`](../evidencia-de-mercado.md) §9) halló las piezas por separado, no la combinación; fue una búsqueda corta. "La IA atiende y las personas ven las excepciones" ya es un patrón común: la diferencia, si existe, está en la conexión con la estrategia.
+⚠️ **Hipótesis de diferencia (por validar):** TRESICLOS no pretende hacer algo que nadie más haga; la diferencia propuesta es **el conjunto y la forma**: estrategia, procesos, agentes y personas, indicadores y mejora comparten un solo modelo, con permisos acotados, traspaso a personas, trazabilidad y aprendizaje de cada caso, para medianas y en español. Cada pieza por separado ya se consigue ([`evidencia-de-mercado.md`](../evidencia-de-mercado.md) §9; informe de la investigación del 2026-11-28, [`reports/`](../reports/)). "La IA atiende y las personas ven las excepciones" ya es un patrón común: la diferencia, si existe, está en reunirlo todo y en cómo se hace.
 
 ---
 
@@ -90,9 +90,9 @@ Miden el negocio de TRESICLOS (AARRR de Maurya), no los resultados del cliente. 
 
 ## 11. Ventaja competitiva
 
-Hoy: ninguna demostrada · A construir: costo de cambio por el aprendizaje y los procesos acumulados de cada cliente · Acceso a una operación real (Vecina) y a TRESICLOS como su propio tenant · Hipótesis: mejora continua con agentes frente a consultoría por horas.
+Hoy: ninguna demostrada · A construir: costo de cambio por el aprendizaje y los procesos acumulados de cada cliente · Acceso a una operación real (Vecina) y a TRESICLOS como su propio tenant · Hipótesis: mejora continua con agentes frente a consultoría por horas. · Hipótesis de diferencia (2026-11-28): no una función única sino el conjunto y la forma (un solo modelo de proceso del que cuelgan agentes, personas, indicadores y mejora; agentes con permisos acotados y traspaso a una persona; trazabilidad de cada decisión; aprendizaje de cada caso; estrategia conectada con la operación; pensado para medianas y en español); cada pieza por separado se consigue.
 
-Marco de Maurya (prueba de Cohen y 7 Powers de Helmer). Lo construido (motor, permisos, trazabilidad) no cuenta porque se puede copiar. Detalle en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §9.
+Marco de Maurya (prueba de Cohen y 7 Powers de Helmer). Lo construido (motor, permisos, trazabilidad) no cuenta porque se puede copiar. Detalle en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §9. Una ventaja de conjunto solo existe si la empresa cambia cómo opera y si el conjunto supera a lo que armaría por su cuenta (n8n o Zapier más un CRM): se prueba con clientes.
 
 ## 12. Segmento de mercado y early adopter
 

@@ -87,9 +87,9 @@ Se valida con la pregunta 2 del guion de entrevista ("¿cuándo fue la última v
 
 **High Level Concept 📌 (acordado 2026-11-27):** El copiloto empresarial: tú diriges, la IA ejecuta y aprende contigo. *(siempre junto a "ejecuta"; Waze queda como analogía de apoyo).*
 
-**Claim largo:** "El único sistema que no solo ordena la operación de tu pyme, sino que aprende de cada caso que cierras — con la voz de tus clientes incluida — y viene a buscarte con la mejora antes de que tú la pidas."
+**Claim largo:** "Un solo sistema que no solo ordena la operación de tu pyme, sino que aprende de cada caso que cierras — con la voz de tus clientes incluida — y viene a buscarte con la mejora antes de que tú la pidas."
 
-⚠️ Visión a ~12 meses, no se promete de entrada. Hoy la voz del cliente al cierre es solo especificación (D-135) y la mejora proactiva no está construida (el acompañamiento es bajo demanda). "El único sistema" es una hipótesis: la búsqueda del 2026-11-28 no halló la combinación, pero fue corta ([`evidencia-de-mercado.md`](./evidencia-de-mercado.md) §9).
+⚠️ Visión a ~12 meses, no se promete de entrada. Hoy la voz del cliente al cierre es solo especificación (D-135) y la mejora proactiva no está construida (el acompañamiento es bajo demanda). Se cambió "El único sistema" por "Un solo sistema" (2026-11-28): la diferencia es el conjunto y la forma, no una función única ([`evidencia-de-mercado.md`](./evidencia-de-mercado.md) §9).
 
 **Palabras clave 📌 (acordadas 2026-11-27):** Dirección, Estrategia, Procesos, Visibilidad, Control, Trazabilidad, Ejecución, Aprendizaje, Acompañamiento, Copiloto
 
@@ -200,6 +200,8 @@ Casi todas coinciden con los indicadores de [`plan-comercial.md`](./plan-comerci
 | Autoridad personal (lista de Cohen) | Marca y contenido del fundador ([plan comercial](./plan-comercial.md) §5) | ⚠️ Fuera de la caja por ahora para no inflarla; se puede sumar |
 
 **Qué salió de la caja:** lo construido (motor de procesos, permisos acotados, trazabilidad, agente que razona pero no autoriza solo, multi-tenant, la combinación con el marco de Kaplan y Norton). Por la prueba de Cohen son funcionalidades y código que otro puede copiar; siguen en Solución y como base de la validación con Vecina. Tampoco cuentan por sí solos el motor de mejora continua (MCA V1) ni el resultado de vender TRESICLOS con TRESICLOS: lo primero no está demostrado que cambie resultados y lo segundo prueba que ejecuta trabajo comercial, no que mejore a otras empresas ([plan comercial](./plan-comercial.md) §8).
+
+**Diferencia propuesta 📌 (fundador, 2026-11-28):** no una función que nadie más haga, sino el **conjunto y la forma**: un solo modelo de proceso del que cuelgan agentes, personas, indicadores y mejora; agentes con permisos acotados y traspaso a una persona; trazabilidad de cada decisión; aprendizaje de cada caso; estrategia conectada con la operación; pensado para medianas y en español. ⚠️ Hipótesis: cada pieza por separado ya se consigue (informe de la investigación del 2026-11-28); la ventaja solo existe si la empresa cambia cómo opera y si el conjunto supera a lo que armaría por su cuenta (n8n o Zapier más un CRM).
 
 **Condición para que la ventaja exista:** que el piloto muestre que una pyme sobre TRESICLOS mejora métricas que con un stack genérico (CRM-WhatsApp, suite pyme o CRM vertical) no mejora, y que dejar el sistema le cueste algo real.
 
