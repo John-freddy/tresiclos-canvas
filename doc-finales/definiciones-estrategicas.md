@@ -1,6 +1,16 @@
 # Definiciones estratégicas de TRESICLOS
 
-> Hoja "Definiciones Estrategicas" del Google Sheet del canvas: lleva solo lo que **no** está en la hoja "Lean Canvas" (secciones 1 y 2: Golden Circle e identidad como empresa y como producto; columnas sección, definición, estado/origen). Las secciones 3 a 10 viven en el canvas; aquí se conservan como documento final con referencias. Si cambia una definición de 1 o 2, se actualiza también en la hoja.
+> Hoja "Definiciones Estrategicas" del Google Sheet del canvas: lleva solo lo que **no** está en la hoja "Lean Canvas" (secciones 0, 1, 2, 15 y 16: espíritu, Golden Circle, identidad como empresa y como producto, tesis y principios; columnas sección, definición, estado/origen). Las secciones 3 a 10 viven en el canvas; aquí se conservan como documento final con referencias. Si cambia una definición de 1 o 2, se actualiza también en la hoja.
+
+## 0. Espíritu de TRESICLOS
+
+TRESICLOS existe para que una empresa pueda ser **atendida por inteligencia artificial y asistida por personas**. La empresa modela sus procesos; sobre ellos se ponen agentes de IA hasta donde se pueda, de modo que solo los casos especiales lleguen a una persona. Antes de la operación, la IA ayuda a la dirección a construir sus planes estratégicos, que derivan en procesos y metas; después acompaña la ejecución y la revisión en tiempo real: le responde a la dirección y apoya a las personas de la operación. No se logra de la noche a la mañana: requiere trabajo con cada empresa.
+
+*Estado: es la dirección de la plataforma, no la promesa de hoy. Existen el motor de procesos, los casos, los agentes por conversación y el traspaso a personas; faltan la ejecución por agente dentro del motor (`ai_task`, Blocked) y la planificación (P2, en construcción). Estado técnico verificado el 2026-11-04.*
+
+⚠️ **Hipótesis (por verificar):** reunir en un solo sistema, para pymes, estrategia → procesos → agentes → revisión en tiempo real no se consigue fácilmente. La búsqueda del 2026-11-28 ([`evidencia-de-mercado.md`](../evidencia-de-mercado.md) §9) halló las piezas por separado, no la combinación; fue una búsqueda corta. "La IA atiende y las personas ven las excepciones" ya es un patrón común: la diferencia, si existe, está en la conexión con la estrategia.
+
+---
 
 ## 1. Golden Circle
 
@@ -152,6 +162,7 @@ Toda pyme vive dos desafíos en tensión: administrar eficientemente lo que exis
 
 | Sección de este documento | Origen | Documento de trabajo |
 |---|---|---|
+| 0. Espíritu de TRESICLOS | Audio del fundador (2026-11-28), ordenado sin cambiar su contenido; la hipótesis de mercado se contrastó con una búsqueda web el mismo día | [`evidencia-de-mercado.md`](../evidencia-de-mercado.md) §9 · [`capacidades-de-tresiclos.md`](../capacidades-de-tresiclos.md) |
 | 1. Golden Circle (WHY, HOW, WHAT) | Definiciones del fundador: texto "TRESICLOS — Fundamentos estratégicos y modelo de negocio", §3.1–3.3 (entregado el 2026-11-27; no existe como archivo en el repo) | [`fundamentos.md`](../fundamentos.md) §3 |
 | 2a. TRESICLOS como empresa | Mismo texto, §4 "Identidad empresarial" | [`fundamentos.md`](../fundamentos.md) §4 |
 | 2b. TRESICLOS como producto | Definición del fundador (2026-11-27). Reemplazó una versión propuesta a partir de un resumen técnico-comercial, que listaba componentes y se descartó por ser inventario y no definición | [`fundamentos.md`](../fundamentos.md) §4 y §5 (coherente con identidad, principios y PUV) |
@@ -172,6 +183,6 @@ Toda pyme vive dos desafíos en tensión: administrar eficientemente lo que exis
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 
-**Puntos abiertos que afectan a este documento:** accesibilidad (principio 3) frente al segmento de entrada de medianas con capacidad de pago; "gestión empresarial" como etiqueta de producto puede leerse como ERP (Siigo, World Office, SAP): probar en entrevistas qué entiende el comprador al oírla (hipótesis); cuál de los tres problemas es el *prioritario* (se decide con entrevistas, [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §6).
+**Puntos abiertos que afectan a este documento:** accesibilidad (principio 3) frente al segmento de entrada de medianas con capacidad de pago; "gestión empresarial" como etiqueta de producto puede leerse como ERP (Siigo, World Office, SAP): probar en entrevistas qué entiende el comprador al oírla (hipótesis); cuál de los tres problemas es el *prioritario* (se decide con entrevistas, [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §6); la PUV y el principio 6 hablan de personas y agentes en paridad, y el espíritu (§0) apunta a la IA como primera línea: se deja la PUV como está porque `ai_task` sigue bloqueado (decisión del 2026-11-28).
 
-**Última actualización:** 2026-11-27
+**Última actualización:** 2026-11-28

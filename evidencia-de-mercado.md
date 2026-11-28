@@ -88,7 +88,20 @@
 4. ¿Qué mejoraron el último año y cómo supieron si funcionó? (problema 3)
 5. ¿Qué indicadores miran hoy, quién los mira y qué decisión cambió por ellos? (contrasta con el 80 % del Banco Mundial)
 
-## 8. Pendientes de investigación
+## 9. ¿Existe ya "empresa atendida por IA y asistida por personas"? (búsqueda web, 2026-11-28)
+
+Contraste de la hipótesis del espíritu ([`doc-finales/definiciones-estrategicas.md`](./doc-finales/definiciones-estrategicas.md) §0). Tres búsquedas cortas; fuentes de proveedores y prensa, funciones sin verificar en producto. Fuerza **B** (prensa/proveedor) salvo indicación.
+
+| Hallazgo | Fuente |
+|---|---|
+| El reparto "el agente ejecuta lo rutinario, las personas ven excepciones y decisiones" es un **patrón ya común** en guías y blogs de IA para pymes | Varias guías de proveedores (Jestor, Moxo, ClickUp) |
+| Colombia/LatAm: plataformas de agentes para pymes (Meteor IA, SyncManager, JumpCube con orquestación de procesos), ERP con IA (Loggro, Alegra), CRM operado por agentes (Prometheo) | Noticias RCN, Portafolio (parte patrocinado), Ecosistema Startup |
+| Software de ejecución de estrategia con IA (Cascade, Perdoo, WorkBoard/Quantive): metas, OKR, iniciativas, alertas de desviación, resúmenes para directivos. Sin versión en español ni foco pyme verificados | Páginas comparativas y listados (G2, vendor-adjacent) |
+| **No apareció** un producto que una en un solo sistema plan estratégico → procesos → agentes que ejecutan → revisión en tiempo real, para pymes | Ausencia en búsqueda corta; **no concluyente** |
+
+**Lectura:** la afirmación "hoy no se consigue fácilmente" **no se sostiene tal como está dicha** para la parte "IA atiende, personas en excepciones". Si se sostiene, es para la **combinación** con la estrategia. Se prueba mirando en detalle a 3 o 4 de estos competidores y preguntando a compradores qué usan hoy.
+
+## 10. Pendientes de investigación
 
 - Base de microdatos del Banco Mundial (Colombia 2023) para el obstáculo y la gestión por tamaño.
 - Encuesta MiPyme de ANIF (informe original), Supersociedades ("pulso real" de pymes) y Encuesta de Transformación Digital del DANE.
