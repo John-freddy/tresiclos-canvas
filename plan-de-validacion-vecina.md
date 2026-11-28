@@ -48,6 +48,8 @@
 | 16 | Vecina cambia cómo opera y depende del sistema | Costo de cambio real al dejarlo | Por probar |
 | 17 | Costo de IA por caso y por usuario | Margen cubierto en el rango de US$10–20 por usuario | Por medir |
 | 18 | Esfuerzo de puesta en marcha por cliente: horas y semanas de configuración, y quién las hace | Un cliente nuevo arranca sin depender del fundador. Umbral: [ ] | Por medir |
+| 19 | **Mejora medida frente a la línea base:** tiempo de ciclo por caso y casos caídos, antes y después | Mejora sobre la línea base igual o mayor al umbral: [ ] | Por probar (depende de #14) |
+| 20 | **Ciclo completo con un mismo caso:** meta → proceso → caso → hallazgo → mejora → indicador movido | La cadena se reconstruye de punta a punta sin datos cargados a mano | Por probar |
 
 ## Condiciones previas (antes de usar datos reales)
 
@@ -96,5 +98,6 @@ Va a entrevistas y a un segundo cliente: que el mercado paga, que otra empresa l
 2. **A, B y C** con lo que ya existe (1–3, 5–7, 9–10, 12–13), tras las condiciones previas.
 3. **Construir lo bloqueado** (4, 8, 11) y luego probarlo.
 4. **15–18** en paralelo, como evidencia para entrevistas.
+5. **19 y 20** al final, cuando A, B y C estén probados: son las que muestran el resultado y el ciclo completo.
 
 **Última actualización:** 2026-11-28
