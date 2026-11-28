@@ -53,6 +53,6 @@ Cuánto ayuda TRESICLOS a crecer a través del CRM (captar más clientes, vender
 
 - **Reto 1** está casi completo en dev; es lo que ya se puede mostrar funcionando.
 - **Reto 2** tiene la máquina construida pero le faltan las entradas: la voz del cliente (9) y los indicadores automáticos.
-- **Reto 3** es el menos avanzado, y justo ahí está la promesa más distintiva (15). La 13 es la excepción: es P2, alcance actual y en construcción.
+- **Reto 3** es el menos avanzado, y justo ahí está la promesa más distintiva (15). La 13 es la excepción: es P2, alcance actual y parcialmente cubierta (ver [`brechas-de-p2.md`](./brechas-de-p2.md)).
 - Por barrera: **T** está cubierta; **F** tiene base construida; **M** y **A** son las más débiles.
 - Sigue sin existir una línea base de Vecina; sin ella ninguna de estas capacidades se puede traducir en impacto medido.

@@ -7,7 +7,7 @@
 
 ---
 
-## 1. PROBLEMA — #jtbd (🔧 firme, con hipótesis a validar)
+## 1. PROBLEMA — #jtbd (📌 decisión del fundador; ⚠️ por validar con entrevistas)
 
 **Marco ampliado (tesis del fundador, 2026-08-01):**
 Toda pyme enfrenta a diario dos desafíos en tensión:
@@ -26,11 +26,11 @@ Y no resuelve ninguno de los dos bien por 4 barreras (observación empírica):
 | La dirección define metas y planes, pero el día a día los diluye y no sé qué parte de la operación los está moviendo | Que cada proceso esté alineado con las metas e indicadores que persigo | Que la estrategia se convierta en resultados sin perseguir a cada persona |
 | Busco mejorar, pero no sé qué cambiar primero ni si lo que cambié funcionó | Que la organización aprenda de cada caso y me lleguen mejoras concretas, con evidencia | Mejorar de forma continua sin soltar la operación ni contratar una consultora |
 
-**Problemas acordados 📌 (2026-11-27, v3):** tres, en voz del cliente, uno por pieza de la PUV (control de la operación, estrategia↔operación, aprendizaje). Corresponden a los problemas estructurales de [`clientes-y-segmentos.md`](./clientes-y-segmentos.md) §4. **Orden = prioridad hipotética:** se abre con el 2 porque es el que más probablemente se siente y se paga (lo que cuentan las empresas hoy); el 1 sostiene la PUV, pero es el más estratégico. ⚠️ Se decide con entrevistas. Los JOB no nombran la solución (ni la IA): eso vive en la PUV y en el bloque Solución. **Evidencia externa (2026-11-27):** [`evidencia-de-mercado.md`](./evidencia-de-mercado.md): los tres son estructurales plausibles, pero las pymes colombianas nombran obstáculos externos y no hay dato directo de ninguno. La fila anterior "ya probó CRM + bots sueltos sin gobierno / agente como caja negra" no era un problema sino una alternativa existente: vive en ALTERNATIVAS EXISTENTES.
+**Problemas acordados 📌 (2026-11-27, v3):** tres, en voz del cliente, uno por pieza de la PUV (control de la operación, estrategia↔operación, aprendizaje). Corresponden a los problemas estructurales de [`clientes-y-segmentos.md`](./clientes-y-segmentos.md) §4. **Orden = prioridad hipotética:** se abre con el control de casos porque es el que más probablemente se siente y se paga (lo que cuentan las empresas hoy); estrategia → resultados sostiene la PUV, pero es el más estratégico. ⚠️ Se decide con entrevistas. Los JOB no nombran la solución (ni la IA): eso vive en la PUV y en el bloque Solución. **Evidencia externa (2026-11-27):** [`evidencia-de-mercado.md`](./evidencia-de-mercado.md): los tres son estructurales plausibles, pero las pymes colombianas nombran obstáculos externos y no hay dato directo de ninguno. La fila anterior "ya probó CRM + bots sueltos sin gobierno / agente como caja negra" no era un problema sino una alternativa existente: vive en ALTERNATIVAS EXISTENTES.
 
-**Dos niveles del problema (2026-11-15):**
+**Dos niveles del problema (2026-11-15, ajustado 2026-11-28):**
 - *Plataforma:* las pymes no tienen un modo gobernado de convertir intención, conversaciones y procesos en una operación repetible.
-- *Primera vertical (inmobiliarias):* pierden control y continuidad comercial porque su operación depende de personas clave y herramientas desconectadas.
+- *Caso de validación (Vecina, inmobiliaria):* pierde control y continuidad comercial porque su operación depende de personas clave y herramientas desconectadas.
 
 **El dolor cambia según el rol ⚠️** (observado por el fundador en conversaciones con inmobiliarias y otras empresas; sin registro formal). La tabla por completar vive en [`clientes-y-segmentos.md`](./clientes-y-segmentos.md) §5.
 
@@ -51,7 +51,7 @@ Se valida con la pregunta 2 del guion de entrevista ("¿cuándo fue la última v
 
 | ROLL | NECESIDAD alto nivel | EMOCIÓN |
 |---|---|---|
-| Dueño o gerente (decide y paga) | Saber que lo decidido se cumple sin perseguir a cada persona | Tranquilidad: bajar la ansiedad |
+| Dirección (dueño o gerente; decide y paga) | Saber que lo decidido se cumple sin perseguir a cada persona | Tranquilidad: bajar la ansiedad |
 | Director comercial | Que ninguna oportunidad se pierda por falta de seguimiento | Seguridad y control |
 | Responsable de operaciones | Que los procesos avancen sin depender de su memoria | Alivio: dejar de ser el cuello de botella |
 
@@ -89,13 +89,15 @@ Se valida con la pregunta 2 del guion de entrevista ("¿cuándo fue la última v
 
 **Claim largo:** "El único sistema que no solo ordena la operación de tu pyme, sino que aprende de cada caso que cierras — con la voz de tus clientes incluida — y viene a buscarte con la mejora antes de que tú la pidas."
 
+⚠️ Visión a ~12 meses, no se promete de entrada. Hoy la voz del cliente al cierre es solo especificación (D-135) y la mejora proactiva no está construida (el acompañamiento es bajo demanda). "El único sistema" es una hipótesis: la búsqueda del 2026-11-28 no halló la combinación, pero fue corta ([`evidencia-de-mercado.md`](./evidencia-de-mercado.md) §9).
+
 **Palabras clave 📌 (acordadas 2026-11-27):** Dirección, Estrategia, Procesos, Visibilidad, Control, Trazabilidad, Ejecución, Aprendizaje, Acompañamiento, Copiloto
 
 **Un mismo valor, tres lenguajes ⚠️** (a validar con compradores reales):
 
 | Interlocutor | Beneficio principal |
 |---|---|
-| Propietario o gerente | Control de la compañía y menos dependencia de su intervención |
+| Dirección (dueño o gerente) | Control de la compañía y menos dependencia de su intervención |
 | Director comercial | Mejor atención, seguimiento y ejecución comercial |
 | Responsable de operaciones | Procesos que avanzan, menos tareas repetitivas, más trazabilidad |
 
@@ -111,12 +113,12 @@ El canvas se usa para ajustar y evidenciar en la propia empresa lo que se va a o
 
 | Problema (§1) | Solución | Estado |
 |---|---|---|
-| 1. Control de casos | Modelar y ejecutar procesos con casos, responsables y plazos | **Hecho en dev:** diseñador de procesos versionado, motor, casos, actividades con SLA e historial. Las personas ejecutan; el motor no ejecuta actividades por agente (`ai_task` Blocked); los agentes operan casos por conversación (WhatsApp) |
-| 2. Estrategia → resultados | Planificar la organización con acompañamiento de IA | **En construcción** (fundador, 2026-11-27; la planificación abarca estructura, roles, objetivos, metas, indicadores, procesos e iniciativas): existe el organigrama (departamentos, roles con jerarquía, roles ligados a actividades y tableros), metas comerciales MVP, indicadores e iniciativas de mejora (MCA); no hay aún modelo de estrategia, objetivos o plan ni agente de planificación en el repo revisado (⚠️ el trabajo en el servidor de dev no se vio). Sin este punto, nada liga hoy un proceso con la estrategia |
+| 1. Control de casos | Modelar procesos y ejecutarlos con agentes de IA y personas: casos, responsables y plazos; la persona atiende los casos especiales | **Hecho en dev:** diseñador de procesos versionado, motor, casos, actividades con SLA e historial. Las personas ejecutan; el motor no ejecuta actividades por agente (`ai_task` Blocked); los agentes operan casos por conversación (WhatsApp) |
+| 2. Estrategia → resultados | Planificar la organización con acompañamiento de IA | **Parcial** (revisión de brechas 2026-11-28, ver [`brechas-de-p2.md`](./brechas-de-p2.md); la planificación abarca estructura, roles, objetivos, metas, indicadores, procesos e iniciativas): 5 de los 7 elementos están cubiertos (organigrama con roles ligados a actividades y tableros, procesos, indicadores e iniciativas de mejora con MCA) y 2 son parciales (metas: de mejora y comerciales MVP; objetivos: visibles en el dashboard). MCA liga proceso, indicador y meta de mejora. Falta el nivel estratégico (objetivos y plan como entidad, de los que cuelguen metas, procesos e iniciativas) y el agente de planificación; el módulo estratégico está fuera de alcance de MCA (D-MCA-21) |
 | 3. Mejorar y aprender | IA que acompaña la mejora: hallazgos, acciones y actas confirmadas | **Hecho en V1** (MCA + agente de mejora; la persona confirma); indicadores cargados a mano; voz del cliente al cierre (D-135) solo spec |
 | Transversal | Permisos acotados por agente, supervisión humana y trazabilidad | Hecho; supervisar a los propios agentes con evidencia, parcial |
 
-**Texto del Sheet (v4, 2026-11-27):** "P1 Modelar y ejecutar procesos con casos, responsables y plazos · P2 Planificar la organización con acompañamiento de IA: estructura, roles, objetivos, metas, indicadores, procesos e iniciativas · P3 IA que acompaña la mejora: hallazgos, acciones y actas confirmadas". Lo definió el fundador como el núcleo de la solución: planificar → ejecutar → mejorar, un elemento por problema (1 a 1, guía de Maurya). Planificar es "con acompañamiento de IA": la organización planifica y la IA acompaña (no propone la estrategia por sí sola). Quedaron fuera de la caja: la capa de canales y conversaciones (WhatsApp con agentes y personas) y el CRM, que son el medio por el que hoy corren los procesos comerciales y la mayor parte del código (~35.000 líneas del backend en `channel-manager`), pero no el núcleo ofrecido; "permisos acotados y trazabilidad" (cualidad transversal; candidata a Ventaja competitiva); y el estado, que vive en el encabezado del Sheet ("Estado técnico: solo en desarrollo (verificado 2026-11-04)"). ⚠️ La caja ahora muestra una funcionalidad aún no construida (P2); por eso el estado está en el encabezado y aquí. Es el elemento que vuelve cierta la frase "procesos que dan vida a la estrategia" de la PUV: hoy nada en el modelo liga un proceso con una meta o con la estrategia. El fundador considera la redacción un punto de partida.
+**Texto del Sheet (v5, 2026-11-28):** "P1 Modelar procesos y ejecutarlos con agentes de IA y personas: casos, responsables y plazos; la persona atiende los casos especiales · P2 Planificar la organización con acompañamiento de IA: estructura, roles, objetivos, metas, indicadores, procesos e iniciativas · P3 IA que acompaña la mejora: hallazgos, acciones y actas confirmadas". Lo definió el fundador como el núcleo de la solución: planificar → ejecutar → mejorar, un elemento por problema (1 a 1, guía de Maurya). Planificar es "con acompañamiento de IA": la organización planifica y la IA acompaña (no propone la estrategia por sí sola). **Cambio v5 (2026-11-28):** P1 nombra a los agentes de IA porque la PUV, el High Level Concept y el espíritu (Definiciones §0) prometen que la IA ejecuta; antes la caja no los contenía. Es la dirección, no el estado: hoy los agentes operan casos por conversación y el motor no ejecuta actividades por agente (`ai_task` Blocked), como dice la fila de arriba. Quedaron fuera de la caja: la capa de canales y conversaciones (WhatsApp con agentes y personas) y el CRM, que son el medio por el que hoy corren los procesos comerciales y la mayor parte del código (~35.000 líneas del backend en `channel-manager`), pero no el núcleo ofrecido; "permisos acotados y trazabilidad" (cualidad transversal; candidata a Ventaja competitiva); y el estado, que vive en el encabezado del Sheet ("Estado técnico: solo en desarrollo (verificado 2026-11-04)"). ⚠️ La caja muestra una funcionalidad solo parcialmente construida (P2); por eso el estado está en el encabezado y aquí. Es el elemento que vuelve cierta la parte de la PUV que dice "conectar la estrategia con la operación": MCA ya liga indicadores de proceso con metas de mejora; falta el nivel de objetivos y plan estratégicos que las origine. El fundador considera la redacción un punto de partida.
 
 ### Marco de las 4 barreras (tesis del fundador) — detalle técnico
 
@@ -126,7 +128,7 @@ El canvas se usa para ajustar y evidenciar en la propia empresa lo que se va a o
 - **Acompañamiento** — agentes activos por iniciativa propia (cron) y por demanda, en ejecución y mejora continua. Por demanda ya existe (Koda, copilot MCA). Por iniciativa propia: el modo Autonomous del Agent figura **Won't do**; la iniciativa proactiva se resuelve desde el backend (Roy al derivar una oportunidad, en desarrollo; auto-followups D-164, Backlog).
 - **Agentes IA** con responsabilidad operativa acotada (`allowed_tools`/`allowed_resources`) — no chatbots genéricos, en ninguno de los 4 pilares.
 
-**Fase actual:** el núcleo ya está construido en desarrollo; falta probarlo en producción real con un caso (Vecina) y alimentar el ciclo de mejora con datos reales (ver `impacto-de-tresiclos.md`).
+**Fase actual:** P1 (ejecutar) y P3 (mejorar) están construidos en desarrollo, con las salvedades de la tabla; P2 (planificar) está parcialmente cubierta. Falta probarlos en producción real con un caso (Vecina) y alimentar el ciclo de mejora con datos reales (ver `impacto-de-tresiclos.md`).
 
 ---
 
@@ -156,7 +158,7 @@ La arquitectura es multi-tenant (`accountId`), lo que apunta a cobro por cuenta.
 - **Infraestructura:** hosting + PostgreSQL (Supabase) + Redis
 - **LLM por ejecución de agente** (OpenAI/Anthropic) — el costo marginal que crece con el uso
 - **Equipo** (backend/frontend/agent/mobile)
-- **Onboarding/normalización de cada pyme nueva** (setup de procesos, datos, agentes) — debe bajar con cada cliente o el modelo no escala (ver condición #5). ⚠️ Hipótesis para bajarlo: que Koda guíe la configuración por conversación; capacidad nueva, sin verificar
+- **Onboarding/normalización de cada pyme nueva** (setup de procesos, datos, agentes) — debe bajar con cada cliente o el modelo no escala (ver [`condiciones-para-ser-empresa.md`](./condiciones-para-ser-empresa.md), condición 5). ⚠️ Hipótesis para bajarlo: que Koda guíe la configuración por conversación; capacidad nueva, sin verificar
 - **Demostraciones por prospecto** (hipótesis): tenant temporal con datos ficticios y créditos de IA limitados (72 h a probar) — consumo de IA por prospecto que no se convierte
 - **Control de calidad del agente proactivo** — revisar/gobernar lo que el agente dice por iniciativa propia; costo del pilar Acompañamiento que no aparece en la infraestructura
 
@@ -205,13 +207,13 @@ Casi todas coinciden con los indicadores de [`plan-comercial.md`](./plan-comerci
 
 ## ALTERNATIVAS EXISTENTES 📌 (acordadas 2026-11-27, por problema)
 
-No compite contra "otro CRM" o "otro chatbot" sueltos, ni contra suites genéricas de trabajo (Notion como wiki, Asana/ClickUp como gestor de tareas, Zapier/Make como automatización con cientos de conectores) — foco deliberado en el dominio de negocio, no en cobertura genérica. Cómo se resuelve hoy cada problema ([`lean-canvas-tresiclos.md`](./lean-canvas-tresiclos.md) §1):
+No pretende cubrir lo genérico ("otro CRM" o "otro chatbot" sueltos; Notion como wiki, Asana/ClickUp como gestor de tareas, Zapier/Make como automatización con cientos de conectores): su foco es el dominio de negocio. Aun así, muchas empresas resuelven hoy con esas herramientas los tres problemas, y por eso aparecen abajo. Cómo se resuelve hoy cada problema ([`lean-canvas-tresiclos.md`](./lean-canvas-tresiclos.md) §1):
 
 | Problema | Alternativas hoy |
 |---|---|
 | 1. Control de casos | Excel + WhatsApp, memoria del equipo, contratar a alguien que "se acuerde"; CRM con tareas; gestores de tareas (Trello, Asana) |
 | 2. Estrategia → resultados | Reuniones de seguimiento + Excel; OKR o tableros en hojas de cálculo; tableros de BI; consultoría de estrategia; el gerente persiguiendo |
 | 3. Mejorar y aprender | Capacitación, certificaciones de calidad, consultores o coaching, la intuición del dueño |
-| Transversal | Suites pyme (Zoho, Bitrix24, Odoo), CRM con WhatsApp (Kommo, HighLevel), **asistentes de IA genéricos** (ChatGPT, Copilot; nueva, por probar si ya los usan), seguir aguantando el caos |
+| Transversal | Suites pyme (Zoho, Bitrix24, Odoo), CRM con WhatsApp (Kommo, HighLevel), **asistentes de IA genéricos** (ChatGPT, Copilot; nueva, por probar si ya los usan), plataformas de agentes de IA para pymes (p. ej. Meteor IA, SyncManager, JumpCube) y software de ejecución de estrategia con IA (Cascade, Perdoo) ⚠️ por verificar: nombres de la búsqueda del 2026-11-28, sin verificar funciones ni precios ([`evidencia-de-mercado.md`](./evidencia-de-mercado.md) §9), seguir aguantando el caos |
 
 **Evidencia** ([`evidencia-de-mercado.md`](./evidencia-de-mercado.md)): ~65 % de las pymes emprende acciones de mejora, sobre todo capacitación (39 %) y certificaciones (22 %) (ANIF) — la alternativa real del problema 3 es formación, no software; en micronegocios solo el 10,9 % usa computador o tableta — ahí la alternativa dominante es no usar herramienta. ⚠️ Los nombres de herramientas vienen de la memoria del modelo, sin verificar funciones ni precios. Los CRM inmobiliarios (Wasi, Tokko, EasyBroker) no se listan: se prevé coexistir más que competir ([`notas-lean-canvas.md`](./notas-lean-canvas.md) §4). El comparable real es una consultora o un COO fraccional (mismo §4).

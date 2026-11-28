@@ -4,9 +4,9 @@
 
 ## 0. Espíritu de TRESICLOS
 
-TRESICLOS existe para que una empresa pueda ser **atendida por inteligencia artificial y asistida por personas**. La empresa modela sus procesos; sobre ellos se ponen agentes de IA hasta donde se pueda, de modo que solo los casos especiales lleguen a una persona. Antes de la operación, la IA ayuda a la dirección a construir sus planes estratégicos, que derivan en procesos y metas; después acompaña la ejecución y la revisión en tiempo real: le responde a la dirección y apoya a las personas de la operación. No se logra de la noche a la mañana: requiere trabajo con cada empresa.
+TRESICLOS está hecho para que una empresa pueda ser **atendida por inteligencia artificial y asistida por personas**. La empresa modela sus procesos; sobre ellos se ponen agentes de IA hasta donde se pueda, de modo que solo los casos especiales lleguen a una persona. Antes de la operación, la IA ayuda a la dirección a construir sus planes estratégicos, que derivan en procesos y metas; después acompaña la ejecución y la revisión en tiempo real: le responde a la dirección y apoya a las personas de la operación. No se logra de la noche a la mañana: requiere trabajo con cada empresa.
 
-*Estado: es la dirección de la plataforma, no la promesa de hoy. Existen el motor de procesos, los casos, los agentes por conversación y el traspaso a personas; faltan la ejecución por agente dentro del motor (`ai_task`, Blocked) y la planificación (P2, en construcción). Estado técnico verificado el 2026-11-04 y revisado el 2026-11-28 (commits y código del servidor dev, sin arranque ni pruebas; sin cambios en `ai_task` ni en planificación).*
+*Estado: es la dirección de la plataforma, no la promesa de hoy. Existen el motor de procesos, los casos, los agentes por conversación y el traspaso a personas; faltan la ejecución por agente dentro del motor (`ai_task`, Blocked) y la planificación estratégica (P2, parcialmente cubierta). Estado técnico verificado el 2026-11-04 y revisado el 2026-11-28 (commits y código del servidor dev, sin arranque ni pruebas; sin cambios en `ai_task` ni en planificación).*
 
 ⚠️ **Hipótesis (por verificar):** reunir en un solo sistema, para pymes, estrategia → procesos → agentes → revisión en tiempo real no se consigue fácilmente. La búsqueda del 2026-11-28 ([`evidencia-de-mercado.md`](../evidencia-de-mercado.md) §9) halló las piezas por separado, no la combinación; fue una búsqueda corta. "La IA atiende y las personas ven las excepciones" ya es un patrón común: la diferencia, si existe, está en la conexión con la estrategia.
 
@@ -74,13 +74,13 @@ Con TRESICLOS, el equipo empresarial gestiona con más precisión sus procesos, 
 
 ## 8. Alternativas existentes
 
-Texto del Sheet (resumen): Control: Excel, WhatsApp, coordinador, CRM · Estrategia: Excel, BI, consultoría · Mejora: capacitación, consultores · Todos: suites pyme (Zoho), CRM-WhatsApp (Kommo), IA genérica (ChatGPT). Versión completa por problema en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md).
+Texto del Sheet (resumen): Control: Excel, WhatsApp, coordinador, CRM · Estrategia: Excel, BI, consultoría · Mejora: capacitación, consultores · Todos: suites pyme (Zoho), CRM-WhatsApp (Kommo), IA genérica (ChatGPT), agentes de IA para pymes (Meteor IA), software de estrategia con IA (Cascade). Versión completa por problema en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md).
 
 ## 9. Solución
 
-P1 Modelar y ejecutar procesos con casos, responsables y plazos · P2 Planificar la organización con acompañamiento de IA: estructura, roles, objetivos, metas, indicadores, procesos e iniciativas · P3 IA que acompaña la mejora: hallazgos, acciones y actas confirmadas.
+P1 Modelar procesos y ejecutarlos con agentes de IA y personas: casos, responsables y plazos; la persona atiende los casos especiales · P2 Planificar la organización con acompañamiento de IA: estructura, roles, objetivos, metas, indicadores, procesos e iniciativas · P3 IA que acompaña la mejora: hallazgos, acciones y actas confirmadas.
 
-Núcleo definido por el fundador (planificar, ejecutar, mejorar), una funcionalidad por problema. P2 está en construcción: existen estructura, roles, metas comerciales MVP, indicadores e iniciativas de mejora (MCA); faltan el modelo de estrategia, objetivos y plan, y el agente de planificación. Estado técnico (solo en desarrollo; verificado el 2026-11-04 y revisado el 2026-11-28) y detalle por solución en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4. Punto de partida, no redacción final.
+Núcleo definido por el fundador (planificar, ejecutar, mejorar), una funcionalidad por problema. P2 está parcialmente cubierta (revisión de brechas del 2026-11-28, [`brechas-de-p2.md`](../brechas-de-p2.md)): existen estructura, roles, procesos, indicadores e iniciativas de mejora (MCA), y las metas y los objetivos son visibles en el dashboard; faltan el nivel estratégico (objetivos y plan como entidad) y el agente de planificación. Estado técnico (solo en desarrollo; verificado el 2026-11-04 y revisado el 2026-11-28) y detalle por solución en [`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §4. Punto de partida, no redacción final.
 
 ## 10. Métricas clave
 
@@ -114,7 +114,7 @@ Los dos primeros los observó el fundador; los otros dos son hipótesis. Detalle
 
 | Rol | Necesidad de alto nivel | Emoción |
 |---|---|---|
-| Dueño o gerente (decide y paga) | Saber que lo decidido se cumple sin perseguir a cada persona | Tranquilidad: bajar la ansiedad |
+| Dirección (dueño o gerente; decide y paga) | Saber que lo decidido se cumple sin perseguir a cada persona | Tranquilidad: bajar la ansiedad |
 | Director comercial | Que ninguna oportunidad se pierda por falta de seguimiento | Seguridad y control |
 | Responsable de operaciones | Que los procesos avancen sin depender de su memoria | Alivio: dejar de ser el cuello de botella |
 
@@ -183,6 +183,19 @@ Toda pyme vive dos desafíos en tensión: administrar eficientemente lo que exis
 
 Metodología de referencia del Golden Circle: Simon Sinek (ver [`fundamentos.md`](../fundamentos.md) §2).
 
-**Puntos abiertos que afectan a este documento:** accesibilidad (principio 3) frente al segmento de entrada de medianas con capacidad de pago; "gestión empresarial" como etiqueta de producto puede leerse como ERP (Siigo, World Office, SAP): probar en entrevistas qué entiende el comprador al oírla (hipótesis); cuál de los tres problemas es el *prioritario* (se decide con entrevistas, [`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §6); la PUV y el principio 6 hablan de personas y agentes en paridad, y el espíritu (§0) apunta a la IA como primera línea: se deja la PUV como está porque `ai_task` sigue bloqueado (decisión del 2026-11-28).
+**Puntos abiertos que afectan a este documento:**
+
+- **Segmento de entrada:** medianas (A) frente a pymes con intensidad, empezando por inmobiliarias (B); por validar con entrevistas ([`clientes-y-segmentos.md`](../clientes-y-segmentos.md) §3).
+- **Problema prioritario:** cuál de los tres es el que el cliente siente y paga; se decide con entrevistas (§6 del mismo documento).
+- **Tipo de mercado** (Blank: existente, nuevo o resegmentado): sin definir.
+- **Dolor por rol:** sin registrar; las emociones de dos de las tres filas del §14 son hipótesis.
+- **Accesibilidad (principio 3)** frente al segmento de entrada de medianas con capacidad de pago.
+- **"Gestión empresarial"** como etiqueta de producto puede leerse como ERP (Siigo, World Office, SAP): probar en entrevistas qué entiende el comprador al oírla.
+- **PUV y principio 6** hablan de personas y agentes en paridad; el espíritu (§0) apunta a la IA como primera línea. Se deja la PUV como está porque `ai_task` sigue bloqueado (decisión del 2026-11-28).
+- **2a y 2b no nombran la IA ni los agentes**, por decisión del fundador: el WHY es el propósito y el §0 el espíritu operativo del producto.
+- **Unicidad:** la hipótesis del §0 de que reunir estrategia, procesos y agentes en un solo sistema para pymes no se consigue fácil; búsqueda corta, sin concluir ([`evidencia-de-mercado.md`](../evidencia-de-mercado.md) §9).
+- **Alternativas existentes:** nombres de herramientas sin verificar funciones ni precios (§8).
+- **Canales, Ingresos y Costos:** siguen en borrador y no reflejan el segmento de medianas; se rellenan con evidencia de las primeras entrevistas ([`lean-canvas-tresiclos.md`](../lean-canvas-tresiclos.md) §5 a §7).
+- **Estado de P2:** parcial; falta el nivel estratégico y el agente de planificación, y confirmar con datos reales que el dashboard muestra los objetivos ([`brechas-de-p2.md`](../brechas-de-p2.md)).
 
 **Última actualización:** 2026-11-28
