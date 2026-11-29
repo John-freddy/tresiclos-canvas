@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TRESICLOS | Revisión de la estrategia por señales</title>
+<style>
+:root{--bg:#fff;--fg:#2c2c2a;--fg2:#5f5e5a;--ln:#73726c;--bd:#d3d1c7;--sel:#f1efe8;
+--purple-f:#EEEDFE;--purple-s:#534AB7;--purple-t:#3C3489;--purple-u:#534AB7;
+--coral-f:#FAECE7;--coral-s:#993C1D;--coral-t:#712B13;--coral-u:#993C1D;
+--pink-f:#FBEAF0;--pink-s:#993556;--pink-t:#72243E;--pink-u:#993556;
+--gray-f:#F1EFE8;--gray-s:#5F5E5A;--gray-t:#444441;--gray-u:#5F5E5A;
+--green-f:#EAF3DE;--green-s:#3B6D11;--green-t:#27500A;--green-u:#3B6D11;
+--amber-f:#FAEEDA;--amber-s:#854F0B;--amber-t:#633806;--amber-u:#854F0B;
+--red-f:#FCEBEB;--red-s:#A32D2D;--red-t:#791F1F;--red-u:#A32D2D}
+@media(prefers-color-scheme:dark){:root{--bg:#1f1e1d;--fg:#f1efe8;--fg2:#b4b2a9;--ln:#9c9a92;--bd:#444441;--sel:#2c2c2a;
+--purple-f:#3C3489;--purple-s:#AFA9EC;--purple-t:#CECBF6;--purple-u:#AFA9EC;
+--coral-f:#712B13;--coral-s:#F0997B;--coral-t:#F5C4B3;--coral-u:#F0997B;
+--pink-f:#72243E;--pink-s:#ED93B1;--pink-t:#F4C0D1;--pink-u:#ED93B1;
+--gray-f:#444441;--gray-s:#B4B2A9;--gray-t:#D3D1C7;--gray-u:#B4B2A9;
+--green-f:#27500A;--green-s:#97C459;--green-t:#C0DD97;--green-u:#97C459;
+--amber-f:#633806;--amber-s:#EF9F27;--amber-t:#FAC775;--amber-u:#EF9F27;
+--red-f:#791F1F;--red-s:#F09595;--red-t:#F7C1C1;--red-u:#F09595}}
+body{margin:0 auto;max-width:720px;padding:16px;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,sans-serif}
+h1{font-size:20px;font-weight:500;margin:0 0 4px}p{color:var(--fg2);margin:0 0 12px}
+button{font:inherit;color:var(--fg);background:none;border:.5px solid var(--bd);border-radius:8px;padding:6px 12px;cursor:pointer}
+svg{width:100%;height:auto}svg text{font-family:inherit}
+.th{fill:var(--t,var(--fg));font-size:14px;font-weight:500}.ts{fill:var(--u,var(--fg2));font-size:12px}
+svg g.st rect{fill:var(--f);stroke:var(--s);stroke-width:.5}svg g.st{cursor:pointer}svg g.st.on rect{stroke-width:2}
+.c-purple{--f:var(--purple-f);--s:var(--purple-s);--t:var(--purple-t);--u:var(--purple-u)}
+.c-coral{--f:var(--coral-f);--s:var(--coral-s);--t:var(--coral-t);--u:var(--coral-u)}
+.c-pink{--f:var(--pink-f);--s:var(--pink-s);--t:var(--pink-t);--u:var(--pink-u)}
+.c-gray{--f:var(--gray-f);--s:var(--gray-s);--t:var(--gray-t);--u:var(--gray-u)}
+.c-green{--f:var(--green-f);--s:var(--green-s);--t:var(--green-t);--u:var(--green-u)}
+.c-amber{--f:var(--amber-f);--s:var(--amber-s);--t:var(--amber-t);--u:var(--amber-u)}
+.c-red{--f:var(--red-f);--s:var(--red-s);--t:var(--red-t);--u:var(--red-u)}
+.arr{stroke:var(--ln);stroke-width:1.5;fill:none}
+#lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--fg2);margin-top:8px}
+#pn{border:.5px solid var(--bd);border-radius:12px;padding:12px 16px;margin-top:12px}
+#pn h2{font-size:15px;font-weight:500;margin:0 0 8px}
+.r{display:grid;grid-template-columns:130px 1fr auto;gap:8px;align-items:center;padding:6px 0;border-top:.5px solid var(--bd);font-size:13px}
+.r span:first-child{color:var(--fg2)}
+.chip{font-size:12px;padding:2px 10px;border-radius:8px}
+.green{background:var(--green-f);color:var(--green-t)}.amber{background:var(--amber-f);color:var(--amber-t)}.red{background:var(--red-f);color:var(--red-t)}
+.note{font-size:12px;color:var(--fg2);margin-top:8px}
+</style></head><body>
+<h1>Revisión de la estrategia por señales</h1>
+<p>La estrategia no se revisa solo por calendario: tres señales del propio sistema, más un piso por calendario, abren una revisión. El agente propone abrirla y una persona decide. Toca un elemento para ver el detalle.</p>
+<div style="display:flex;gap:8px;margin-bottom:8px">
+<button id="bm" onclick="setMode('m')">Lo que buscamos</button>
+<button id="bs" onclick="setMode('s')">Estado hoy (estimado)</button></div>
+<svg viewBox="0 0 680 570" role="img"><title>Revisión de la estrategia por señales</title>
+<desc>Tres señales y un piso por calendario alimentan una regla de disparo. El agente propone abrir la revisión, la dirección decide, y la revisión termina en una de cuatro salidas que, si hay cambios, entran a una nueva ronda de alineación.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+<g class="st c-coral" id="S1" data-m="c-coral st" data-s="c-amber st"><rect x="40" y="40" width="140" height="76" rx="8"/>
+<text class="th" x="110" y="58" text-anchor="middle" dominant-baseline="central">Desempeño</text>
+<text class="ts" x="110" y="80" text-anchor="middle" dominant-baseline="central">Indicador clave</text>
+<text class="ts" x="110" y="96" text-anchor="middle" dominant-baseline="central">en rojo N periodos</text></g>
+<g class="st c-coral" id="S2" data-m="c-coral st" data-s="c-red st"><rect x="193" y="40" width="140" height="76" rx="8"/>
+<text class="th" x="263" y="58" text-anchor="middle" dominant-baseline="central">Hipótesis rota</text>
+<text class="ts" x="263" y="80" text-anchor="middle" dominant-baseline="central">Mejora sin efecto</text>
+<text class="ts" x="263" y="96" text-anchor="middle" dominant-baseline="central">en el indicador</text></g>
+<g class="st c-coral" id="S3" data-m="c-coral st" data-s="c-red st"><rect x="346" y="40" width="140" height="76" rx="8"/>
+<text class="th" x="416" y="58" text-anchor="middle" dominant-baseline="central">Entorno</text>
+<text class="ts" x="416" y="80" text-anchor="middle" dominant-baseline="central">Alerta registrada</text>
+<text class="ts" x="416" y="96" text-anchor="middle" dominant-baseline="central">o pico de reclamos</text></g>
+<g class="st c-gray" id="S4" data-m="c-gray st" data-s="c-amber st"><rect x="499" y="40" width="140" height="76" rx="8"/>
+<text class="th" x="569" y="58" text-anchor="middle" dominant-baseline="central">Calendario</text>
+<text class="ts" x="569" y="80" text-anchor="middle" dominant-baseline="central">Revisión mínima</text>
+<text class="ts" x="569" y="96" text-anchor="middle" dominant-baseline="central">cada [periodo]</text></g>
+
+<g class="st c-pink" id="R" data-m="c-pink st" data-s="c-red st"><rect x="40" y="148" width="600" height="60" rx="8"/>
+<text class="th" x="340" y="168" text-anchor="middle" dominant-baseline="central">Regla de disparo</text>
+<text class="ts" x="340" y="188" text-anchor="middle" dominant-baseline="central">2 de las 3 señales, o llega el piso por calendario</text></g>
+
+<g class="st c-pink" id="A" data-m="c-pink st" data-s="c-red st"><rect x="40" y="240" width="275" height="60" rx="8"/>
+<text class="th" x="177" y="260" text-anchor="middle" dominant-baseline="central">Agente propone abrir</text>
+<text class="ts" x="177" y="280" text-anchor="middle" dominant-baseline="central">Con un dossier de evidencia</text></g>
+<g class="st c-purple" id="Dd" data-m="c-purple st" data-s="c-amber st"><rect x="365" y="240" width="275" height="60" rx="8"/>
+<text class="th" x="502" y="260" text-anchor="middle" dominant-baseline="central">Dirección decide</text>
+<text class="ts" x="502" y="280" text-anchor="middle" dominant-baseline="central">Abre o descarta la revisión</text></g>
+
+<g class="st c-gray" id="V" data-m="c-gray st" data-s="c-amber st"><rect x="40" y="332" width="600" height="50" rx="8"/>
+<text class="th" x="340" y="349" text-anchor="middle" dominant-baseline="central">Revisión de la estrategia</text>
+<text class="ts" x="340" y="367" text-anchor="middle" dominant-baseline="central">Dirección y áreas, con la evidencia</text></g>
+
+<g class="st c-purple" id="O1" data-m="c-purple st" data-s="c-green st"><rect x="40" y="404" width="140" height="52" rx="8"/>
+<text class="th" x="110" y="422" text-anchor="middle" dominant-baseline="central">Mantener</text>
+<text class="ts" x="110" y="442" text-anchor="middle" dominant-baseline="central">Sin cambios</text></g>
+<g class="st c-purple" id="O2" data-m="c-purple st" data-s="c-amber st"><rect x="193" y="404" width="140" height="52" rx="8"/>
+<text class="th" x="263" y="422" text-anchor="middle" dominant-baseline="central">Ajustar</text>
+<text class="ts" x="263" y="442" text-anchor="middle" dominant-baseline="central">Las metas</text></g>
+<g class="st c-purple" id="O3" data-m="c-purple st" data-s="c-amber st"><rect x="346" y="404" width="140" height="52" rx="8"/>
+<text class="th" x="416" y="422" text-anchor="middle" dominant-baseline="central">Cambiar</text>
+<text class="ts" x="416" y="442" text-anchor="middle" dominant-baseline="central">Las iniciativas</text></g>
+<g class="st c-purple" id="O4" data-m="c-purple st" data-s="c-red st"><rect x="499" y="404" width="140" height="52" rx="8"/>
+<text class="th" x="569" y="422" text-anchor="middle" dominant-baseline="central">Reformular</text>
+<text class="ts" x="569" y="442" text-anchor="middle" dominant-baseline="central">Un objetivo</text></g>
+
+<g class="st c-gray" id="AL" data-m="c-gray st" data-s="c-red st"><rect x="193" y="486" width="447" height="56" rx="8"/>
+<text class="th" x="416" y="504" text-anchor="middle" dominant-baseline="central">Nueva ronda de alineación</text>
+<text class="ts" x="416" y="524" text-anchor="middle" dominant-baseline="central">Termina en una versión nueva, con acta</text></g>
+
+<line class="arr" x1="110" y1="118" x2="110" y2="146" marker-end="url(#arrow)"/>
+<line class="arr" x1="263" y1="118" x2="263" y2="146" marker-end="url(#arrow)"/>
+<line class="arr" x1="416" y1="118" x2="416" y2="146" marker-end="url(#arrow)"/>
+<line class="arr" x1="569" y1="118" x2="569" y2="146" marker-end="url(#arrow)"/>
+<line class="arr" x1="177" y1="210" x2="177" y2="238" marker-end="url(#arrow)"/>
+<line class="arr" x1="317" y1="270" x2="363" y2="270" marker-end="url(#arrow)"/>
+<line class="arr" x1="502" y1="302" x2="502" y2="330" marker-end="url(#arrow)"/>
+<line class="arr" x1="110" y1="384" x2="110" y2="402" marker-end="url(#arrow)"/>
+<line class="arr" x1="263" y1="384" x2="263" y2="402" marker-end="url(#arrow)"/>
+<line class="arr" x1="416" y1="384" x2="416" y2="402" marker-end="url(#arrow)"/>
+<line class="arr" x1="569" y1="384" x2="569" y2="402" marker-end="url(#arrow)"/>
+<line class="arr" x1="263" y1="458" x2="263" y2="484" marker-end="url(#arrow)"/>
+<line class="arr" x1="416" y1="458" x2="416" y2="484" marker-end="url(#arrow)"/>
+<line class="arr" x1="569" y1="458" x2="569" y2="484" marker-end="url(#arrow)"/>
+</svg>
+<div id="lg"></div>
+<div id="pn"></div>
+<p class="note">Los umbrales (N periodos, periodo del calendario, tamaño del pico de reclamos) quedan por definir. La regla "2 de 3" es una recomendación de Bettina Büchel (IMD, 2017) sobre Tetra Pak, no una política documentada de esa empresa ni una regla validada. El agente es de nivel 1: propone, una persona decide. Estado = estimación por revisión de código del 2026-11-28, sin pruebas en vivo.</p>
+<script>
+var L={m:[['coral','Señales'],['pink','Agente'],['purple','Dirección'],['gray','Ambos o calendario']],
+s:[['green','Existe en dev'],['amber','Parcial'],['red','Falta']]};
+var T={red:'Falta',amber:'Parcial',green:'Existe'};
+var D={
+S1:['Desempeño','Un indicador clave de un objetivo prioritario lleva N periodos seguidos en rojo.','Semáforo del indicador; N por definir.','amber','Los semáforos existen; falta la alerta por periodos seguidos y ligarla a un objetivo.'],
+S2:['Hipótesis rota','Se aplicó una mejora y el indicador que debía mover, según el mapa de causa-efecto, no se movió. Incluye los hallazgos que persisten después de la mejora del ciclo corto.','Comparación antes y después en el indicador; periodo por definir.','red','Falta: no hay objetivos con causa-efecto ni comparación automática.'],
+S3:['Entorno','Una persona registra una alerta de mercado, competencia o norma, o hay un pico de reclamos de clientes.','Registro manual; es la señal más débil.','red','Falta: no hay registro de señales externas y la voz del cliente al cierre es solo especificación.'],
+S4:['Calendario','Aunque no haya señales, la estrategia se revisa con una frecuencia mínima.','Periodo por definir (por ejemplo, trimestral o semestral).','amber','Hay actas de reuniones de mejora; falta una revisión estratégica programada.'],
+R:['Regla de disparo','El agente evalúa las señales: 2 de 3 abren la revisión, o llega el piso por calendario.','Agente aplicando la regla, sin decisión propia.','red','Falta.'],
+A:['Agente propone abrir','El agente propone abrir la revisión y adjunta un dossier con los indicadores, casos y hallazgos que respaldan las señales.','Agente de nivel 1: propone, no decide.','red','Falta.'],
+Dd:['Dirección decide','La dirección abre la revisión o la descarta. Si la descarta, queda registrado el motivo.','Dirección.','amber','Las decisiones con acta existen en mejora continua; falta este flujo.'],
+V:['Revisión de la estrategia','La dirección y las áreas revisan la evidencia y eligen una de cuatro salidas.','Personas.','amber','Hay actas de reuniones; falta el flujo de revisión estratégica.'],
+O1:['Mantener','La evidencia no justifica cambios. Se registra la decisión y se sigue.','Dirección.','green','Basta con el acta.'],
+O2:['Ajustar las metas','Se cambian las metas de los indicadores.','Dirección, con las áreas.','amber','Existen metas e indicadores; falta la versión del plan.'],
+O3:['Cambiar las iniciativas','Se detienen, inician o reasignan iniciativas.','Dirección, con las áreas.','amber','Existen iniciativas; no cuelgan de objetivos.'],
+O4:['Reformular un objetivo','Se cambia un objetivo y su relación de causa-efecto.','Dirección, con las áreas.','red','Falta: el objetivo no existe como entidad.'],
+AL:['Nueva ronda de alineación','Todo cambio entra al diagrama de alineación en doble sentido y termina en una versión nueva con acta.','Dirección y áreas.','red','Falta (ver el diagrama de alineación).']};
+function setMode(k){
+document.querySelectorAll('svg g[data-m]').forEach(function(g){g.setAttribute('class',g.getAttribute('data-'+k))});
+bm.style.background=k==='m'?'var(--sel)':'';bs.style.background=k==='s'?'var(--sel)':'';
+lg.innerHTML=L[k].map(function(i){return '<span style="display:inline-flex;align-items:center;gap:6px"><span style="width:12px;height:12px;border-radius:3px;background:var(--'+i[0]+'-f);border:1px solid var(--'+i[0]+'-s)"></span>'+i[1]+'</span>'}).join('')+(k==='s'?'<span>Revisión de código del 2026-11-28, sin pruebas en vivo</span>':'');
+if(window.cur)document.getElementById(cur).classList.add('on');}
+function show(id){window.cur=id;
+document.querySelectorAll('g.st').forEach(function(g){g.classList.toggle('on',g.id===id)});
+var d=D[id];
+pn.innerHTML='<h2>'+d[0]+'</h2><div class="r"><span>Qué pasa</span><span>'+d[1]+'</span><span></span></div><div class="r"><span>Cómo se mide / quién</span><span>'+d[2]+'</span><span></span></div><div class="r"><span>Hoy en TRESICLOS</span><span>'+d[4]+'</span><span class="chip '+d[3]+'">'+T[d[3]]+'</span></div>';}
+document.querySelectorAll('g.st').forEach(function(g){g.onclick=function(){show(g.id)}});
+setMode('m');show('R');
+</script></body></html>
