@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TRESICLOS | Alineación en doble sentido</title>
+<style>
+:root{--bg:#fff;--fg:#2c2c2a;--fg2:#5f5e5a;--ln:#73726c;--bd:#d3d1c7;--sel:#f1efe8;
+--purple-f:#EEEDFE;--purple-s:#534AB7;--purple-t:#3C3489;--purple-u:#534AB7;
+--teal-f:#E1F5EE;--teal-s:#0F6E56;--teal-t:#085041;--teal-u:#0F6E56;
+--pink-f:#FBEAF0;--pink-s:#993556;--pink-t:#72243E;--pink-u:#993556;
+--gray-f:#F1EFE8;--gray-s:#5F5E5A;--gray-t:#444441;--gray-u:#5F5E5A;
+--green-f:#EAF3DE;--green-s:#3B6D11;--green-t:#27500A;--green-u:#3B6D11;
+--amber-f:#FAEEDA;--amber-s:#854F0B;--amber-t:#633806;--amber-u:#854F0B;
+--red-f:#FCEBEB;--red-s:#A32D2D;--red-t:#791F1F;--red-u:#A32D2D}
+@media(prefers-color-scheme:dark){:root{--bg:#1f1e1d;--fg:#f1efe8;--fg2:#b4b2a9;--ln:#9c9a92;--bd:#444441;--sel:#2c2c2a;
+--purple-f:#3C3489;--purple-s:#AFA9EC;--purple-t:#CECBF6;--purple-u:#AFA9EC;
+--teal-f:#085041;--teal-s:#5DCAA5;--teal-t:#9FE1CB;--teal-u:#5DCAA5;
+--pink-f:#72243E;--pink-s:#ED93B1;--pink-t:#F4C0D1;--pink-u:#ED93B1;
+--gray-f:#444441;--gray-s:#B4B2A9;--gray-t:#D3D1C7;--gray-u:#B4B2A9;
+--green-f:#27500A;--green-s:#97C459;--green-t:#C0DD97;--green-u:#97C459;
+--amber-f:#633806;--amber-s:#EF9F27;--amber-t:#FAC775;--amber-u:#EF9F27;
+--red-f:#791F1F;--red-s:#F09595;--red-t:#F7C1C1;--red-u:#F09595}}
+body{margin:0 auto;max-width:720px;padding:16px;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,sans-serif}
+h1{font-size:20px;font-weight:500;margin:0 0 4px}p{color:var(--fg2);margin:0 0 12px}
+button{font:inherit;color:var(--fg);background:none;border:.5px solid var(--bd);border-radius:8px;padding:6px 12px;cursor:pointer}
+svg{width:100%;height:auto}svg text{font-family:inherit}
+.th{fill:var(--t,var(--fg));font-size:14px;font-weight:500}.ts{fill:var(--u,var(--fg2));font-size:12px}
+svg g.st rect{fill:var(--f);stroke:var(--s);stroke-width:.5}svg g.st{cursor:pointer}svg g.st.on rect{stroke-width:2}
+.c-purple{--f:var(--purple-f);--s:var(--purple-s);--t:var(--purple-t);--u:var(--purple-u)}
+.c-teal{--f:var(--teal-f);--s:var(--teal-s);--t:var(--teal-t);--u:var(--teal-u)}
+.c-pink{--f:var(--pink-f);--s:var(--pink-s);--t:var(--pink-t);--u:var(--pink-u)}
+.c-gray{--f:var(--gray-f);--s:var(--gray-s);--t:var(--gray-t);--u:var(--gray-u)}
+.c-green{--f:var(--green-f);--s:var(--green-s);--t:var(--green-t);--u:var(--green-u)}
+.c-amber{--f:var(--amber-f);--s:var(--amber-s);--t:var(--amber-t);--u:var(--amber-u)}
+.c-red{--f:var(--red-f);--s:var(--red-s);--t:var(--red-t);--u:var(--red-u)}
+.arr{stroke:var(--ln);stroke-width:1.5;fill:none}.leader{stroke:var(--bd);stroke-width:.5;stroke-dasharray:4 3}
+#lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--fg2);margin-top:8px}
+#pn{border:.5px solid var(--bd);border-radius:12px;padding:12px 16px;margin-top:12px}
+#pn h2{font-size:15px;font-weight:500;margin:0 0 8px}
+.r{display:grid;grid-template-columns:130px 1fr auto;gap:8px;align-items:center;padding:6px 0;border-top:.5px solid var(--bd);font-size:13px}
+.r span:first-child{color:var(--fg2)}
+.chip{font-size:12px;padding:2px 10px;border-radius:8px}
+.green{background:var(--green-f);color:var(--green-t)}.amber{background:var(--amber-f);color:var(--amber-t)}.red{background:var(--red-f);color:var(--red-t)}
+.note{font-size:12px;color:var(--fg2);margin-top:8px}
+</style></head><body>
+<h1>Alineación en doble sentido: la estrategia baja y las áreas responden</h1>
+<p>La dirección no impone metas: propone, las áreas responden con lo que pueden y necesitan, y se negocia hasta acordar. Viene del catchball del Hoshin Kanri. Toca un paso para ver el detalle.</p>
+<div style="display:flex;gap:8px;margin-bottom:8px">
+<button id="bm" onclick="setMode('m')">Lo que buscamos</button>
+<button id="bs" onclick="setMode('s')">Estado hoy (estimado)</button></div>
+<svg viewBox="0 0 680 520" role="img"><title>Alineación en doble sentido</title>
+<desc>Seis pasos entre dirección, agente y áreas: la dirección propone, las áreas responden, el agente consolida, se negocia, se acuerda con acta y se publica al ciclo.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<line class="leader" x1="240" y1="44" x2="240" y2="470"/><line class="leader" x1="440" y1="44" x2="440" y2="470"/>
+<text class="ts" x="40" y="34">Dirección</text><text class="ts" x="250" y="34">Agente</text><text class="ts" x="450" y="34">Áreas</text>
+
+<g class="st c-purple" id="S1" data-m="c-purple st" data-s="c-red st"><rect x="40" y="56" width="190" height="60" rx="8"/>
+<text class="th" x="135" y="76" text-anchor="middle" dominant-baseline="central">1. Propone</text>
+<text class="ts" x="135" y="96" text-anchor="middle" dominant-baseline="central">3 a 5 objetivos con meta</text></g>
+<g class="st c-teal" id="S2" data-m="c-teal st" data-s="c-red st"><rect x="450" y="142" width="190" height="60" rx="8"/>
+<text class="th" x="545" y="162" text-anchor="middle" dominant-baseline="central">2. Responden</text>
+<text class="ts" x="545" y="182" text-anchor="middle" dominant-baseline="central">Meta, iniciativa y recursos</text></g>
+<g class="st c-pink" id="S3" data-m="c-pink st" data-s="c-red st"><rect x="250" y="228" width="180" height="60" rx="8"/>
+<text class="th" x="340" y="248" text-anchor="middle" dominant-baseline="central">3. Consolida y avisa</text>
+<text class="ts" x="340" y="268" text-anchor="middle" dominant-baseline="central">Sobrecarga y conflictos</text></g>
+<g class="st c-gray" id="S4" data-m="c-gray st" data-s="c-amber st"><rect x="40" y="314" width="600" height="60" rx="8"/>
+<text class="th" x="340" y="334" text-anchor="middle" dominant-baseline="central">4. Negocian y deciden</text>
+<text class="ts" x="340" y="354" text-anchor="middle" dominant-baseline="central">Personas de ambos lados; el agente no decide</text></g>
+<g class="st c-purple" id="S5" data-m="c-purple st" data-s="c-amber st"><rect x="40" y="400" width="190" height="60" rx="8"/>
+<text class="th" x="135" y="420" text-anchor="middle" dominant-baseline="central">5. Acuerdan</text>
+<text class="ts" x="135" y="440" text-anchor="middle" dominant-baseline="central">Versión aprobada, con acta</text></g>
+<g class="st c-teal" id="S6" data-m="c-teal st" data-s="c-amber st"><rect x="450" y="400" width="190" height="60" rx="8"/>
+<text class="th" x="545" y="420" text-anchor="middle" dominant-baseline="central">6. Publican</text>
+<text class="ts" x="545" y="440" text-anchor="middle" dominant-baseline="central">Las metas pasan al ciclo</text></g>
+
+<path class="arr" d="M232 86L545 86L545 140" marker-end="url(#arrow)"/>
+<path class="arr" d="M500 204L500 258L432 258" marker-end="url(#arrow)"/>
+<line class="arr" x1="340" y1="290" x2="340" y2="312" marker-end="url(#arrow)"/>
+<line class="arr" x1="135" y1="376" x2="135" y2="398" marker-end="url(#arrow)"/>
+<path class="arr" stroke-dasharray="4 4" d="M642 344L658 344L658 172L642 172" marker-end="url(#arrow)"/>
+<text class="ts" x="650" y="300" text-anchor="end">sin acuerdo: otra ronda</text>
+<line class="arr" x1="232" y1="430" x2="448" y2="430" marker-end="url(#arrow)"/>
+<line class="arr" x1="545" y1="462" x2="545" y2="486" marker-end="url(#arrow)"/>
+<text class="ts" x="545" y="502" text-anchor="middle">al ciclo de planeación a ejecución</text>
+</svg>
+<div id="lg"></div>
+<div id="pn"></div>
+<p class="note">Foco: la ronda corre solo sobre los 3 a 5 objetivos prioritarios del periodo; el mapa estratégico puede tener más. El máximo de rondas queda por definir. El agente es de nivel 1 (propone, una persona decide). Estado = estimación por revisión de código del 2026-11-28, sin pruebas en vivo.</p>
+<script>
+var L={m:[['purple','Dirección'],['teal','Áreas'],['pink','Agente'],['gray','Ambos']],
+s:[['green','Existe en dev'],['amber','Parcial'],['red','Falta']]};
+var D={
+S1:['1. Propone','La dirección fija los objetivos prioritarios del periodo (3 a 5), cada uno con su meta.','Dirección','red','Falta la entidad objetivo; hoy hay metas sueltas en los indicadores.'],
+S2:['2. Responden','Cada área responde con su meta, la iniciativa que haría y los recursos que necesita.','Responsable de cada área','red','Existen áreas y roles; falta el flujo de respuesta a una propuesta.'],
+S3:['3. Consolida y avisa','El agente reúne las respuestas, detecta sobrecarga (con la capacidad de cada área) y conflictos entre áreas, y redacta un borrador de ajuste.','Agente de nivel 1: propone, no decide','red','Falta. Depende de la capacidad y los recursos, que tampoco existen.'],
+S4:['4. Negocian y deciden','Dirección y áreas discuten el borrador y deciden. Si no hay acuerdo, otra ronda (máximo por definir).','Personas de ambos lados','amber','Parcial: hay actas de reuniones de mejora continua.'],
+S5:['5. Acuerdan','Queda una versión aprobada de las metas del periodo, con acta.','Dirección y responsables de área','amber','Parcial: las actas confirmadas existen; falta la versión del plan.'],
+S6:['6. Publican','Las metas aprobadas pasan al ciclo: iniciativas, indicadores y procesos.','El sistema','amber','Parcial: iniciativas e indicadores existen, pero no cuelgan de objetivos.']};
+var T={red:'Falta',amber:'Parcial',green:'Existe'};
+function setMode(k){
+document.querySelectorAll('svg g[data-m]').forEach(function(g){g.setAttribute('class',g.getAttribute('data-'+k))});
+bm.style.background=k==='m'?'var(--sel)':'';bs.style.background=k==='s'?'var(--sel)':'';
+lg.innerHTML=L[k].map(function(i){return '<span style="display:inline-flex;align-items:center;gap:6px"><span style="width:12px;height:12px;border-radius:3px;background:var(--'+i[0]+'-f);border:1px solid var(--'+i[0]+'-s)"></span>'+i[1]+'</span>'}).join('')+(k==='s'?'<span>Revisión de código del 2026-11-28, sin pruebas en vivo</span>':'');
+if(window.cur)document.getElementById(cur).classList.add('on');}
+function show(id){window.cur=id;
+document.querySelectorAll('g.st').forEach(function(g){g.classList.toggle('on',g.id===id)});
+var d=D[id];
+pn.innerHTML='<h2>'+d[0]+'</h2><div class="r"><span>Qué pasa</span><span>'+d[1]+'</span><span></span></div><div class="r"><span>Quién</span><span>'+d[2]+'</span><span></span></div><div class="r"><span>Hoy en TRESICLOS</span><span>'+d[4]+'</span><span class="chip '+d[3]+'">'+T[d[3]]+'</span></div>';}
+document.querySelectorAll('g.st').forEach(function(g){g.onclick=function(){show(g.id)}});
+setMode('m');show('S3');
+</script></body></html>
