@@ -45,17 +45,18 @@ svg{width:100%;height:auto}svg text{font-family:inherit}
 <line class="arr" x1="527" y1="134" x2="527" y2="100" marker-end="url(#arrow)"/>
 <line class="arr" x1="450" y1="134" x2="388" y2="100" marker-end="url(#arrow)"/>
 
-<g class="o" id="F1"><rect x="170" y="54" width="225" height="44" rx="8"/><text class="th" x="282" y="76" text-anchor="middle" dominant-baseline="central">Más cierres</text></g>
+<g class="o" id="F1"><rect x="170" y="54" width="225" height="44" rx="8"/><circle cx="182" cy="66" r="4" style="fill:var(--purple-s)"/><text class="th" x="282" y="76" text-anchor="middle" dominant-baseline="central">Más cierres</text></g>
 <g class="o" id="F2"><rect x="415" y="54" width="225" height="44" rx="8"/><text class="th" x="527" y="76" text-anchor="middle" dominant-baseline="central">Menor costo por caso</text></g>
 <g class="o" id="C1"><rect x="170" y="136" width="225" height="44" rx="8"/><text class="th" x="282" y="158" text-anchor="middle" dominant-baseline="central">Clientes que recomiendan</text></g>
-<g class="o" id="C2"><rect x="415" y="136" width="225" height="44" rx="8"/><text class="th" x="527" y="158" text-anchor="middle" dominant-baseline="central">Respuesta rápida</text></g>
-<g class="o" id="P1"><rect x="170" y="218" width="225" height="44" rx="8"/><text class="th" x="282" y="240" text-anchor="middle" dominant-baseline="central">Casos que no se caen</text></g>
-<g class="o" id="P2"><rect x="415" y="218" width="225" height="44" rx="8"/><text class="th" x="527" y="240" text-anchor="middle" dominant-baseline="central">Agentes resuelven casos</text></g>
+<g class="o" id="C2"><rect x="415" y="136" width="225" height="44" rx="8"/><circle cx="427" cy="148" r="4" style="fill:var(--purple-s)"/><text class="th" x="527" y="158" text-anchor="middle" dominant-baseline="central">Respuesta rápida</text></g>
+<g class="o" id="P1"><rect x="170" y="218" width="225" height="44" rx="8"/><circle cx="182" cy="230" r="4" style="fill:var(--purple-s)"/><text class="th" x="282" y="240" text-anchor="middle" dominant-baseline="central">Casos que no se caen</text></g>
+<g class="o" id="P2"><rect x="415" y="218" width="225" height="44" rx="8"/><circle cx="427" cy="230" r="4" style="fill:var(--purple-s)"/><text class="th" x="527" y="240" text-anchor="middle" dominant-baseline="central">Agentes resuelven casos</text></g>
 <g class="o" id="A1"><rect x="170" y="300" width="225" height="44" rx="8"/><text class="th" x="282" y="322" text-anchor="middle" dominant-baseline="central">Mejoras desde cada caso</text></g>
 <g class="o" id="A2"><rect x="415" y="300" width="225" height="44" rx="8"/><text class="th" x="527" y="322" text-anchor="middle" dominant-baseline="central">Roles y permisos claros</text></g>
 </svg>
-<div id="pn"></div>
+<p class="note" style="margin:4px 0 0"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--purple-s);margin-right:6px"></span>Prioritario del periodo (ejemplo, elegido por mí): entra a la ronda de alineación en doble sentido. Los demás siguen en continuidad.</p><div id="pn"></div>
 <p class="note">Los objetivos, indicadores, iniciativas y procesos son un ejemplo ilustrativo con el tipo de negocio de Vecina Inmobiliaria, no sus definiciones reales. Las perspectivas siguen la imagen de referencia del fundador (Comercial equivale a Cliente en Kaplan y Norton). Estado = estimación por revisión de código del 2026-11-28, sin pruebas en vivo.</p>
+<p class="note" style="margin-top:12px"><b>Ver también:</b> <a href="./diagrama-ciclo-planeacion-ejecucion.html" style="color:inherit">Ciclo completo</a> · <a href="./diagrama-gobierno-agentes.html" style="color:inherit">Gobierno de los agentes</a> · <a href="./diagrama-alineacion-doble-sentido.html" style="color:inherit">Alineación en doble sentido</a> · <a href="./diagrama-revision-por-senales.html" style="color:inherit">Revisión por señales</a></p>
 <script>
 var D={
 F1:['Más cierres','Cierres por mes','Campaña a clientes que recomiendan','Cierre de negocio'],
@@ -70,7 +71,8 @@ var S=[['Objetivo','Entidad con relación causa-efecto','red','Falta'],['Meta e 
 function show(id){
 document.querySelectorAll('.o').forEach(function(g){g.classList.toggle('on',g.id===id)});
 var d=D[id];
-pn.innerHTML='<h2>'+d[0]+'</h2>'+S.map(function(r){return '<div class="r"><span>'+r[0]+'</span><span>'+(typeof r[1]==='number'?d[r[1]]+(r[1]===1?' · meta: por definir':''):r[1])+'</span><span class="chip '+r[2]+'">'+r[3]+'</span></div>'}).join('');}
+var PR={F1:1,C2:1,P1:1,P2:1};
+pn.innerHTML='<h2>'+d[0]+'</h2><div class="r"><span>Prioridad del periodo</span><span>'+(PR[id]?'Prioritario (ejemplo): entra a la ronda de alineación':'En continuidad: no entra a esta ronda')+'</span><span></span></div>'+S.map(function(r){return '<div class="r"><span>'+r[0]+'</span><span>'+(typeof r[1]==='number'?d[r[1]]+(r[1]===1?' · meta: por definir':''):r[1])+'</span><span class="chip '+r[2]+'">'+r[3]+'</span></div>'}).join('');}
 document.querySelectorAll('.o').forEach(function(g){g.onclick=function(){show(g.id)}});
 show('P1');
 </script></body></html>
