@@ -42,12 +42,12 @@ svg g.st rect{fill:var(--f);stroke:var(--s);stroke-width:.5}svg g.st{cursor:poin
 .note{font-size:12px;color:var(--fg2);margin-top:8px}
 </style></head><body>
 <h1>Core operativo: ejecutar un proceso y medirlo</h1>
-<p>Un proceso diseñado lo ejecutan personas, automatizaciones y agentes dentro del mismo caso, bajo control, y de esa ejecución salen mediciones que avisan a tiempo y mejoran el proceso. Toca un elemento para ver el detalle.</p>
+<p>Un proceso diseñado lo ejecutan personas, el sistema y agentes de IA dentro del mismo caso, bajo control, y de esa ejecución salen mediciones que avisan a tiempo y mejoran el proceso. Toca un elemento para ver el detalle.</p>
 <div style="display:flex;gap:8px;margin-bottom:8px">
 <button id="bm" onclick="setMode('m')">Lo que buscamos</button>
 <button id="bs" onclick="setMode('s')">Estado hoy (estimado)</button></div>
 <svg viewBox="0 0 680 524" role="img"><title>Core operativo de TRESICLOS</title>
-<desc>Un proceso diseñado se ejecuta en un mismo caso por personas, automatizaciones y agentes, con traspasos entre ellos. Cada ejecutor está bajo control con permisos y registro. La medición de la ejecución genera alertas a tiempo y mejoras que vuelven al diseño del proceso.</desc>
+<desc>Un proceso diseñado se ejecuta en un mismo caso por personas, el sistema y agentes de IA, con traspasos. Una automatización puede iniciar el caso entre ellos. Cada ejecutor está bajo control con permisos y registro. La medición de la ejecución genera alertas a tiempo y mejoras que vuelven al diseño del proceso.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 
 <g class="st c-teal" id="D" data-m="c-teal st" data-s="c-green st"><rect x="40" y="40" width="600" height="56" rx="8"/>
@@ -61,8 +61,8 @@ svg g.st rect{fill:var(--f);stroke:var(--s);stroke-width:.5}svg g.st{cursor:poin
 <text class="th" x="120" y="170" text-anchor="middle" dominant-baseline="central">Personas</text>
 <text class="ts" x="120" y="194" text-anchor="middle" dominant-baseline="central">Tareas humanas</text></g>
 <g class="st c-gray" id="AU" data-m="c-gray st" data-s="c-amber st"><rect x="260" y="146" width="160" height="76" rx="8"/>
-<text class="th" x="340" y="170" text-anchor="middle" dominant-baseline="central">Automatizaciones</text>
-<text class="ts" x="340" y="194" text-anchor="middle" dominant-baseline="central">Reglas y flujos fijos</text></g>
+<text class="th" x="340" y="170" text-anchor="middle" dominant-baseline="central">Sistema</text>
+<text class="ts" x="340" y="194" text-anchor="middle" dominant-baseline="central">Pasos automáticos</text></g>
 <g class="st c-pink" id="AG" data-m="c-pink st" data-s="c-amber st"><rect x="480" y="146" width="160" height="76" rx="8"/>
 <text class="th" x="560" y="170" text-anchor="middle" dominant-baseline="central">Agentes IA</text>
 <text class="ts" x="560" y="194" text-anchor="middle" dominant-baseline="central">Permisos acotados</text></g>
@@ -84,6 +84,7 @@ svg g.st rect{fill:var(--f);stroke:var(--s);stroke-width:.5}svg g.st{cursor:poin
 <text class="ts" x="500" y="480" text-anchor="middle" dominant-baseline="central">El hallazgo vuelve al diseño</text></g>
 
 <line class="arr" x1="340" y1="98" x2="340" y2="112" marker-end="url(#arrow)"/>
+<text class="ts" x="352" y="106" dominant-baseline="central">Una automatización puede iniciar el caso</text>
 <text class="ts" x="230" y="174" text-anchor="middle">traspaso</text>
 <line class="arr" x1="202" y1="184" x2="258" y2="184" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
 <text class="ts" x="450" y="174" text-anchor="middle">traspaso</text>
@@ -102,15 +103,15 @@ svg g.st rect{fill:var(--f);stroke:var(--s);stroke-width:.5}svg g.st{cursor:poin
 <p class="note">Las flechas coral son aprendizaje: la alerta llega a una persona y la mejora vuelve al diseño del proceso. Las métricas son las del plan de validación. Estado = estimación por revisión de código del 2026-11-28, sin pruebas en vivo.</p>
 <p class="note" style="margin-top:12px"><b>Ver también:</b> <a href="./diagrama-ciclo-planeacion-ejecucion.html" style="color:inherit">Ciclo completo</a> · <a href="./diagrama-mapa-estrategico.html" style="color:inherit">Mapa estratégico</a> · <a href="./diagrama-gobierno-agentes.html" style="color:inherit">Gobierno de los agentes</a> · <a href="./diagrama-alineacion-doble-sentido.html" style="color:inherit">Alineación en doble sentido</a> · <a href="./diagrama-revision-por-senales.html" style="color:inherit">Revisión por señales</a></p>
 <script>
-var L={m:[['teal','Proceso y personas'],['gray','Automatización y control'],['pink','Agentes IA'],['coral','Medición y mejora']],
+var L={m:[['teal','Proceso y personas'],['gray','Sistema y control'],['pink','Agentes IA'],['coral','Medición y mejora']],
 s:[['green','Existe en dev'],['amber','Parcial'],['red','Falta']]};
 var T={red:'Falta',amber:'Parcial',green:'Existe'};
 var D={
 D:['Diseño del proceso','Se modela qué se ejecuta: pasos, reglas, responsables y versiones. Es lo que une el core con la planeación estratégica.','Quien diseña el proceso.','green','El motor de procesos existe; las versiones inmutables están en un plan aprobado, con avance por verificar.'],
 P:['Personas','Las personas ejecutan las tareas que requieren criterio humano, con responsable, plazo e historial.','Roles de la estructura organizacional.','green','Existen las tareas humanas, los responsables y el historial.'],
-AU:['Automatizaciones','Reglas y flujos fijos que ejecutan pasos repetitivos sin intervención.','Quien las configura; corren sin supervisión por caso.','amber','Existe el modelo de automatización; falta probarlo en una operación real.'],
+AU:['Sistema','Ejecuta los pasos automáticos del proceso sin intervención de una persona. No son las automatizaciones: ellas inician, cancelan o derivan casos, no completan pasos.','Quien diseña el proceso elige la herramienta de cada paso.','amber','El motor notifica dentro de la aplicación, actualiza datos del caso y lo cierra; llamar a otros sistemas (webhook) está pendiente.'],
 AG:['Agentes IA','Agentes que atienden casos o ejecutan actividades del proceso, con permisos acotados y niveles de autonomía.','Agente, bajo los niveles del diagrama de gobierno.','amber','Existen agentes con registro de ejecuciones (p. ej., WhatsApp); la actividad por agente dentro del proceso está bloqueada.'],
-C:['Control de cada ejecutor','Cada persona, automatización y agente actúa dentro de permisos acotados y deja registro de qué hizo, por qué y con qué permiso.','Estructura organizacional (permisos) y registro de ejecución.','amber','Existen permisos y registro de ejecuciones; falta probar que cada decisión se reconstruya de punta a punta.'],
+C:['Control de cada ejecutor','Cada persona, paso del sistema y agente actúa dentro de permisos acotados y deja registro de qué hizo, por qué y con qué permiso.','Estructura organizacional (permisos) y registro de ejecución.','amber','Existen permisos y registro de ejecuciones; falta probar que cada decisión se reconstruya de punta a punta.'],
 M:['Medición de la ejecución','De cada caso salen las medidas: tiempo de ciclo, casos caídos, primera respuesta, % resuelto por agente y costo de IA por caso. Son las del plan de validación.','Sistema, sin captura manual.','amber','Existen indicadores y paneles; falta verificar que estas medidas salgan solas de la ejecución.'],
 AL:['Alerta a tiempo','Un caso que se cae, o que se acerca a su plazo, avisa a una persona sin que alguien tenga que perseguirlo.','Persona responsable del caso o del proceso.','amber','Por probar (punto 13 del plan de validación).'],
 ME:['Mejora del proceso','El hallazgo de un caso o de la medición vuelve al diseño y cambia el proceso.','Dueño del proceso.','amber','Existe el ciclo de mejora continua (hallazgo, acción, acta); falta que nazca desde cada caso.']};
